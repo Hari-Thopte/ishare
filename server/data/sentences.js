@@ -1,0 +1,138 @@
+/**
+ * @param {string} text
+ * @param {string[]} signs
+ * @param {string} context
+ */
+const sentence = (text, signs, context) => ({
+  term: text,
+  signs,
+  context,
+  educatorReviewStatus: 'pending',
+})
+
+export const sentenceBanks = {
+  greetings: [
+    sentence('Hello, it is good to see you.', ['Hello', 'You'], 'Greeting someone warmly'),
+    sentence('I hope you have a good morning.', ['You', 'Good morning'], 'Wishing someone a pleasant morning'),
+    sentence('Thank you for being here.', ['You', 'Thank you'], 'Showing appreciation to someone'),
+    sentence('I am saying goodbye to you.', ['Goodbye', 'You'], 'Ending a conversation politely'),
+    sentence('Hello, how are you?', ['Hello', 'You', 'How'], 'Starting a friendly conversation'),
+    sentence('Good morning, how are you?', ['Good morning', 'You', 'How'], 'Checking on someone in the morning'),
+    sentence('Goodbye, have a great night.', ['Goodbye', 'Night', 'Great'], 'Wishing someone well before leaving'),
+    sentence('Thank you; you are great.', ['Thank you', 'You', 'Great'], 'Giving appreciative praise'),
+    sentence('Hello! Good morning—how are you?', ['Hello', 'Good morning', 'You', 'How'], 'Opening a complete morning conversation'),
+    sentence('Thank you, and have a great night.', ['Thank you', 'You', 'Night', 'Great'], 'Ending the evening appreciatively'),
+    sentence('Goodbye; I hope you have a great morning.', ['Goodbye', 'You', 'Good morning', 'Great'], 'Giving a warm morning farewell'),
+    sentence('Hello! You made my morning great—thank you.', ['Hello', 'You', 'Great', 'Thank you'], 'Expressing a complete warm greeting'),
+  ],
+  needs: [
+    sentence('Please give me some water.', ['Please', 'Water'], 'Making a polite request for water'),
+    sentence('Please give me some food.', ['Please', 'Food'], 'Making a polite request for food'),
+    sentence('Please help me.', ['Please', 'Help'], 'Asking politely for assistance'),
+    sentence('I need help with water.', ['Help', 'Water'], 'Explaining the subject of a request'),
+    sentence('Please help me get water.', ['Please', 'Help', 'Water'], 'Combining politeness, help, and water'),
+    sentence('Please help me get food.', ['Please', 'Help', 'Food'], 'Combining politeness, help, and food'),
+    sentence('Water and food, please.', ['Water', 'Food', 'Please'], 'Requesting two essentials politely'),
+    sentence('Help me with food, please.', ['Help', 'Food', 'Please'], 'Completing a three-sign request'),
+    sentence('Please help me with water and food.', ['Please', 'Help', 'Water', 'Food'], 'Performing a complete needs sentence'),
+    sentence('I need water and food—please help.', ['Water', 'Food', 'Please', 'Help'], 'Recalling four need signs in order'),
+    sentence('Help me, please, with food and water.', ['Help', 'Please', 'Food', 'Water'], 'Changing the order of a full request'),
+    sentence('Food and water, please—I need help.', ['Food', 'Water', 'Please', 'Help'], 'Mastering a longer everyday request'),
+  ],
+  people: [
+    sentence('My mother and father are here.', ['Mother', 'Father'], 'Talking about two family members'),
+    sentence('My friend is a teacher.', ['Friend', 'Teacher'], 'Describing a person and their role'),
+    sentence('My mother is a teacher.', ['Mother', 'Teacher'], 'Describing a family member'),
+    sentence('My father is a teacher.', ['Father', 'Teacher'], 'Describing a family member'),
+    sentence('My mother, father, and friend are here.', ['Mother', 'Father', 'Friend'], 'Introducing three important people'),
+    sentence('My mother says my friend is a teacher.', ['Mother', 'Friend', 'Teacher'], 'Combining family, friendship, and a role'),
+    sentence('My father says my friend is a teacher.', ['Father', 'Friend', 'Teacher'], 'Recalling three people signs in order'),
+    sentence('My teacher met my mother and father.', ['Teacher', 'Mother', 'Father'], 'Describing a meeting between people'),
+    sentence(
+      'My mother, father, friend, and teacher are here.',
+      ['Mother', 'Father', 'Friend', 'Teacher'],
+      'Performing all four people signs',
+    ),
+    sentence(
+      'My friend introduced my mother to my teacher and father.',
+      ['Friend', 'Mother', 'Teacher', 'Father'],
+      'Practising a longer introduction',
+    ),
+    sentence(
+      'My teacher met my father, mother, and friend.',
+      ['Teacher', 'Father', 'Mother', 'Friend'],
+      'Recalling four people in a new order',
+    ),
+    sentence(
+      'My father introduced my friend to my mother and teacher.',
+      ['Father', 'Friend', 'Mother', 'Teacher'],
+      'Mastering a complete people sequence',
+    ),
+  ],
+  numbers: [
+    sentence('Count one, then two.', ['One', 'Two'], 'Signing a short counting sequence'),
+    sentence('Count two, then one.', ['Two', 'One'], 'Reversing a short counting sequence'),
+    sentence('Count five, then ten.', ['Five', 'Ten'], 'Moving between larger taught numbers'),
+    sentence('Count ten, then five.', ['Ten', 'Five'], 'Reversing the larger number sequence'),
+    sentence('Count one, two, then five.', ['One', 'Two', 'Five'], 'Remembering three numbers in order'),
+    sentence('Count two, five, then ten.', ['Two', 'Five', 'Ten'], 'Building a longer number sequence'),
+    sentence('Count ten, five, then two.', ['Ten', 'Five', 'Two'], 'Signing a descending number sequence'),
+    sentence('Count five, two, then one.', ['Five', 'Two', 'One'], 'Recalling a different descending sequence'),
+    sentence('Count one, two, five, then ten.', ['One', 'Two', 'Five', 'Ten'], 'Performing the full taught number set'),
+    sentence('Count ten, five, two, then one.', ['Ten', 'Five', 'Two', 'One'], 'Performing the full set in reverse'),
+    sentence('Count two, one, ten, then five.', ['Two', 'One', 'Ten', 'Five'], 'Recalling four numbers in a mixed order'),
+    sentence('Count five, ten, one, then two.', ['Five', 'Ten', 'One', 'Two'], 'Mastering a second mixed number sequence'),
+  ],
+  health: [
+    sentence('The doctor gave medicine.', ['Doctor', 'Medicine'], 'Discussing medical treatment'),
+    sentence('I have pain; call the doctor.', ['Pain', 'Doctor'], 'Explaining discomfort to a professional'),
+    sentence('This pain is an emergency.', ['Pain', 'Emergency'], 'Communicating an urgent health problem'),
+    sentence('Medicine can reduce pain.', ['Medicine', 'Pain'], 'Connecting treatment with discomfort'),
+    sentence('Doctor, I have pain and need medicine.', ['Doctor', 'Pain', 'Medicine'], 'Explaining a treatment need'),
+    sentence('It is an emergency; call the doctor about the pain.', ['Emergency', 'Doctor', 'Pain'], 'Communicating an urgent problem'),
+    sentence('The doctor said the medicine is for pain.', ['Doctor', 'Medicine', 'Pain'], 'Recalling a three-sign health sentence'),
+    sentence('Pain and medicine were discussed in the emergency.', ['Pain', 'Medicine', 'Emergency'], 'Connecting three health concepts'),
+    sentence(
+      'In an emergency, tell the doctor about pain and medicine.',
+      ['Emergency', 'Doctor', 'Pain', 'Medicine'],
+      'Performing a complete urgent-care sequence',
+    ),
+    sentence(
+      'The doctor treated the pain with medicine during the emergency.',
+      ['Doctor', 'Pain', 'Medicine', 'Emergency'],
+      'Signing all four health concepts',
+    ),
+    sentence(
+      'Pain became an emergency, so the doctor gave medicine.',
+      ['Pain', 'Emergency', 'Doctor', 'Medicine'],
+      'Recalling a longer health sequence',
+    ),
+    sentence(
+      'Medicine, pain, doctor, and emergency are important health signs.',
+      ['Medicine', 'Pain', 'Doctor', 'Emergency'],
+      'Mastering the full health vocabulary sequence',
+    ),
+  ],
+  questions: [
+    sentence('Who is there, and where?', ['Who', 'Where'], 'Asking about a person and place'),
+    sentence('What happened, and why?', ['What', 'Why'], 'Asking about an event and its reason'),
+    sentence('Who did what?', ['Who', 'What'], 'Combining person and action questions'),
+    sentence('Where did it happen, and why?', ['Where', 'Why'], 'Asking about a place and reason'),
+    sentence('Who did what, and why?', ['Who', 'What', 'Why'], 'Building a three-part question'),
+    sentence('What happened, where, and why?', ['What', 'Where', 'Why'], 'Asking for event, place, and reason'),
+    sentence('Who went where, and why?', ['Who', 'Where', 'Why'], 'Combining person, place, and reason'),
+    sentence('What happened, where, and who saw it?', ['What', 'Where', 'Who'], 'Recalling three question signs'),
+    sentence('Who did what, where, and why?', ['Who', 'What', 'Where', 'Why'], 'Performing all four question signs'),
+    sentence('What happened, who was there, where, and why?', ['What', 'Who', 'Where', 'Why'], 'Changing the order of a full question'),
+    sentence(
+      'Where, who, what, and why are the key questions?',
+      ['Where', 'Who', 'What', 'Why'],
+      'Recalling all question signs in a new order',
+    ),
+    sentence(
+      'Why, what, who, and where complete the question sequence?',
+      ['Why', 'What', 'Who', 'Where'],
+      'Mastering a mixed question sequence',
+    ),
+  ],
+}
