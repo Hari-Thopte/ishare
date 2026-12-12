@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f2" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('ishare_theme_v1')
+        const theme = savedTheme === 'dark' ? 'dark' : 'light'
+        document.documentElement.dataset.theme = theme
+        document.documentElement.style.colorScheme = theme
+      } catch {}
+    </script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/brand/ishare-logo-poster.png" type="image/png" />
+    <meta name="description" content="Ishare — an interactive Indian Sign Language learning platform." />
+    <title>Ishare · Learn Indian Sign Language</title>
+    <script type="module" crossorigin src="/assets/index-B-X2-bjc.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="/assets/three-addons-BMw2Zi2x.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-three-xp0R_r-V.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-VoNfHVeV.js">
+    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-BrH7FTSH.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BDYoYTTH.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
