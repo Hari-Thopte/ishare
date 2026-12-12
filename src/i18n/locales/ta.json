@@ -1,0 +1,1496 @@
+{
+  "exact": {
+    "Everyday greetings": "அன்றாட வாழ்த்துகள்",
+    "Essential needs": "அத்தியாவசிய தேவைகள்",
+    "People & family": "மக்கள் மற்றும் குடும்பம்",
+    "Numbers 1–10": "எண்கள் 1–10",
+    "Health & safety": "உடல்நலம் மற்றும் பாதுகாப்பு",
+    "Question words": "கேள்விச் சொற்கள்",
+    "Hello": "வணக்கம்",
+    "Good morning": "காலை வணக்கம்",
+    "Thank you": "நன்றி",
+    "Goodbye": "பிரியாவிடை",
+    "Hello, it is good to see you.": "வணக்கம், உங்களைப் பார்த்ததில் மகிழ்ச்சி.",
+    "I hope you have a good morning.": "உங்கள் காலை இனிமையாக அமையட்டும்.",
+    "Thank you for being here.": "இங்கே இருப்பதற்கு நன்றி.",
+    "I am saying goodbye to you.": "நான் உங்களிடம் விடைபெறுகிறேன்.",
+    "Hello, how are you?": "வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?",
+    "Good morning, how are you?": "காலை வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?",
+    "Goodbye, have a great night.": "பிரியாவிடை, உங்கள் இரவு இனிமையாக இருக்கட்டும்.",
+    "Thank you; you are great.": "நன்றி; நீங்கள் அருமையானவர்.",
+    "Hello! Good morning—how are you?": "வணக்கம்! காலை வணக்கம்—நீங்கள் எப்படி இருக்கிறீர்கள்?",
+    "Thank you, and have a great night.": "நன்றி, உங்கள் இரவு இனிமையாக இருக்கட்டும்.",
+    "Goodbye; I hope you have a great morning.": "பிரியாவிடை; உங்கள் காலை அருமையாக அமையட்டும்.",
+    "Hello! You made my morning great—thank you.": "வணக்கம்! என் காலையை அருமையாக்கினீர்கள்—நன்றி.",
+    "Water": "தண்ணீர்",
+    "Food": "உணவு",
+    "Help": "உதவி",
+    "Please": "தயவுசெய்து",
+    "Mother": "அம்மா",
+    "Father": "அப்பா",
+    "Friend": "நண்பர்",
+    "Teacher": "ஆசிரியர்",
+    "One": "ஒன்று",
+    "Two": "இரண்டு",
+    "Five": "ஐந்து",
+    "Ten": "பத்து",
+    "Doctor": "மருத்துவர்",
+    "Pain": "வலி",
+    "Medicine": "மருந்து",
+    "Emergency": "அவசரநிலை",
+    "What": "என்ன",
+    "Where": "எங்கே",
+    "Who": "யார்",
+    "Why": "ஏன்",
+    "How": "எப்படி",
+    "You": "நீங்கள்",
+    "Great": "அருமை",
+    "Night": "இரவு",
+    "Opening a conversation": "உரையாடலைத் தொடங்குதல்",
+    "A morning greeting": "காலை வாழ்த்து",
+    "Showing appreciation": "நன்றியை வெளிப்படுத்துதல்",
+    "Closing a conversation": "உரையாடலை முடித்தல்",
+    "Asking for water": "தண்ணீர் கேட்பது",
+    "Talking about a meal": "உணவைப் பற்றிப் பேசுதல்",
+    "Requesting assistance": "உதவி கோருதல்",
+    "Making a polite request": "பணிவான கோரிக்கை",
+    "Talking about family": "குடும்பத்தைப் பற்றிப் பேசுதல்",
+    "Introducing a friend": "நண்பரை அறிமுகப்படுத்துதல்",
+    "Classroom conversation": "வகுப்பறை உரையாடல்",
+    "Seeking medical care": "மருத்துவ உதவி நாடுதல்",
+    "Explaining discomfort": "அசௌகரியத்தை விளக்குதல்",
+    "Discussing treatment": "சிகிச்சையைப் பற்றி பேசுதல்",
+    "An urgent situation": "ஒரு அவசர சூழல்",
+    "Asking about a thing": "ஒரு பொருளைப் பற்றிக் கேட்பது",
+    "Asking about a place": "ஒரு இடத்தைப் பற்றிக் கேட்பது",
+    "Asking about a person": "ஒருவரைப் பற்றிக் கேட்பது",
+    "Asking for a reason": "காரணத்தைக் கேட்பது",
+    "START HERE": "இங்கே தொடங்குங்கள்",
+    "DAILY LIFE": "அன்றாட வாழ்க்கை",
+    "CONNECTIONS": "உறவுகள்",
+    "BUILD RANGE": "திறனை விரிவாக்குங்கள்",
+    "ESSENTIAL": "அத்தியாவசியம்",
+    "CONVERSATION": "உரையாடல்",
+    "Asking about someone’s condition": "ஒருவரின் நிலையைப் பற்றிக் கேட்பது",
+    "Referring to the conversation partner": "உரையாடல் துணையைக் குறிப்பிடுதல்",
+    "Describing something very positively": "ஒன்றை மிகவும் நேர்மறையாக விவரித்தல்",
+    "Referring to the evening or nighttime": "மாலை அல்லது இரவைக் குறிப்பிடுதல்",
+    "Counting from one": "ஒன்றிலிருந்து எண்ணுதல்",
+    "Counting a pair": "ஒரு ஜோடியை எண்ணுதல்",
+    "Counting a group": "ஒரு குழுவை எண்ணுதல்",
+    "Completing the set": "தொகுப்பை முடித்தல்",
+    "One hand": "ஒரு கை",
+    "Two hands": "இரண்டு கைகள்",
+    "Alternating hands": "மாறி மாறி கைகள்",
+    "No hand movement": "கை அசைவு இல்லை",
+    "Beside the face": "முகத்தின் அருகில்",
+    "Above the shoulder": "தோளுக்கு மேலே",
+    "Near the mouth or chin": "வாய் அல்லது தாடைக்கு அருகில்",
+    "Near the temple": "நெற்றிப்பொட்டுக்கு அருகில்",
+    "Hands stacked": "கைகள் ஒன்றன் மேல் ஒன்று",
+    "At the centre of the body": "உடலின் நடுவில்",
+    "Hands apart": "கைகள் தனித்தனியாக",
+    "At the upper chest": "மேல் மார்பில்",
+    "Near the lower torso": "கீழ் உடற்பகுதிக்கு அருகில்",
+    "Two signs": "இரண்டு சைகைகள்",
+    "Three signs": "மூன்று சைகைகள்",
+    "Four signs": "நான்கு சைகைகள்",
+    "Five or more signs": "ஐந்து அல்லது அதற்கு மேற்பட்ட சைகைகள்",
+    "First position": "முதல் இடம்",
+    "Second position": "இரண்டாம் இடம்",
+    "Third position": "மூன்றாம் இடம்",
+    "Final position": "இறுதி இடம்",
+    "Four-part ISL assessment": "நான்கு பகுதி ISL மதிப்பீடு",
+    "What meaning matches the complete ISL sequence performed by the avatar?": "அவதார் செய்த முழு ISL தொடரின் பொருள் என்ன?",
+    "What does the ISL sign performed by the avatar mean?": "அவதார் செய்த ISL சைகையின் பொருள் என்ன?",
+    "Basic everyday vocabulary, simple handshapes, and clear one-sign recognition.": "அடிப்படை அன்றாட சொற்கள், எளிய கை வடிவங்கள் மற்றும் தெளிவான ஒற்றைச் சைகை அடையாளம்.",
+    "Broader vocabulary, signing locations, orientations, and simple two-handed contrasts.": "விரிவான சொற்கள், சைகை இடங்கள், திசைகள் மற்றும் எளிய இரு-கை வேறுபாடுகள்.",
+    "Movement-based distinctions and the first short category sentence sequences.": "அசைவு சார்ந்த வேறுபாடுகள் மற்றும் முதல் குறுகிய வகை வாக்கியத் தொடர்கள்.",
+    "Longer sequences, coordinated signs, sign order, and context-dependent application.": "நீண்ட தொடர்கள், ஒருங்கிணைந்த சைகைகள், சைகை வரிசை மற்றும் சூழல் சார்ந்த பயன்பாடு.",
+    "Four-sign sequences and fine movement, position, orientation, and recall differences.": "நான்கு சைகைத் தொடர்கள் மற்றும் நுட்பமான அசைவு, இடம், திசை, நினைவு வேறுபாடுகள்.",
+    "Build confidence with friendly signs used at the beginning and end of conversations.": "உரையாடலின் தொடக்கத்திலும் முடிவிலும் பயன்படும் நட்பான சைகைகளால் நம்பிக்கையை வளர்த்துக்கொள்ளுங்கள்.",
+    "Communicate common needs clearly in home, classroom, and public settings.": "வீடு, வகுப்பறை மற்றும் பொது இடங்களில் பொதுவான தேவைகளைத் தெளிவாகத் தெரிவியுங்கள்.",
+    "Introduce people and describe the relationships that matter to you.": "மக்களை அறிமுகப்படுத்தி, உங்களுக்கு முக்கியமான உறவுகளை விவரியுங்கள்.",
+    "Practise a foundational number set for age, quantity, time, and everyday tasks.": "வயது, அளவு, நேரம் மற்றும் அன்றாட பணிகளுக்கான அடிப்படை எண்களைப் பயிற்சி செய்யுங்கள்.",
+    "Learn high-value vocabulary for health, discomfort, and urgent situations.": "உடல்நலம், அசௌகரியம் மற்றும் அவசரநிலைகளுக்கான முக்கிய சொற்களைக் கற்றுக்கொள்ளுங்கள்.",
+    "Move from isolated vocabulary to simple, useful two-way conversations.": "தனிச் சொற்களிலிருந்து எளிய, பயனுள்ள இருவழி உரையாடல்களுக்கு முன்னேறுங்கள்.",
+    "A BETTER WAY TO BEGIN": "தொடங்க ஒரு சிறந்த வழி",
+    "See it. Sign it. Remember it.": "பாருங்கள். சைகை செய்யுங்கள். நினைவில் கொள்ளுங்கள்.",
+    "Ishare turns a large dictionary into a small daily habit. Each loop combines trusted source material, active practice, and lightweight feedback.": "Ishare ஒரு பெரிய அகராதியைச் சிறிய தினசரி பழக்கமாக மாற்றுகிறது. ஒவ்வொரு சுற்றும் நம்பகமான ஆதாரம், செயலில் பயிற்சி மற்றும் எளிய கருத்தை இணைக்கிறது.",
+    "Short visual lessons": "குறுகிய காட்சிப் பாடங்கள்",
+    "Learn useful ISL vocabulary in focused, beginner-friendly sets.": "பயனுள்ள ISL சொற்களை எளிய, கவனம் செலுத்திய தொகுப்புகளில் கற்றுக்கொள்ளுங்கள்.",
+    "Camera practice": "கேமரா பயிற்சி",
+    "Use live hand landmarks to check framing before recording practice.": "பயிற்சியைப் பதிவு செய்வதற்கு முன் சட்டகத்தைச் சரிபார்க்க நேரடி கை அடையாளங்களைப் பயன்படுத்துங்கள்.",
+    "Progress that sticks": "நிலைக்கும் முன்னேற்றம்",
+    "Build streaks, collect XP, and see what to practise next.": "தொடர்களை உருவாக்கி, XP சேகரித்து, அடுத்து என்ன பயிற்சி செய்ய வேண்டும் என்று பாருங்கள்.",
+    "BUILT FOR AN INCLUSIVE INDIA": "அனைவரையும் உள்ளடக்கிய இந்தியாவுக்காக உருவாக்கப்பட்டது",
+    "A shared language starts with one sign.": "ஒரு பொதுமொழி ஒரு சைகையிலிருந்து தொடங்குகிறது.",
+    "For students, teachers, families, healthcare teams, and anyone who wants to communicate with more care.": "மாணவர்கள், ஆசிரியர்கள், குடும்பங்கள், சுகாதாரக் குழுக்கள் மற்றும் அக்கறையுடன் தொடர்புகொள்ள விரும்பும் அனைவருக்கும்.",
+    "Begin lesson one": "முதல் பாடத்தைத் தொடங்குங்கள்",
+    "Learning content should be reviewed by qualified ISL educators before production use.": "பயன்பாட்டிற்கு முன் கற்றல் உள்ளடக்கத்தைத் தகுதியான ISL ஆசிரியர்கள் மதிப்பாய்வு செய்ய வேண்டும்.",
+    "© 2026 Ishare · Hackathon MVP": "© 2026 Ishare · ஹேக்கத்தான் MVP",
+    "Ishare animated introduction": "Ishare அசைவு அறிமுகம்",
+    "Ishare home": "Ishare முகப்பு",
+    "Indian Sign Language learning · Hackathon MVP": "இந்திய சைகை மொழிக் கற்றல் · ஹேக்கத்தான் MVP",
+    "LESSON 01": "பாடம் 01",
+    "TODAY’S SIGN": "இன்றைய சைகை",
+    "EVERYDAY GREETINGS": "அன்றாட வாழ்த்துகள்",
+    "Start a conversation": "உரையாடலைத் தொடங்குங்கள்",
+    "CURRENT STREAK": "தற்போதைய தொடர்",
+    "YOUR LEARNING SPACE": "உங்கள் கற்றல் இடம்",
+    "A little practice every day makes conversations feel possible.": "தினமும் சிறிது பயிற்சி உரையாடலை எளிதாக்குகிறது.",
+    "CONTINUE WHERE YOU LEFT OFF": "நிறுத்திய இடத்திலிருந்து தொடருங்கள்",
+    "Keep practising": "பயிற்சியைத் தொடருங்கள்",
+    "Start course": "பாடநெறியைத் தொடங்குங்கள்",
+    "WEEKLY GOAL": "வார இலக்கு",
+    "Goal complete. Beautiful work!": "இலக்கு நிறைவு. அருமையான வேலை!",
+    "Levels mastered": "முடித்த நிலைகள்",
+    "Experience points": "அனுபவப் புள்ளிகள்",
+    "Best-score average": "சிறந்த மதிப்பெண் சராசரி",
+    "YOUR PATH": "உங்கள் பாதை",
+    "Next up": "அடுத்து",
+    "View all lessons →": "அனைத்து பாடங்களையும் காண்க →",
+    "All 100 levels mastered": "அனைத்து 100 நிலைகளும் முடிந்தன",
+    "Level": "நிலை",
+    "LEVEL": "நிலை",
+    "levels": "நிலைகள்",
+    "questions": "கேள்விகள்",
+    "focused signs": "கவனம் செலுத்திய சைகைகள்",
+    "sign sentences": "சைகை வாக்கியங்கள்",
+    "Pass": "தேர்ச்சி",
+    "day streak": "நாள் தொடர்",
+    "of 3 mastered": "3 இல் முடிந்தவை",
+    "100 LEVELS": "100 நிலைகள்",
+    "CURRICULUM": "பாடத்திட்டம்",
+    "Learn at your pace.": "உங்கள் வேகத்தில் கற்றுக்கொள்ளுங்கள்.",
+    "Master every sign with a focused recall check, then revisit lessons whenever your score can improve.": "ஒவ்வொரு சைகையையும் நினைவுச் சோதனையுடன் கற்று, மதிப்பெண்ணை மேம்படுத்த பாடங்களை மீண்டும் பாருங்கள்.",
+    "Search lessons": "பாடங்களைத் தேடுங்கள்",
+    "Filter lessons by level": "நிலைப்படி பாடங்களை வடிகட்டுங்கள்",
+    "All": "அனைத்தும்",
+    "Beginner": "தொடக்கநிலை",
+    "Elementary": "அடிப்படை",
+    "Intermediate": "இடைநிலை",
+    "Advanced": "மேம்பட்ட",
+    "Expert": "நிபுணர்",
+    "No lessons match that search. Try another keyword or level.": "இந்தத் தேடலுக்கு பாடங்கள் இல்லை. வேறு சொல் அல்லது நிலையை முயற்சிக்கவும்.",
+    "The curriculum is unavailable.": "பாடத்திட்டம் கிடைக்கவில்லை.",
+    "Content note: this MVP organises vocabulary and links to official ISLRTC resources. Sign demonstrations and descriptions should be validated by qualified ISL educators before a public launch.": "உள்ளடக்கக் குறிப்பு: இந்த MVP சொற்களை ஒழுங்குபடுத்தி அதிகாரப்பூர்வ ISLRTC வளங்களுடன் இணைக்கிறது. பொது வெளியீட்டிற்கு முன் சைகை விளக்கங்களைத் தகுதியான ISL ஆசிரியர்கள் சரிபார்க்க வேண்டும்.",
+    "All sessions": "அனைத்து அமர்வுகள்",
+    "Current challenge": "தற்போதைய சவால்",
+    "Reward": "வெகுமதி",
+    "Level difficulty": "நிலையின் கடினம்",
+    "Easy · Levels 1–50": "எளிது · நிலைகள் 1–50",
+    "Individual signs": "தனிப்பட்ட சைகைகள்",
+    "Hard · Levels 51–100": "கடினம் · நிலைகள் 51–100",
+    "Category sentences": "வகை வாக்கியங்கள்",
+    "LEVEL MAP": "நிலை வரைபடம்",
+    "Complete": "முடிந்தது",
+    "Current": "தற்போதைய",
+    "Locked": "பூட்டப்பட்டது",
+    "Unlocked": "திறக்கப்பட்டது",
+    "SIGN": "சைகை",
+    "SENT": "வாக்கியம்",
+    "This level path could not be loaded.": "இந்த நிலைப் பாதையை ஏற்ற முடியவில்லை.",
+    "YOUR MOMENTUM": "உங்கள் முன்னேற்றம்",
+    "Small steps, visible progress.": "சிறிய படிகள், தெளிவான முன்னேற்றம்.",
+    "Each category has 100 increasingly difficult levels. Every attempt, unlock, and XP reward stays visible.": "ஒவ்வொரு வகையிலும் கடினம் அதிகரிக்கும் 100 நிலைகள் உள்ளன. ஒவ்வொரு முயற்சி, திறப்பு மற்றும் XP வெகுமதியும் தெரியும்.",
+    "Current streak": "தற்போதைய தொடர்",
+    "Total XP": "மொத்த XP",
+    "COURSE MASTERY": "பாடநெறி தேர்ச்சி",
+    "COURSE HISTORY": "பாடநெறி வரலாறு",
+    "Your six learning paths": "உங்கள் ஆறு கற்றல் பாதைகள்",
+    "All levels mastered": "அனைத்து நிலைகளும் முடிந்தன",
+    "In progress": "செயலில் உள்ளது",
+    "Not started": "தொடங்கவில்லை",
+    "Level 1 is ready": "நிலை 1 தயாராக உள்ளது",
+    "NEXT MILESTONE": "அடுத்த இலக்கு",
+    "of 600 levels": "600 நிலைகளில்",
+    "Your progress could not be loaded.": "உங்கள் முன்னேற்றத்தை ஏற்ற முடியவில்லை.",
+    "ACCOUNT & PRIVACY": "கணக்கு மற்றும் தனியுரிமை",
+    "Your learning data, under your control.": "உங்கள் கற்றல் தரவு, உங்கள் கட்டுப்பாட்டில்.",
+    "Signed in as": "உள்நுழைந்தவர்",
+    "EMAIL VERIFIED": "மின்னஞ்சல் சரிபார்க்கப்பட்டது",
+    "VERIFICATION PENDING": "சரிபார்ப்பு நிலுவையில்",
+    "Send verification link": "சரிபார்ப்பு இணைப்பை அனுப்பவும்",
+    "Use local link": "உள்ளூர் இணைப்பைப் பயன்படுத்தவும்",
+    "Portability": "தரவு மாற்றம்",
+    "Export account data": "கணக்குத் தரவை ஏற்றுமதி செய்யவும்",
+    "Preparing…": "தயாராகிறது…",
+    "Download my data": "என் தரவைப் பதிவிறக்கவும்",
+    "On this device only": "இந்தச் சாதனத்தில் மட்டும்",
+    "Camera references": "கேமரா குறிப்புகள்",
+    "Clear local references": "உள்ளூர் குறிப்புகளை அழிக்கவும்",
+    "Permanent action": "நிரந்தர செயல்",
+    "Delete account": "கணக்கை நீக்கவும்",
+    "Confirm your password": "உங்கள் கடவுச்சொல்லை உறுதிப்படுத்தவும்",
+    "Deleting…": "நீக்கப்படுகிறது…",
+    "Delete my account": "என் கணக்கை நீக்கவும்",
+    "Privacy boundary": "தனியுரிமை எல்லை",
+    "Review what is stored, download a portable copy, clear local camera references, or permanently delete your account.": "சேமிக்கப்பட்டதைப் பாருங்கள், நகலைப் பதிவிறக்குங்கள், உள்ளூர் கேமரா குறிப்புகளை அழியுங்கள் அல்லது கணக்கை நிரந்தரமாக நீக்குங்கள்.",
+    "Download your profile, activity dates, mastery records, weak terms, review schedule, and attempt history as JSON.": "உங்கள் சுயவிவரம், செயல்பாட்டு தேதிகள், தேர்ச்சி பதிவுகள், பலவீனமான சொற்கள், மதிப்பாய்வு அட்டவணை மற்றும் முயற்சி வரலாற்றை JSON ஆகப் பதிவிறக்கவும்.",
+    "Teacher landmark sequences never leave this browser. Clearing them does not affect lessons or quiz progress.": "ஆசிரியர் அடையாளத் தொடர்கள் இந்த உலாவியை விட்டு வெளியேறாது. அவற்றை அழிப்பது பாடம் அல்லது வினாடி வினா முன்னேற்றத்தை பாதிக்காது.",
+    "I understand that my profile, sessions, progress, and attempt history will be permanently deleted.": "என் சுயவிவரம், அமர்வுகள், முன்னேற்றம் மற்றும் முயற்சி வரலாறு நிரந்தரமாக நீக்கப்படும் என்பதை புரிந்துகொள்கிறேன்.",
+    "Quiz progress is stored with your account. Camera frames and teacher references are processed locally and are never uploaded by Ishare.": "வினாடி வினா முன்னேற்றம் உங்கள் கணக்கில் சேமிக்கப்படுகிறது. கேமரா படங்கள் மற்றும் ஆசிரியர் குறிப்புகள் உள்ளூரில் செயலாக்கப்பட்டு Ishare-க்கு பதிவேற்றப்படாது.",
+    "Your browser uses a short-lived, HTTP-only access session. Refresh sessions rotate automatically and are not readable by page scripts.": "உங்கள் உலாவி குறுகிய கால HTTP-only அமர்வைப் பயன்படுத்துகிறது. புதுப்பிப்பு அமர்வுகள் தானாக மாறும்; பக்க நிரல்கள் அவற்றைப் படிக்க முடியாது.",
+    "Loading your learning space…": "உங்கள் கற்றல் இடம் ஏற்றப்படுகிறது…",
+    "We could not load this page.": "இந்தப் பக்கத்தை ஏற்ற முடியவில்லை.",
+    "Check your connection and try again.": "உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+    "Try again": "மீண்டும் முயற்சிக்கவும்",
+    "Loading Ishare…": "Ishare ஏற்றப்படுகிறது…",
+    "ACCOUNT RECOVERY": "கணக்கு மீட்பு",
+    "CHOOSE A NEW PASSWORD": "புதிய கடவுச்சொல்லைத் தேர்ந்தெடுக்கவும்",
+    "Reset your password.": "உங்கள் கடவுச்சொல்லை மீட்டமைக்கவும்.",
+    "Find your account.": "உங்கள் கணக்கைக் கண்டறியவும்.",
+    "New password": "புதிய கடவுச்சொல்",
+    "Confirm password": "கடவுச்சொல்லை உறுதிப்படுத்தவும்",
+    "Update password": "கடவுச்சொல்லைப் புதுப்பிக்கவும்",
+    "Send reset link": "மீட்டமைப்பு இணைப்பை அனுப்பவும்",
+    "Use local development reset link": "உள்ளூர் உருவாக்க மீட்டமைப்பு இணைப்பைப் பயன்படுத்தவும்",
+    "Return to sign in": "உள்நுழைவிற்குத் திரும்பவும்",
+    "EMAIL VERIFICATION": "மின்னஞ்சல் சரிபார்ப்பு",
+    "Email verified.": "மின்னஞ்சல் சரிபார்க்கப்பட்டது.",
+    "Confirming your email.": "உங்கள் மின்னஞ்சல் உறுதிப்படுத்தப்படுகிறது.",
+    "Continue": "தொடரவும்",
+    "Verifying your email…": "உங்கள் மின்னஞ்சல் சரிபார்க்கப்படுகிறது…",
+    "Passwords do not match.": "கடவுச்சொற்கள் பொருந்தவில்லை.",
+    "If that account exists, a password reset link has been sent.": "அந்தக் கணக்கு இருந்தால் கடவுச்சொல் மீட்டமைப்பு இணைப்பு அனுப்பப்பட்டுள்ளது.",
+    "Password updated. You can now sign in.": "கடவுச்சொல் புதுப்பிக்கப்பட்டது. இப்போது உள்நுழையலாம்.",
+    "Verification email sent.": "சரிபார்ப்பு மின்னஞ்சல் அனுப்பப்பட்டது.",
+    "Email verified successfully.": "மின்னஞ்சல் வெற்றிகரமாகச் சரிபார்க்கப்பட்டது.",
+    "Password is incorrect.": "கடவுச்சொல் தவறானது.",
+    "Something went wrong. Please try again.": "ஏதோ தவறு ஏற்பட்டது. மீண்டும் முயற்சிக்கவும்.",
+    "Loading the curriculum…": "பாடத்திட்டம் ஏற்றப்படுகிறது…",
+    "Building your 100-level path…": "உங்கள் 100-நிலை பாதை உருவாகிறது…",
+    "Calculating your progress…": "உங்கள் முன்னேற்றம் கணக்கிடப்படுகிறது…",
+    "Preparing your lesson…": "உங்கள் பாடம் தயாராகிறது…",
+    "Back to level map": "நிலை வரைபடத்திற்குத் திரும்பவும்",
+    "DONE": "முடிந்தது",
+    "USE IT FOR": "இதற்குப் பயன்படுத்தவும்",
+    "Start mastery check": "தேர்ச்சிச் சோதனையைத் தொடங்கவும்",
+    "Next sentence": "அடுத்த வாக்கியம்",
+    "Next sign": "அடுத்த சைகை",
+    "Meaning challenge": "பொருள் சவால்",
+    "The sign cue is hidden.": "சைகைக் குறிப்பு மறைக்கப்பட்டுள்ளது.",
+    "Recall it from memory before time runs out.": "நேரம் முடிவதற்கு முன் நினைவிலிருந்து மீட்டெடுக்கவும்.",
+    "Avatar-based": "அவதார் அடிப்படை",
+    "Understanding": "புரிதல்",
+    "Playing above": "மேலே இயக்கப்படுகிறது",
+    "Preview this avatar sign": "இந்த அவதார் சைகையை முன்னோட்டமிடவும்",
+    "Check answer": "பதிலைச் சரிபார்க்கவும்",
+    "See my result": "என் முடிவைக் காண்க",
+    "ANSWER REVIEW": "பதில் மதிப்பாய்வு",
+    "CORRECT ISL REVIEW": "சரியான ISL மதிப்பாய்வு",
+    "Score": "மதிப்பெண்",
+    "Correct": "சரி",
+    "Incorrect": "தவறு",
+    "LEVEL COMPLETE": "நிலை முடிந்தது",
+    "REVIEW AND RETRY": "மதிப்பாய்வு செய்து மீண்டும் முயற்சிக்கவும்",
+    "COMPLETE": "முடிந்தது",
+    "NOT YET COMPLETE": "இன்னும் முடியவில்லை",
+    "Correct answer:": "சரியான பதில்:",
+    "Question": "கேள்வி",
+    "Excellent!": "சிறப்பு!",
+    "Great job!": "அருமையான வேலை!",
+    "Keep practicing!": "தொடர்ந்து பயிற்சி செய்யுங்கள்!",
+    "Review the signs and try again.": "சைகைகளை மதிப்பாய்வு செய்து மீண்டும் முயற்சிக்கவும்.",
+    "Completed course": "பாடநெறி முடிந்தது",
+    "View completed course": "முடித்த பாடநெறியைக் காண்க",
+    "MASTERY UNLOCKED": "தேர்ச்சி திறக்கப்பட்டது",
+    "ONE MORE ROUND": "இன்னொரு சுற்று",
+    "Practical ISL situation": "நடைமுறை ISL சூழல்",
+    "ISL knowledge check": "ISL அறிவுச் சோதனை",
+    "1 · ISL to meaning": "1 · ISL முதல் பொருள்",
+    "2 · Meaning to ISL": "2 · பொருளிலிருந்து ISL",
+    "3 · ISL knowledge": "3 · ISL அறிவு",
+    "4 · Practical application": "4 · நடைமுறை பயன்பாடு",
+    "ISL assessment": "ISL மதிப்பீடு",
+    "Retry level": "நிலையை மீண்டும் முயற்சிக்கவும்",
+    "Replay sign": "சைகையை மீண்டும் இயக்கவும்",
+    "Slow motion": "மெதுவான இயக்கம்",
+    "This lesson could not be opened.": "இந்தப் பாடத்தைத் திறக்க முடியவில்லை.",
+    "Choose from memory—this question intentionally has no animation hint.": "நினைவிலிருந்து தேர்ந்தெடுக்கவும்—இந்தக் கேள்வியில் அசைவு குறிப்பு இல்லை.",
+    "Check every question and replay its correct sign": "ஒவ்வொரு கேள்வியையும் சரிபார்த்து அதன் சரியான சைகையை மீண்டும் இயக்குங்கள்",
+    "Recall the ISL movement before time runs out.": "நேரம் முடிவதற்கு முன் ISL அசைவை நினைவுகூருங்கள்.",
+    "Apply what you learned about hand use, position, movement, and context.": "கை பயன்பாடு, இடம், அசைவு மற்றும் சூழல் பற்றி கற்றதைப் பயன்படுத்துங்கள்.",
+    "Official references for each sign": "ஒவ்வொரு சைகைக்குமான அதிகாரப்பூர்வ குறிப்புகள்",
+    "Open ISLRTC reference": "ISLRTC குறிப்பைத் திறக்கவும்",
+    "Sentence grammar and transitions are pending educator review.": "வாக்கிய இலக்கணம் மற்றும் மாற்றங்கள் ஆசிரியர் மதிப்பாய்வில் உள்ளன.",
+    "Saving this attempt…": "இந்த முயற்சி சேமிக்கப்படுகிறது…",
+    "Retry saving": "மீண்டும் சேமிக்க முயற்சிக்கவும்",
+    "Review lesson": "பாடத்தை மதிப்பாய்வு செய்யவும்",
+    "Review signs": "சைகைகளை மதிப்பாய்வு செய்யவும்",
+    "Try quiz again": "வினாடி வினாவை மீண்டும் முயற்சிக்கவும்",
+    "Review:": "மதிப்பாய்வு:",
+    "PRACTICE LOCKED": "பயிற்சி பூட்டப்பட்டுள்ளது",
+    "Complete any 5 levels first.": "முதலில் ஏதேனும் 5 நிலைகளை முடிக்கவும்.",
+    "Finish any five lesson levels": "ஏதேனும் ஐந்து பாட நிலைகளை முடிக்கவும்",
+    "Pass any five level quizzes across any mix of lesson sessions. Easy and Hard levels both count toward unlocking Practice.": "எந்தப் பாட அமர்வுகளிலும் ஐந்து நிலை வினாடி வினாக்களைத் தேர்ச்சி பெறுங்கள். எளிய மற்றும் கடின நிலைகள் இரண்டும் பயிற்சியைத் திறக்க கணக்கிடப்படும்.",
+    "Continue learning": "கற்றலைத் தொடருங்கள்",
+    "Combine completed levels from different courses or finish five Hard levels. Each passed quiz adds one to this total.": "வெவ்வேறு பாடநெறிகளில் முடித்த நிலைகளைச் சேர்க்கவும் அல்லது ஐந்து கடின நிலைகளை முடிக்கவும். தேர்ச்சி பெற்ற ஒவ்வொரு வினாடி வினாவும் மொத்தத்தில் ஒன்றைச் சேர்க்கும்.",
+    "Practice access could not be checked.": "பயிற்சி அணுகலைச் சரிபார்க்க முடியவில்லை.",
+    "Checking your Practice unlock…": "பயிற்சி திறப்பு சரிபார்க்கப்படுகிறது…",
+    "Ishare asks a meaning question without showing the answer. Perform the matching Indian Sign Language sign and the coach will tell you whether it recognized the right word.": "Ishare பதிலைக் காட்டாமல் பொருளைக் கேட்கிறது. பொருந்தும் இந்திய சைகை மொழிச் சைகையைச் செய்யுங்கள்; சரியான சொல் அடையாளம் காணப்பட்டதா என்று பயிற்சியாளர் கூறுவார்.",
+    "Add more light": "மேலும் வெளிச்சம் சேர்க்கவும்",
+    "Too many hands. Recording is disabled until only one signer is in frame.": "அதிக கைகள் தெரிகின்றன. சட்டகத்தில் ஒரே சைகையாளர் இருக்கும் வரை பதிவு முடக்கப்பட்டுள்ளது.",
+    "Answer using ISL. The word remains hidden until your sign has been checked.": "ISL-ல் பதிலளியுங்கள். உங்கள் சைகை சரிபார்க்கப்படும் வரை சொல் மறைந்திருக்கும்.",
+    "This setup area reveals answers. Learners do not need to choose a sign during practice.": "இந்த அமைப்புப் பகுதி பதில்களைக் காட்டும். பயிற்சியில் கற்பவர்கள் சைகையைத் தேர்ந்தெடுக்க வேண்டியதில்லை.",
+    "Recording starts only when exactly one or two hands are visible. A third hand pauses the attempt.": "ஒன்று அல்லது இரண்டு கைகள் மட்டுமே தெரியும் போது பதிவு தொடங்கும். மூன்றாவது கை முயற்சியை நிறுத்தும்.",
+    "Personalized matching, not universal translation.": "தனிப்பயன் பொருத்தம்; உலகளாவிய மொழிபெயர்ப்பு அல்ல.",
+    "Face and pose context improve comparison when available; accuracy still depends on correct references and framing.": "முகம் மற்றும் உடல் நிலை கிடைத்தால் ஒப்பீடு மேம்படும்; துல்லியம் சரியான குறிப்புகள் மற்றும் சட்டகத்தை சார்ந்தது.",
+    "References and camera frames stay on this device.": "குறிப்புகள் மற்றும் கேமரா படங்கள் இந்தச் சாதனத்திலேயே இருக்கும்.",
+    "Closest signs": "நெருங்கிய சைகைகள்",
+    "Camera is off": "கேமரா அணைக்கப்பட்டுள்ளது",
+    "Loading private on-device tracking…": "சாதனத்தில் தனிப்பட்ட கண்காணிப்பு ஏற்றப்படுகிறது…",
+    "Move your hands, face, and shoulders inside the guide": "உங்கள் கைகள், முகம் மற்றும் தோள்களை வழிகாட்டிக்குள் வைக்கவும்",
+    "Camera permission was denied. Allow access in browser settings and retry.": "கேமரா அனுமதி மறுக்கப்பட்டது. உலாவி அமைப்பில் அனுமதித்து மீண்டும் முயற்சிக்கவும்.",
+    "Camera or landmark model could not start. Check your connection and retry.": "கேமரா அல்லது அடையாள மாதிரி தொடங்கவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+    "Record a teacher reference first.": "முதலில் ஆசிரியர் குறிப்பைப் பதிவு செய்யவும்.",
+    "No hands detected — show one or two hands before recording.": "கைகள் தெரியவில்லை — பதிவு செய்வதற்கு முன் ஒன்று அல்லது இரண்டு கைகளைக் காட்டுங்கள்.",
+    "Not enough frames were captured. Record the full sign.": "போதுமான படங்கள் பதிவாகவில்லை. முழுச் சைகையையும் பதிவு செய்யவும்.",
+    "Keep your hand visible for the full recording.": "முழுப் பதிவிலும் உங்கள் கை தெரியுமாறு வைத்திருங்கள்.",
+    "Good match": "நல்ல பொருத்தம்",
+    "Teach the recognizer at least one sign before using automatic identification.": "தானியங்கி அடையாளத்திற்கு முன் அடையாள அமைப்புக்கு குறைந்தது ஒரு சைகையைக் கற்பிக்கவும்.",
+    "I do not recognize this sign yet. Try again or add a clearer reference.": "இந்தச் சைகையை இன்னும் அடையாளம் காணவில்லை. மீண்டும் முயற்சிக்கவும் அல்லது தெளிவான குறிப்பைச் சேர்க்கவும்.",
+    "ISL RECOGNITION COACH": "ISL அடையாளப் பயிற்சியாளர்",
+    "Read the meaning. Sign the answer.": "பொருளைப் படியுங்கள். சைகையில் பதிலளியுங்கள்.",
+    "Private · runs in browser": "தனிப்பட்டது · உலாவியில் இயங்குகிறது",
+    "GET READY": "தயாராகுங்கள்",
+    "Start camera": "கேமராவைத் தொடங்கவும்",
+    "Stop camera": "கேமராவை நிறுத்தவும்",
+    "SIGN THE MEANING": "பொருளைச் சைகை செய்யுங்கள்",
+    "SETUP NEEDED": "அமைப்பு தேவை",
+    "Skip question": "கேள்வியைத் தவிர்க்கவும்",
+    "Automatic sign identification": "தானியங்கி சைகை அடையாளம்",
+    "Ready for your answer": "உங்கள் பதிலுக்குத் தயார்",
+    "Teacher setup required": "ஆசிரியர் அமைப்பு தேவை",
+    "Sign my answer": "என் பதிலைச் சைகை செய்",
+    "Teacher reference setup": "ஆசிரியர் குறிப்பு அமைப்பு",
+    "Reference answer": "குறிப்பு பதில்",
+    "Record correct reference": "சரியான குறிப்பைப் பதிவு செய்யவும்",
+    "Tracking quality": "கண்காணிப்புத் தரம்",
+    "Camera setup": "கேமரா அமைப்பு",
+    "Camera device": "கேமரா சாதனம்",
+    "Mirror preview": "கண்ணாடி முன்னோட்டம்",
+    "Reference saved": "குறிப்பு சேமிக்கப்பட்டது",
+    "Recording incomplete": "பதிவு முழுமையில்லை",
+    "Next question": "அடுத்த கேள்வி",
+    "Open ISL assistant": "ISL உதவியாளரைத் திறக்கவும்",
+    "Close ISL assistant": "ISL உதவியாளரை மூடவும்",
+    "Ask an ISL doubt…": "ISL சந்தேகத்தைக் கேளுங்கள்…",
+    "Send ISL question": "ISL கேள்வியை அனுப்பவும்",
+    "Ask ISL Guide": "ISL வழிகாட்டியிடம் கேளுங்கள்",
+    "Ask an Indian Sign Language question": "இந்திய சைகை மொழிக் கேள்வியைக் கேளுங்கள்",
+    "Indian Sign Language only": "இந்திய சைகை மொழி மட்டும்",
+    "Course-grounded guidance · no camera or chat upload": "பாடநெறி சார்ந்த வழிகாட்டல் · கேமரா அல்லது அரட்டை பதிவேற்றம் இல்லை",
+    "ISL assistant conversation": "ISL உதவியாளர் உரையாடல்",
+    "Speed": "வேகம்",
+    "Pause sign": "சைகையை இடைநிறுத்தவும்",
+    "Play sign": "சைகையை இயக்கவும்",
+    "Animation speed": "அசைவு வேகம்",
+    "Zoom in on hands": "கைகளில் பெரிதாக்கவும்",
+    "Zoom out from signer": "சைகையாளரிலிருந்து சிறிதாக்கவும்",
+    "Reset camera": "கேமராவை மீட்டமைக்கவும்",
+    "Reset view": "காட்சியை மீட்டமைக்கவும்",
+    "Enable quarter-speed slow motion": "கால் வேக மெதுவான இயக்கத்தை இயக்கவும்",
+    "Enable slow motion": "மெதுவான இயக்கத்தை இயக்கு",
+    "Disable slow motion": "மெதுவான இயக்கத்தை முடக்கு",
+    "3D signer controls": "3D சைகையாளர் கட்டுப்பாடுகள்",
+    "Loading 3D signer…": "3D சைகையாளர் ஏற்றப்படுகிறது…",
+    "Rigged 3D signer simulation": "ரிக் செய்யப்பட்ட 3D சைகையாளர் உருவகப்படுத்தல்",
+    "Imported GLB": "இறக்குமதி செய்யப்பட்ட GLB",
+    "finger bones": "விரல் எலும்புகள்",
+    "wave": "கையை அசைக்கவும்",
+    "lift": "மேலே உயர்த்தவும்",
+    "move out": "வெளியே நகர்த்தவும்",
+    "question": "கேள்வி",
+    "point outward": "முன்னோக்கிச் சுட்டவும்",
+    "positive lift": "நேர்மறை உயர்த்தல்",
+    "night": "இரவு",
+    "repeat": "மீண்டும் செய்யவும்",
+    "to mouth": "வாயை நோக்கி",
+    "lift together": "ஒன்றாக உயர்த்தவும்",
+    "bring together": "இரண்டையும் ஒன்றாகக் கொண்டுவரவும்",
+    "near temple": "பொட்டருகே",
+    "near face": "முகத்திற்கு அருகில்",
+    "link": "இணைக்கவும்",
+    "move both": "இரு கைகளையும் நகர்த்தவும்",
+    "hold": "நிலையாகப் பிடிக்கவும்",
+    "at chest": "மார்பில்",
+    "indicate area": "இடத்தைக் காட்டவும்",
+    "turn": "திருப்பவும்",
+    "turn palm": "உள்ளங்கையைத் திருப்பவும்",
+    "alternate": "மாறிமாறி நகர்த்தவும்",
+    "near chin": "தாடைக்கு அருகில்",
+    "Open palm beside the face · wave side to side": "திறந்த உள்ளங்கையை முகத்தருகே வைத்து · பக்கவாட்டில் அசைக்கவும்",
+    "Rounded handshape held up · lift as shown": "வளைந்த கைவடிவத்தை மேலே வைத்து · காட்டியபடி உயர்த்தவும்",
+    "Open hand begins near the chin · move outward": "திறந்த கையைத் தாடையருகே தொடங்கி · வெளியே நகர்த்தவும்",
+    "Question handshape at center · use the official reference for exact orientation": "கேள்விக் கைவடிவத்தை நடுவில் வைக்கவும் · சரியான திசைக்கு அதிகாரப்பூர்வ குறிப்பைப் பார்க்கவும்",
+    "Index toward the conversation partner · keep the movement controlled": "ஆட்காட்டி விரலை உரையாடுபவரை நோக்கி வைக்கவும் · அசைவைக் கட்டுப்பாட்டுடன் செய்யவும்",
+    "Positive handshape at center · confirm the exact ISL movement in the official reference": "நேர்மறைக் கைவடிவத்தை நடுவில் வைக்கவும் · துல்லியமான ISL அசைவை அதிகாரப்பூர்வ குறிப்பில் சரிபார்க்கவும்",
+    "Two-hand nighttime concept · confirm handshape and orientation in the official reference": "இரு கைகளால் இரவுக் கருத்தைக் காட்டவும் · கைவடிவமும் திசையும் அதிகாரப்பூர்வ குறிப்பில் சரிபார்க்கவும்",
+    "Curved hand near the mouth · repeat the shown motion": "வளைந்த கையை வாயருகே வைத்து · காட்டிய அசைவை மீண்டும் செய்யவும்",
+    "Gathered fingertips point upward · lift to the lips and briefly hold": "ஒன்றுசேர்ந்த விரல் நுனிகளை மேல்நோக்கி வைத்து · உதடுகளுக்கு உயர்த்திச் சிறிது நிறுத்தவும்",
+    "Dominant hand over an open support hand · lift together": "முதன்மைக் கையைத் திறந்த துணைக் கையின் மேல் வைத்து · இரண்டையும் ஒன்றாக உயர்த்தவும்",
+    "Bring both palms together · follow the video movement": "இரு உள்ளங்கைகளையும் ஒன்றாகக் கொண்டுவந்து · காணொளி அசைவைப் பின்பற்றவும்",
+    "Handshape beside the head · repeat as demonstrated": "கைவடிவத்தைத் தலைக்கு அருகில் வைத்து · காட்டியபடி மீண்டும் செய்யவும்",
+    "Kinship handshape beside the face · copy the official lesson": "உறவைக் குறிக்கும் கைவடிவத்தை முகத்தருகே வைத்து · அதிகாரப்பூர்வ பாடத்தைப் பின்பற்றவும்",
+    "Link both hands · repeat with the demonstrated orientation": "இரு கைகளையும் இணைத்து · காட்டிய திசையில் மீண்டும் செய்யவும்",
+    "Use both hands together · move outward as demonstrated": "இரு கைகளையும் ஒன்றாகப் பயன்படுத்தி · காட்டியபடி வெளியே நகர்த்தவும்",
+    "One-hand number shape · hold steady": "ஒரு கை எண் வடிவம் · நிலையாகப் பிடிக்கவும்",
+    "Two-finger number shape · hold steady": "இரு விரல் எண் வடிவம் · நிலையாகப் பிடிக்கவும்",
+    "Open five-finger handshape · hold steady": "ஐந்து விரல்களும் திறந்த கைவடிவம் · நிலையாகப் பிடிக்கவும்",
+    "One-hand number shape · match the exact fingers in the video": "ஒரு கை எண் வடிவம் · காணொளியில் உள்ள விரல்களைத் துல்லியமாகப் பொருத்தவும்",
+    "Hand at the upper chest · repeat the demonstrated movement": "கையை மேல் மார்பில் வைத்து · காட்டிய அசைவை மீண்டும் செய்யவும்",
+    "Direct the hand toward the affected area · show discomfort": "பாதிக்கப்பட்ட இடத்தை நோக்கிக் கையைக் காட்டி · அசௌகரிய உணர்வைக் காட்டவும்",
+    "Small gathered handshape · turn as demonstrated": "சிறிய ஒன்றுசேர்ந்த கைவடிவம் செய்து · காட்டியபடி திருப்பவும்",
+    "Dominant hand above an open support hand · repeat urgently": "முதன்மைக் கையைத் திறந்த துணைக் கையின் மேல் வைத்து · அவசரமாக மீண்டும் செய்யவும்",
+    "Open palm facing up · turn as demonstrated": "திறந்த உள்ளங்கையை மேல்நோக்கி வைத்து · காட்டியபடி திருப்பவும்",
+    "Open hands apart · alternate the demonstrated movement": "திறந்த கைகளைப் பிரித்து வைத்து · காட்டிய அசைவை மாறிமாறி செய்யவும்",
+    "Finger near the chin · repeat the demonstrated movement": "விரலைத் தாடையருகே வைத்து · காட்டிய அசைவை மீண்டும் செய்யவும்",
+    "Question expression with an open hand · follow the video": "திறந்த கையுடன் கேள்வி முகபாவம் காட்டி · காணொளியைப் பின்பற்றவும்",
+    "Enter fullscreen": "முழுத்திரையைத் திறக்கவும்",
+    "Exit fullscreen": "முழுத்திரையிலிருந்து வெளியேறவும்",
+    "Slow": "மெதுவாக",
+    "HAND FOCUS": "கை கவனம்",
+    "This GLB has no facial morph targets; head and neck movement provide non-manual cues.": "இந்த GLB-இல் முக வடிவ இலக்குகள் இல்லை; தலை மற்றும் கழுத்து அசைவு கை அல்லாத குறிப்புகளை வழங்குகிறது.",
+    "Open official demonstration": "அதிகாரப்பூர்வ விளக்கத்தைத் திறக்கவும்",
+    "Open on YouTube": "YouTube-ல் திறக்கவும்",
+    "Privacy-enhanced YouTube player": "தனியுரிமை மேம்படுத்திய YouTube பிளேயர்",
+    "Choose optional diagnostics": "விருப்ப கண்டறிதலைத் தேர்ந்தெடுக்கவும்",
+    "Privacy choices": "தனியுரிமை விருப்பங்கள்",
+    "Consent controls": "ஒப்புதல் கட்டுப்பாடுகள்",
+    "Optional diagnostics": "விருப்ப கண்டறிதல்",
+    "Product analytics": "தயாரிப்பு பகுப்பாய்வு",
+    "Client error reports": "கிளையன்ட் பிழை அறிக்கைகள்",
+    "Essential only": "அத்தியாவசியம் மட்டும்",
+    "Allow diagnostics": "கண்டறிதலை அனுமதிக்கவும்",
+    "Essential sessions and progress always work. Anonymous product events and client error reports stay off unless you allow them.": "அத்தியாவசிய அமர்வுகளும் முன்னேற்றமும் எப்போதும் செயல்படும். நீங்கள் அனுமதிக்காவிட்டால் பெயரில்லா தயாரிப்பு நிகழ்வுகளும் பிழை அறிக்கைகளும் முடக்கப்பட்டிருக்கும்.",
+    "Stores page and learning-flow events for 90 days with your account. No camera frames or sign references.": "பக்கம் மற்றும் கற்றல் நிகழ்வுகளை உங்கள் கணக்குடன் 90 நாட்கள் சேமிக்கிறது. கேமரா படங்கள் அல்லது சைகைக் குறிப்புகள் இல்லை.",
+    "Sends technical errors without default personal information when a monitoring DSN is configured.": "கண்காணிப்பு DSN அமைக்கப்பட்டால் இயல்புநிலை தனிப்பட்ட தகவல் இல்லாமல் தொழில்நுட்பப் பிழைகளை அனுப்புகிறது.",
+    "Ishare hit an unexpected error.": "Ishare-ல் எதிர்பாராத பிழை ஏற்பட்டது.",
+    "Reload the app to continue. Your saved progress is safe.": "தொடர செயலியை மீண்டும் ஏற்றவும். சேமித்த முன்னேற்றம் பாதுகாப்பாக உள்ளது.",
+    "Reload Ishare": "Ishare-ஐ மீண்டும் ஏற்றவும்",
+    "You’re offline. Downloaded pages and the on-device coach remain available.": "நீங்கள் இணையமின்றி உள்ளீர்கள். பதிவிறக்கிய பக்கங்களும் சாதனப் பயிற்சியாளரும் கிடைக்கும்.",
+    "2-Handed ISL Standard": "2-கை ISL தரநிலை",
+    "Adaptive Review": "தகவமைப்பு மதிப்பாய்வு",
+    "Assigned Modules": "ஒதுக்கப்பட்ட தொகுதிகள்",
+    "Assigned Tracks": "ஒதுக்கப்பட்ட தடங்கள்",
+    "Back to Dashboard": "முகப்புப்பலகைக்குத் திரும்பு",
+    "Cancel": "ரத்து செய்",
+    "Certified ISL Educator": "சான்றளிக்கப்பட்ட ISL கல்வியாளர்",
+    "Classroom name (e.g. Grade 4 - Sign Language Club)": "வகுப்பறையின் பெயர் (எ.கா. வகுப்பு 4 - சைகை மொழி மன்றம்)",
+    "Close modal": "சாளரத்தை மூடு",
+    "Community Signer / Learner": "சமூக சைகையாளர் / கற்பவர்",
+    "Contribute an ISL Sign": "ஒரு ISL சைகையை வழங்கவும்",
+    "Contribute sign to review queue": "மதிப்பாய்வு வரிசையில் சைகையைச் சேர்க்கவும்",
+    "Contribution Submitted": "பங்களிப்பு சமர்ப்பிக்கப்பட்டது",
+    "Core ISL Curriculum": "முதன்மை ISL பாடத்திட்டம்",
+    "Create a classroom, assign lesson tracks, and monitor student signing milestones. Designed for schools for the Deaf and inclusive educators.": "வகுப்பறையை உருவாக்கவும், பாடங்களை ஒதுக்கவும், மாணவர் சைகை மைல்கற்களைக் கண்காணிக்கவும். காதுகேளாதோர் பள்ளிகள் மற்றும் அனைவரையும் உள்ளடக்கிய ஆசிரியர்களுக்காக வடிவமைக்கப்பட்டது.",
+    "Create Classroom": "வகுப்பறையை உருவாக்கு",
+    "Daily Mistake Buster": "தினசரி தவறு திருத்தி",
+    "Deaf Native Signer": "காதுகேளாத தாய்மொழி சைகையாளர்",
+    "Describe any regional variations (e.g. Northern vs Southern ISL) or specific handshape nuances...": "பிராந்திய வேறுபாடுகள் (எ.கா. வடக்கு மற்றும் தெற்கு ISL) அல்லது குறிப்பிட்ட கை வடிவ நுணுக்கங்களை விவரிக்கவும்...",
+    "Done": "முடிந்தது",
+    "Drill these signs": "இந்த சைகைகளைப் பயிற்சி செய்யவும்",
+    "e.g. Hello, Teacher, Water": "எ.கா. வணக்கம், ஆசிரியர், தண்ணீர்",
+    "Enrolled Students": "சேர்க்கப்பட்ட மாணவர்கள்",
+    "Enter a name above to begin practice.": "பயிற்சியைத் தொடங்க மேலே ஒரு பெயரை உள்ளிடவும்.",
+    "ENTER CLASS CODE (E.G. ISL-XXXX)": "வகுப்புக் குறியீட்டை உள்ளிடவும் (எ.கா. ISL-XXXX)",
+    "Facial grammar:": "முக இலக்கணம்:",
+    "Focus on the signs you previously struggled with during quizzes and practice:": "வினாடி வினாக்கள் மற்றும் பயிற்சியின் போது நீங்கள் சிரமப்பட்ட சைகைகளில் கவனம் செலுத்துங்கள்:",
+    "How to Sign": "எவ்வாறு சைகை செய்வது",
+    "I agree and provide informed consent": "நான் ஒப்புக்கொண்டு தகவலறிந்த ஒப்புதலை வழங்குகிறேன்",
+    "I confirm that I am submitting landmark motion coordinates (not raw video). I consent to having this recording reviewed by Deaf educators and included in Ishare's community validation library.": "நான் அடையாள நகர்வு ஆயங்களை மட்டுமே சமர்ப்பிக்கிறேன் (மூல வீடியோ அல்ல) என்பதை உறுதிப்படுத்துகிறேன். காதுகேளாத ஆசிரியர்களால் இந்த பதிவு மதிப்பாய்வு செய்யப்பட்டு Ishare-ன் சமூக சரிபார்ப்பு நூலகத்தில் சேர்க்கப்பட நான் சம்மதிக்கிறேன்.",
+    "Inclusive ISL learning for schools": "பள்ளிகளுக்கான உள்ளடக்கிய ISL கற்றல்",
+    "Indian Sign Language uses a standardized two-handed manual alphabet. Master fingerspelling to communicate names, places, and unfamiliar vocabulary.": "இந்திய சைகை மொழி தரப்படுத்தப்பட்ட இரு கை எழுத்துக்களைப் பயன்படுத்துகிறது. பெயர்கள், இடங்கள் மற்றும் அறிமுகமில்லாத சொற்களைத் தெரிவிக்க விரல் உச்சரிப்பில் தேர்ச்சி பெறுங்கள்.",
+    "Informed Consent & Privacy": "தகவலறிந்த ஒப்புதல் & தனியுரிமை",
+    "Interactive Name & Word Speller": "ஊடாடும் பெயர் & சொல் உச்சரிப்பு",
+    "ISL FINGERSPELLING & NUMBERS": "ISL விரல் எழுத்துக்கள் & எண்கள்",
+    "Join Class": "வகுப்பில் சேரவும்",
+    "Linguistic Notes / Dialect Context": "மொழியியல் குறிப்புகள் / வட்டார வழக்கு சூழல்",
+    "Load 3D model": "3D மாதிரியை ஏற்றவும்",
+    "Loading classrooms...": "வகுப்பறைகள் ஏற்றப்படுகின்றன...",
+    "New Classroom": "புதிய வகுப்பறை",
+    "Next letter": "அடுத்த எழுத்து",
+    "No classrooms yet. Create one or join with a code above.": "இன்னும் வகுப்பறைகள் இல்லை. ஒன்றை உருவாக்கவும் அல்லது மேலே உள்ள குறியீட்டுடன் சேரவும்.",
+    "Peer-reviewed by Deaf educators": "காதுகேளாத கல்வியாளர்களால் மதிப்பாய்வு செய்யப்பட்டது",
+    "Previous letter": "முந்தைய எழுத்து",
+    "Quick Cue": "விரைவு குறிப்பு",
+    "Save Classroom": "வகுப்பறையைச் சேமி",
+    "Share invite code": "அழைப்புக் குறியீட்டைப் பகிரவும்",
+    "Sign Term / Word": "சைகைச் சொல்",
+    "Spell words and names in sign": "சைகையில் சொற்களையும் பெயர்களையும் உச்சரிக்கவும்",
+    "Assignment deadline (optional)": "ஒப்படைப்பு கடைசி தேதி (விருப்பத்திற்குரியது)",
+    "Camera practice. Press C to start or stop the camera, and M to mirror the preview.": "கேமரா பயிற்சி. கேமராவை தொடங்க அல்லது நிறுத்த C ஐ அழுத்தவும், முன்னோட்டத்தை பிரதிபலிக்க M ஐ அழுத்தவும்.",
+    "Export CSV": "CSV ஏற்றுமதி செய்",
+    "Most-missed signs": "அதிகம் தவறவிட்ட குறியீடுகள்",
+    "No missed-sign data yet.": "தவறவிட்ட குறியீடுகளின் தரவு இன்னும் இல்லை.",
+    "Submitted for independent Deaf/ISL educator review": "சுயாதீன காது கேளாதோர்/ISL ஆசிரியர் மதிப்பாய்வுக்கு சமர்ப்பிக்கப்பட்டது",
+    "Transcript note:": "படியெடுப்பு குறிப்பு:",
+    "Student Roster": "மாணவர் பட்டியல்",
+    "TEACHER & CLASSROOM MODE": "ஆசிரியர் & வகுப்பறை முறை",
+    "Thank you for sharing your knowledge. Your sign recording is now queued for validation by certified ISL educators.": "உங்கள் அறிவைப் பகிர்ந்ததற்கு நன்றி. உங்கள் சைகைப் பதிவு இப்போது சான்றளிக்கப்பட்ட ISL கல்வியாளர்களின் சரிபார்ப்புக்காக வரிசையில் உள்ளது.",
+    "TYPE A NAME (E.G. HARSHIKA)": "ஒரு பெயரை உள்ளிடவும் (எ.கா. HARSHIKA)",
+    "Type your name, hometown, or any word to see the step-by-step ISL fingerspelling sequence:": "படிப்படியான ISL விரல் உச்சரிப்பு வரிசையைக் காண உங்கள் பெயர், சொந்த ஊர் அல்லது ஏதேனும் ஒரு சொல்லைத் தட்டச்சு செய்யவும்:",
+    "with students to enroll them.": "மாணவர்களைச் சேர்க்க அவர்களுடன்.",
+    "Your Classrooms": "உங்கள் வகுப்பறைகள்",
+    "Your Contributor Role": "உங்கள் பங்களிப்பாளர் பங்கு",
+    "Side-by-side ON": "பக்கவாட்டு பார்வை இயக்கத்தில்",
+    "Side-by-side view": "பக்கவாட்டு பார்வை",
+    "Side-by-side avatar guide": "பக்கவாட்டு அவதார வழிகாட்டி",
+    "Mirror": "கண்ணாடி",
+    "Loop": "லூப்",
+    "Loop segment": "பிரிவு லூப்",
+    "Mirror view (so learners can copy from their own perspective)": "கண்ணாடி பார்வை (கற்பவர்கள் தங்கள் சொந்தக் கோணத்திலிருந்து நகலெடுக்க)",
+    "Loop the core sign motion without return to rest": "ஓய்வுக்குத் திரும்பாமல் முக்கிய சைகை இயக்கத்தை லூப் செய்யவும்",
+    "Loop core gesture segment": "முக்கிய சைகைப் பகுதியை லூப் செய்யவும்",
+    "Disable mirror view": "கண்ணாடி பார்வையை முடக்கு",
+    "Enable mirror view": "கண்ணாடி பார்வையை இயக்கு",
+    "Disable segment loop": "பிரிவு லூப்பை முடக்கு",
+    "Sign model: {target}": "சைகை மாதிரி: {target}",
+    "Toggle side-by-side view with 3D avatar": "3D அவதாரத்துடன் பக்கவாட்டு பார்வையை மாற்றவும்",
+    "✓ Excellent execution! No common learner mistakes detected in this recording.": "✓ சிறந்த செயல்முறை! இந்த பதிவில் பொதுவான கற்பவர் தவறுகள் எதுவும் கண்டறியப்படவில்லை.",
+    "Accuracy Metric": "துல்லிய அளவீடு",
+    "AI Practice Peer": "AI பயிற்சி இணை",
+    "Assign Directly to Classroom (Optional)": "வகுப்பறைக்கு நேரடியாக ஒதுக்குங்கள் (விருப்பமானது)",
+    "Click to add or remove signs": "சைகைகளைச் சேர்க்க அல்லது அகற்ற கிளிக் செய்க",
+    "Close curriculum builder": "பாடத்திட்ட உருவாக்குநரை மூடுக",
+    "Common learner pitfalls detected in your signing execution.": "உங்கள் சைகை செயல்பாட்டில் பொதுவான கற்பவர் குறைபாடுகள் கண்டறியப்பட்டன.",
+    "Curriculum Builder": "பாடத்திட்ட உருவாக்குநர்",
+    "Curriculum Title": "பாடத்திட்ட தலைப்பு",
+    "Description / Learning Goal": "விளக்கம் / கற்றல் குறிக்கோள்",
+    "Design custom ISL lesson packs tailored to your classroom.": "உங்கள் வகுப்பறைக்கு ஏற்ப தனிப்பயன் ISL பாடத் தொகுப்புகளை வடிவமைக்கவும்.",
+    "Do not assign yet": "இன்னும் ஒதுக்க வேண்டாம்",
+    "Download lesson signs to practice offline without internet connectivity.": "இணைய இணைப்பு இல்லாமல் ஆஃப்லைனில் பயிற்சி செய்ய பாடச் சைகைகளைப் பதிவிறக்கவும்.",
+    "e.g. Grade 4 - Everyday Conversations Pack": "எ.கா. வகுப்பு 4 - அன்றாட உரையாடல்கள் பேக்",
+    "Educator Corrective Guidance": "கல்வியாளர் திருத்தும் வழிகாட்டுதல்",
+    "Educator-Approved Reference": "கல்வியாளர்-அங்கீகரிக்கப்பட்ட குறிப்பு",
+    "Exit Room": "அறையிலிருந்து வெளியேறு",
+    "Finger articulation & orientation": "விரல் இயக்கம் மற்றும் திசை",
+    "Focus on fluid two-handed greetings and question facial grammar.": "சரளமாக இரண்டு கைகளால் வாழ்த்துதல் மற்றும் கேள்வி முக இலக்கணத்தில் கவனம் செலுத்துங்கள்.",
+    "Gesture timeline frame scrubber": "சைகை காலவரிசை பிரேம் ஸ்க்ரப்பர்",
+    "Gold Standard Reference": "தங்கத் தரக் குறிப்பு",
+    "Identified Common Mistakes": "அடையாளம் காணப்பட்ட பொதுவான தவறுகள்",
+    "Inspect granular performance across all 5 formational dimensions of Indian Sign Language.": "இந்திய சைகை மொழியின் அனைத்து 5 கட்டமைப்பு பரிமாணங்களிலும் செயல்திறனை விரிவாக ஆராயுங்கள்.",
+    "Inspect Performance Breakdown": "செயல்திறன் விவரங்களை ஆராயுங்கள்",
+    "Invite Peer": "இணையை அழைக்கவும்",
+    "ISLRTC Certified": "ISLRTC சான்றளிக்கப்பட்டது",
+    "Linguistic Differential Analysis": "மொழியியல் வேறுபாட்டு பகுப்பாய்வு",
+    "Linguistic Parameter Breakdown": "மொழியியல் அளவுரு முறிவு",
+    "Loading available vocabulary packs...": "கிடைக்கக்கூடிய சொற்களஞ்சியப் பொதிகள் ஏற்றப்படுகின்றன...",
+    "Local Camera": "உள்ளூர் கேமரா",
+    "Motion trajectory and height": "இயக்கப் பாதை மற்றும் உயரம்",
+    "Next frame": "அடுத்த பிரேம்",
+    "Offline Ready": "आஃப்லைனில் தயார்",
+    "Offline Vocabulary Packs": "ஆஃப்லைன் சொற்களஞ்சியப் பொதிகள்",
+    "Overall Match": "ஒட்டுமொத்த பொருத்தம்",
+    "Peer Accuracy": "இணையின் துல்லியம்",
+    "Peer Signer (Signer 2)": "இணை சைகையாளர் (சைகையாளர் 2)",
+    "Practice Indian Sign Language live with a peer or conversational practice partner in real time.": "நிகழ்நேரத்தில் ஒரு இணை அல்லது உரையாடல் பயிற்சி கூட்டாளருடன் இந்திய சைகை மொழியை நேரலையாக பயிற்சி செய்யுங்கள்.",
+    "Previous frame": "முந்தைய பிரேம்",
+    "Re-record": "மீண்டும் பதிவுசெய்",
+    "Remedy:": "தீர்வு:",
+    "Remove Pack": "தொகுப்பை அகற்று",
+    "Side-by-side comparison between your recorded gesture and the educator-verified gold standard.": "உங்கள் பதிவுசெய்யப்பட்ட சைகைக்கும் கல்வியாளரால் சரிபார்க்கப்பட்ட தங்கத் தரத்திற்கும் இடையேயான ஒப்பீடு.",
+    "Sign Performance Comparator": "சைகை செயல்திறன் ஒப்பீட்டாளர்",
+    "Sign Performance Comparison": "சைகை செயல்திறன் ஒப்பீடு",
+    "Solo Camera Practice": "தனி கேமரா பயிற்சி",
+    "Status:": "நிலை:",
+    "Synchronous Peer Practice": "ஒத்திசைவான இணை பயிற்சி",
+    "Tandem Coordination Status": "கூட்டு ஒருங்கிணைப்பு நிலை",
+    "Tandem Synchrony": "கூட்டு ஒத்திசைவு",
+    "Target Sign:": "இலக்கு சைகை:",
+    "Temporal alignment & pause rhythm": "நேர சீரமைப்பு மற்றும் இடைநிறுத்த தாளம்",
+    "Two-Person Live Signing Room": "இரு நபர் நேரலை சைகை அறை",
+    "Two-Person Practice Room": "இரு நபர் பயிற்சி அறை",
+    "What was observed": "என்ன கவனிக்கப்பட்டது",
+    "You (Signer 1)": "நீங்கள் (சைகையாளர் 1)",
+    "Your Accuracy": "உங்கள் துல்லியம்",
+    "Your Recorded Motion": "உங்கள் பதிவுசெய்யப்பட்ட இயக்கம்",
+    "Got it": "புரிந்தது",
+    "Replay the 3D signer and camera coaching tips.": "3D சைகை வழிகாட்டி மற்றும் கேமரா பயிற்சி குறிப்புகளை மீண்டும் பார்க்கவும்.",
+    "Reset onboarding guides": "வழிகாட்டி குறிப்புகளை மீட்டமைக்கவும்"
+  },
+  "templates": [
+    [
+      "Namaste, {name}.",
+      "வணக்கம், {name}."
+    ],
+    [
+      "{count} day streak",
+      "{count} நாள் தொடர்"
+    ],
+    [
+      "{count} more to reach this week’s goal",
+      "இந்த வார இலக்கை அடைய இன்னும் {count}"
+    ],
+    [
+      "Level {level} of 100",
+      "100 இல் நிலை {level}"
+    ],
+    [
+      "{count}/100 complete",
+      "{count}/100 முடிந்தது"
+    ],
+    [
+      "Levels {start} to {end}",
+      "நிலைகள் {start} முதல் {end}"
+    ],
+    [
+      "Level {level}",
+      "நிலை {level}"
+    ],
+    [
+      "Play level {level}",
+      "நிலை {level}-ஐ விளையாடுங்கள்"
+    ],
+    [
+      "Reach {count} mastered levels",
+      "{count} முடித்த நிலைகளை அடையுங்கள்"
+    ],
+    [
+      "{count} days",
+      "{count} நாட்கள்"
+    ],
+    [
+      "{count} seconds",
+      "{count} விநாடிகள்"
+    ],
+    [
+      "Sign option {letter}",
+      "சைகை விருப்பம் {letter}"
+    ],
+    [
+      "Correct — the answer is {answer}.",
+      "சரி — பதில் {answer}."
+    ],
+    [
+      "Not quite. The correct answer is {answer}.",
+      "சரியாக இல்லை. சரியான பதில் {answer}."
+    ],
+    [
+      "{count}-sign four-part assessment",
+      "{count}-சைகை நான்கு பகுதி மதிப்பீடு"
+    ],
+    [
+      "{lesson} — level {level}, question {question}: {prompt}",
+      "{lesson} — நிலை {level}, கேள்வி {question}: {prompt}"
+    ],
+    [
+      "Which avatar option correctly communicates this meaning: {meaning}?",
+      "இந்தப் பொருளைச் சரியாகத் தெரிவிக்கும் அவதார் விருப்பம் எது: {meaning}?"
+    ],
+    [
+      "In this situation, which ISL sign or sequence should you use: {scenario}?",
+      "இந்தச் சூழலில் எந்த ISL சைகை அல்லது தொடரைப் பயன்படுத்த வேண்டும்: {scenario}?"
+    ],
+    [
+      "How many individual signs are in the taught sequence “{sentence}”?",
+      "கற்பிக்கப்பட்ட “{sentence}” தொடரில் எத்தனை தனிச் சைகைகள் உள்ளன?"
+    ],
+    [
+      "In “{sentence}”, which sequence position contains the “{sign}” sign?",
+      "“{sentence}” தொடரில் “{sign}” சைகை எந்த இடத்தில் உள்ளது?"
+    ],
+    [
+      "According to the taught ISL entry, how many hands are active in “{sign}”?",
+      "கற்பிக்கப்பட்ட ISL பதிவின்படி “{sign}” சைகையில் எத்தனை கைகள் செயல்படுகின்றன?"
+    ],
+    [
+      "Where is the main signing location for the taught “{sign}” entry?",
+      "கற்பிக்கப்பட்ட “{sign}” சைகையின் முக்கிய இடம் எது?"
+    ],
+    [
+      "Which movement pattern distinguishes the taught “{sign}” sign?",
+      "எந்த அசைவு முறை கற்பிக்கப்பட்ட “{sign}” சைகையை வேறுபடுத்துகிறது?"
+    ],
+    [
+      "Which palm or finger orientation is stored for the taught “{sign}” sign?",
+      "கற்பிக்கப்பட்ட “{sign}” சைகைக்கு எந்த உள்ளங்கை அல்லது விரல் திசை பதிவு செய்யப்பட்டுள்ளது?"
+    ],
+    [
+      "Continue at level {level} of 100 in this session.",
+      "இந்த அமர்வில் 100 இல் நிலை {level}-இலிருந்து தொடருங்கள்."
+    ],
+    [
+      "{completed}/100 complete - Next level {level}",
+      "{completed}/100 முடிந்தது - அடுத்த நிலை {level}"
+    ],
+    [
+      "Level {level} is complete. The next level unlocks after this result is saved.",
+      "நிலை {level} முடிந்தது. இந்த முடிவு சேமித்ததும் அடுத்த நிலை திறக்கும்."
+    ],
+    [
+      "You need {count} correct answers to complete this level.",
+      "இந்த நிலையை முடிக்க {count} சரியான பதில்கள் தேவை."
+    ],
+    [
+      "Attempt {attempt} saved · Best {score}%",
+      "முயற்சி {attempt} சேமிக்கப்பட்டது · சிறந்தது {score}%"
+    ],
+    [
+      "Start level {level}",
+      "நிலை {level}-ஐத் தொடங்குங்கள்"
+    ],
+    [
+      "You scored {score}%",
+      "நீங்கள் {score}% பெற்றீர்கள்"
+    ],
+    [
+      "Previewing sign option {letter}",
+      "சைகை விருப்பம் {letter} முன்னோட்டம்"
+    ],
+    [
+      "{count} hands detected — only one signer should be in the frame.",
+      "{count} கைகள் கண்டறியப்பட்டன — சட்டகத்தில் ஒரு சைகையாளர் மட்டுமே இருக்க வேண்டும்."
+    ],
+    [
+      "{count} hand tracked — ready to record.",
+      "{count} கை கண்காணிக்கப்பட்டது — பதிவு செய்யத் தயார்."
+    ],
+    [
+      "{count} hands tracked — ready to record.",
+      "{count} கைகள் கண்காணிக்கப்பட்டன — பதிவு செய்யத் தயார்."
+    ],
+    [
+      "I think you are signing {sign}.",
+      "நீங்கள் {sign} சைகை செய்கிறீர்கள் என நினைக்கிறேன்."
+    ],
+    [
+      "This looks equally close to {first} and {second}.",
+      "இது {first} மற்றும் {second} இரண்டுக்கும் சமமாக நெருக்கமாக உள்ளது."
+    ],
+    [
+      "Imported 3D ISL signer guide for {term}. {cue}",
+      "{term}-க்கான இறக்குமதி செய்யப்பட்ட 3D ISL சைகையாளர் வழிகாட்டி. {cue}"
+    ],
+    [
+      "All community sign submissions in this category have been processed.",
+      "இந்த வகையிலான அனைத்து சமூக சைகை சமர்ப்பிப்புகளும் செயலாக்கப்பட்டன."
+    ],
+    [
+      "Approve Sign",
+      "சைகையை அங்கீகரிக்கவும்"
+    ],
+    [
+      "COMMUNITY GOVERNANCE",
+      "சமூக ஆளுகை"
+    ],
+    [
+      "Contributor Notes:",
+      "பங்களிப்பாளர் குறிப்புகள்:"
+    ],
+    [
+      "Daily notifications",
+      "தினசரி அறிவிப்புகள்"
+    ],
+    [
+      "Daily Streak Reminders",
+      "தினசரி தொடர் நினைவூட்டல்கள்"
+    ],
+    [
+      "e.g. Accurate wrist movement and finger shape verified...",
+      "எ.கா. துல்லியமான மணிக்கட்டு அசைவு மற்றும் விரல் வடிவம் சரிபார்க்கப்பட்டது..."
+    ],
+    [
+      "Filter by sign category",
+      "சைகை வகை வாரியாக வடிகட்டவும்"
+    ],
+    [
+      "Filter:",
+      "வடிகட்டு:"
+    ],
+    [
+      "Habit & Practice",
+      "பழக்கம் மற்றும் பயிற்சி"
+    ],
+    [
+      "Indian Sign Language Visual Dictionary",
+      "இந்திய சைகை மொழி காட்சி அகராதி"
+    ],
+    [
+      "ISLRTC OFFICIAL DICTIONARY",
+      "ISLRTC அதிகாரப்பூர்வ அகராதி"
+    ],
+    [
+      "Loading contributions...",
+      "பங்களிப்புகள் ஏற்றப்படுகின்றன..."
+    ],
+    [
+      "No matching signs found",
+      "பொருந்தும் சைகைகள் எதுவும் கிடைக்கவில்லை"
+    ],
+    [
+      "Observe handshape, movement trajectory, and facial grammar above.",
+      "மேலே உள்ள கைவடிவம், இயக்கப் பாதை மற்றும் முக இலக்கணத்தைக் கவனியுங்கள்."
+    ],
+    [
+      "Official ISLRTC Portal",
+      "அதிகாரப்பூர்வ ISLRTC போர்டல்"
+    ],
+    [
+      "Official reference",
+      "அதிகாரப்பூர்வ குறிப்பு"
+    ],
+    [
+      "Official video demonstration available",
+      "அதிகாரப்பூர்வ வீடியோ செயல்விளக்கம் உள்ளது"
+    ],
+    [
+      "Practice sign →",
+      "சைகையைப் பயிற்சி செய்யுங்கள் →"
+    ],
+    [
+      "Preferred reminder time",
+      "விருப்பமான நினைவூட்டல் நேரம்"
+    ],
+    [
+      "Refresh Queue",
+      "வரிசையைப் புதுப்பிக்கவும்"
+    ],
+    [
+      "Reject",
+      "நிராகரி"
+    ],
+    [
+      "Replay avatar sign",
+      "அவதார் சைகையை மீண்டும் இயக்கு"
+    ],
+    [
+      "Review Feedback:",
+      "மதிப்பாய்வு கருத்து:"
+    ],
+    [
+      "Review landmark sequences recorded by community members and educators before they are approved for platform training.",
+      "தளப் பயிற்சிக்காக அங்கீகரிக்கப்படுவதற்கு முன்பு சமூக உறுப்பினர்கள் மற்றும் கல்வியாளர்களால் பதிவுசெய்யப்பட்ட அடையாள வரிசைகளை மதிப்பாய்வு செய்யவும்."
+    ],
+    [
+      "Reviewer Feedback",
+      "மதிப்பாய்வாளர் கருத்து"
+    ],
+    [
+      "Search ISL dictionary",
+      "ISL அகராதியைத் தேடுங்கள்"
+    ],
+    [
+      "Search signs, words, or meanings...",
+      "சைகைகள், சொற்கள் அல்லது அர்த்தங்களைத் தேடுங்கள்..."
+    ],
+    [
+      "Search standard ISL signs with click-to-load video demonstrations from the Indian Sign Language Research and Training Centre (ISLRTC).",
+      "இந்திய சைகை மொழி ஆராய்ச்சி மற்றும் பயிற்சி மையத்திலிருந்து (ISLRTC) கிளிக் செய்து பார்க்கும் வீடியோ செயல்விளக்கங்களுடன் நிலையான ISL சைகைகளைத் தேடுங்கள்."
+    ],
+    [
+      "Select reminder time",
+      "நினைவூட்டல் நேரத்தைத் தேர்ந்தெடுக்கவும்"
+    ],
+    [
+      "Sign Contribution Moderation",
+      "சைகை பங்களிப்பு மதிப்பாய்வு"
+    ],
+    [
+      "Sign contribution moderation is reserved for certified educators and verified Deaf native signers.",
+      "சைகை பங்களிப்பு மதிப்பாய்வு சான்றளிக்கப்பட்ட கல்வியாளர்கள் மற்றும் சரிபார்க்கப்பட்ட காது கேளாத சொந்த சைகையாளர்களுக்கு ஒதுக்கப்பட்டுள்ளது."
+    ],
+    [
+      "Sign-Back Avatar Coach",
+      "சைன்-பேக் அவதார் பயிற்சியாளர்"
+    ],
+    [
+      "Sign-Back avatar mode",
+      "சைன்-பேக் அவதார் பயன்முறை"
+    ],
+    [
+      "Try adjusting your search query or selecting \"All\" categories.",
+      "உங்கள் தேடல் வினவலைச் சரிசெய்ய முயற்சிக்கவும் அல்லது \"அனைத்தும்\" வகைகளைத் தேர்ந்தெடுக்கவும்."
+    ],
+    [
+      "Verified Reviewer",
+      "சரிபார்க்கப்பட்ட மதிப்பாய்வாளர்"
+    ],
+    [
+      "Verified Reviewers Only",
+      "சரிபார்க்கப்பட்ட மதிப்பாய்வாளர்கள் மட்டும்"
+    ],
+    [
+      "Watch the avatar demonstrate, then sign it back to your camera",
+      "அவதார் செய்து காட்டுவதைக் கவனியுங்கள், பின்னர் உங்கள் கேமராவிற்கு மீண்டும் சைகை செய்யுங்கள்"
+    ],
+    [
+      "Weak signs:",
+      "பலவீனமான சைகைகள்:"
+    ],
+    [
+      "ACCESS CONTROL & GOVERNANCE",
+      "அணுகல் கட்டுப்பாடு மற்றும் ஆளுகை"
+    ],
+    [
+      "Actor",
+      "செயலாற்றுநர்"
+    ],
+    [
+      "Admin Secret (Required)",
+      "நிர்வாக ரகசியம் (தேவை)"
+    ],
+    [
+      "Administrative Access Restricted",
+      "நிர்வாக அணுகல் தடைசெய்யப்பட்டுள்ளது"
+    ],
+    [
+      "Administrative Audit Log",
+      "நிர்வாக தணிக்கை பதிவு"
+    ],
+    [
+      "Approved for AI Training",
+      "AI பயிற்சிக்காக அங்கீகரிக்கப்பட்டது"
+    ],
+    [
+      "Audit Reason",
+      "தணிக்கை காரணம்"
+    ],
+    [
+      "COMMUNITY EMPOWERMENT",
+      "சமூக வலுவூட்டல்"
+    ],
+    [
+      "Contribute New Sign",
+      "புதிய சைகையை பங்களிக்கவும்"
+    ],
+    [
+      "Contributor Dashboard",
+      "பங்களிப்பாளர் முகப்புப்பலகை"
+    ],
+    [
+      "e.g. Verified ISL educator certification",
+      "எ.கா. சரிபார்க்கப்பட்ட ISL கல்வியாளர் சான்றிதழ்"
+    ],
+    [
+      "Each sign requires approval from two independent verified reviewers.",
+      "ஒவ்வொரு சைகைக்கும் இரண்டு சுயாதீன சரிபார்க்கப்பட்ட மதிப்பாய்வாளர்களின் ஒப்புதல் தேவை."
+    ],
+    [
+      "Edit Role",
+      "பங்கைத் திருத்தவும்"
+    ],
+    [
+      "Editing:",
+      "திருத்துகிறது:"
+    ],
+    [
+      "Enter ADMIN_SECRET",
+      "ADMIN_SECRET-ஐ உள்ளிடவும்"
+    ],
+    [
+      "Help build the open Indian Sign Language dataset by recording signs with your camera.",
+      "உங்கள் கேமரா மூலம் சைகைகளைப் பதிவுசெய்து திறந்த இந்திய சைகை மொழி தரவுத்தொகுப்பை உருவாக்க உதவுங்கள்."
+    ],
+    [
+      "Learner (Standard)",
+      "கற்பவர் (நிலையானது)"
+    ],
+    [
+      "Loading administrative records...",
+      "நிர்வாகப் பதிவுகள் ஏற்றப்படுகின்றன..."
+    ],
+    [
+      "Loading your submissions...",
+      "உங்கள் சமர்ப்பிப்புகள் ஏற்றப்படுகின்றன..."
+    ],
+    [
+      "Manage platform permissions with strict administrative verification and inspect the immutable audit trail.",
+      "கடுமையான நிர்வாக சரிபார்ப்புடன் இயங்குதள அனுமதிகளை நிர்வகிக்கவும் மற்றும் மாறாத தணிக்கைப் பதிவை ஆய்வு செய்யவும்."
+    ],
+    [
+      "Modify Permissions",
+      "அனுமதிகளை மாற்றவும்"
+    ],
+    [
+      "New Role",
+      "புதிய பங்கு"
+    ],
+    [
+      "No role changes recorded in the audit log yet.",
+      "தணிக்கைப் பதிவில் இதுவரை எந்தப் பங்கு மாற்றங்களும் பதிவு செய்யப்படவில்லை."
+    ],
+    [
+      "No signs contributed yet",
+      "இதுவரை எந்த சைகைகளும் பங்களிக்கப்படவில்லை"
+    ],
+    [
+      "Pending Review",
+      "மதிப்பாய்வு நிலுவையில் உள்ளது"
+    ],
+    [
+      "Platform Users",
+      "இயங்குதளப் பயனர்கள்"
+    ],
+    [
+      "Reason",
+      "காரணம்"
+    ],
+    [
+      "Record First Sign",
+      "முதல் சைகையைப் பதிவு செய்யவும்"
+    ],
+    [
+      "Authorized via authenticated administrator session.",
+      "அங்கீகரிக்கப்பட்ட நிர்வாகி அமர்வு மூலம் அங்கீகரிக்கப்பட்டது."
+    ],
+    [
+      "Reviewer Feedback:",
+      "மதிப்பாய்வாளர் கருத்து:"
+    ],
+    [
+      "Role Management & Audit Log",
+      "பங்கு மேலாண்மை மற்றும் தணிக்கைப் பதிவு"
+    ],
+    [
+      "Role management and audit logging are restricted to authorized personnel and verified educators.",
+      "பங்கு மேலாண்மை மற்றும் தணிக்கைப் பதிவு ஆகியவை அங்கீகரிக்கப்பட்ட பணியாளர்கள் மற்றும் சரிபார்க்கப்பட்ட கல்வியாளர்களுக்கு மட்டுமே கட்டுப்படுத்தப்பட்டுள்ளன."
+    ],
+    [
+      "Select a user from the list to modify their role.",
+      "பயனரின் பங்கை மாற்ற பட்டியலிலிருந்து ஒருவரைத் தேர்ந்தெடுக்கவும்."
+    ],
+    [
+      "Select any account to update permissions with admin verification.",
+      "நிர்வாக சரிபார்ப்புடன் அனுமதிகளைப் புதுப்பிக்க ஏதேனும் கணக்கைத் தேர்ந்தெடுக்கவும்."
+    ],
+    [
+      "Tamper-evident record of role transitions and permission grants.",
+      "பங்கு மாற்றங்கள் और அனுமதி வழங்கல்களின் சேதமடையாத பதிவு."
+    ],
+    [
+      "Target User",
+      "இலக்கு பயனர்"
+    ],
+    [
+      "Teacher (Classroom Creator)",
+      "ஆசிரியர் (வகுப்பறை உருவாக்கியவர்)"
+    ],
+    [
+      "Timestamp",
+      "நேரமுத்திரை"
+    ],
+    [
+      "Total Submissions",
+      "மொத்த சமர்ப்பிப்புகள்"
+    ],
+    [
+      "Track your recorded ISL signs, monitor independent educator reviews, and see your contributions enrich the dataset.",
+      "நீங்கள் பதிவுசெய்த ISL சைகைகளைக் கண்காணிக்கவும், சுயாதீன கல்வியாளர் மதிப்பாய்வுகளைக் கவனிக்கவும், உங்கள் பங்களிப்புகள் தரவுத்தொகுப்பை எவ்வாறு வளப்படுத்துகின்றன என்பதைப் பார்க்கவும்."
+    ],
+    [
+      "Transition",
+      "மாற்றம்"
+    ],
+    [
+      "User Roles",
+      "பயனர் பங்குகள்"
+    ],
+    [
+      "Verified Reviewer (Sign Moderator)",
+      "சரிபார்க்கப்பட்ட மதிப்பாய்வாளர் (சைகை நடுவர்)"
+    ],
+    [
+      "Your Submitted Signs",
+      "நீங்கள் சமர்ப்பித்த சைகைகள்"
+    ],
+    [
+      "All community sign submissions in this category have been processed.",
+      "இந்த வகையிலான அனைத்து சமூக சைகை சமர்ப்பிப்புகளும் செயலாக்கப்பட்டன."
+    ],
+    [
+      "Approve Sign",
+      "சைகையை அங்கீகரிக்கவும்"
+    ],
+    [
+      "COMMUNITY GOVERNANCE",
+      "சமூக ஆளுகை"
+    ],
+    [
+      "Contributor Notes:",
+      "பங்களிப்பாளர் குறிப்புகள்:"
+    ],
+    [
+      "Daily notifications",
+      "தினசரி அறிவிப்புகள்"
+    ],
+    [
+      "Daily Streak Reminders",
+      "தினசரி தொடர் நினைவூட்டல்கள்"
+    ],
+    [
+      "e.g. Accurate wrist movement and finger shape verified...",
+      "எ.கா. துல்லியமான மணிக்கட்டு அசைவு மற்றும் விரல் வடிவம் சரிபார்க்கப்பட்டது..."
+    ],
+    [
+      "Filter by sign category",
+      "சைகை வகை வாரியாக வடிகட்டவும்"
+    ],
+    [
+      "Filter:",
+      "வடிகட்டு:"
+    ],
+    [
+      "Habit & Practice",
+      "பழக்கம் மற்றும் பயிற்சி"
+    ],
+    [
+      "Indian Sign Language Visual Dictionary",
+      "இந்திய சைகை மொழி காட்சி அகராதி"
+    ],
+    [
+      "ISLRTC OFFICIAL DICTIONARY",
+      "ISLRTC அதிகாரப்பூர்வ அகராதி"
+    ],
+    [
+      "Loading contributions...",
+      "பங்களிப்புகள் ஏற்றப்படுகின்றன..."
+    ],
+    [
+      "No matching signs found",
+      "பொருந்தும் சைகைகள் எதுவும் கிடைக்கவில்லை"
+    ],
+    [
+      "Observe handshape, movement trajectory, and facial grammar above.",
+      "மேலே உள்ள கைவடிவம், இயக்கப் பாதை மற்றும் முக இலக்கணத்தைக் கவனியுங்கள்."
+    ],
+    [
+      "Official ISLRTC Portal",
+      "அதிகாரப்பூர்வ ISLRTC போர்டல்"
+    ],
+    [
+      "Official reference",
+      "அதிகாரப்பூர்வ குறிப்பு"
+    ],
+    [
+      "Official video demonstration available",
+      "அதிகாரப்பூர்வ வீடியோ செயல்விளக்கம் உள்ளது"
+    ],
+    [
+      "Practice sign →",
+      "சைகையைப் பயிற்சி செய்யுங்கள் →"
+    ],
+    [
+      "Preferred reminder time",
+      "விருப்பமான நினைவூட்டல் நேரம்"
+    ],
+    [
+      "Refresh Queue",
+      "வரிசையைப் புதுப்பிக்கவும்"
+    ],
+    [
+      "Reject",
+      "நிராகரி"
+    ],
+    [
+      "Replay avatar sign",
+      "அவதார் சைகையை மீண்டும் இயக்கு"
+    ],
+    [
+      "Review Feedback:",
+      "மதிப்பாய்வு கருத்து:"
+    ],
+    [
+      "Review landmark sequences recorded by community members and educators before they are approved for platform training.",
+      "தளப் பயிற்சிக்காக அங்கீகரிக்கப்படுவதற்கு முன்பு சமூக உறுப்பினர்கள் மற்றும் கல்வியாளர்களால் பதிவுசெய்யப்பட்ட அடையாள வரிசைகளை மதிப்பாய்வு செய்யவும்."
+    ],
+    [
+      "Reviewer Feedback",
+      "மதிப்பாய்வாளர் கருத்து"
+    ],
+    [
+      "Search ISL dictionary",
+      "ISL அகராதியைத் தேடுங்கள்"
+    ],
+    [
+      "Search signs, words, or meanings...",
+      "சைகைகள், சொற்கள் அல்லது அர்த்தங்களைத் தேடுங்கள்..."
+    ],
+    [
+      "Search standard ISL signs with click-to-load video demonstrations from the Indian Sign Language Research and Training Centre (ISLRTC).",
+      "இந்திய சைகை மொழி ஆராய்ச்சி மற்றும் பயிற்சி மையத்திலிருந்து (ISLRTC) கிளிக் செய்து பார்க்கும் வீடியோ செயல்விளக்கங்களுடன் நிலையான ISL சைகைகளைத் தேடுங்கள்."
+    ],
+    [
+      "Select reminder time",
+      "நினைவூட்டல் நேரத்தைத் தேர்ந்தெடுக்கவும்"
+    ],
+    [
+      "Sign Contribution Moderation",
+      "சைகை பங்களிப்பு மதிப்பாய்வு"
+    ],
+    [
+      "Sign contribution moderation is reserved for certified educators and verified Deaf native signers.",
+      "சைகை பங்களிப்பு மதிப்பாய்வு சான்றளிக்கப்பட்ட கல்வியாளர்கள் மற்றும் சரிபார்க்கப்பட்ட காது கேளாத சொந்த சைகையாளர்களுக்கு ஒதுக்கப்பட்டுள்ளது."
+    ],
+    [
+      "Sign-Back Avatar Coach",
+      "சைன்-பேக் அவதார் பயிற்சியாளர்"
+    ],
+    [
+      "Sign-Back avatar mode",
+      "சைன்-பேக் அவதார் பயன்முறை"
+    ],
+    [
+      "Try adjusting your search query or selecting \"All\" categories.",
+      "உங்கள் தேடல் வினவலைச் சரிசெய்ய முயற்சிக்கவும் அல்லது \"அனைத்தும்\" வகைகளைத் தேர்ந்தெடுக்கவும்."
+    ],
+    [
+      "Verified Reviewer",
+      "சரிபார்க்கப்பட்ட மதிப்பாய்வாளர்"
+    ],
+    [
+      "Verified Reviewers Only",
+      "சரிபார்க்கப்பட்ட மதிப்பாய்வாளர்கள் மட்டும்"
+    ],
+    [
+      "Watch the avatar demonstrate, then sign it back to your camera",
+      "அவதார் செய்து காட்டுவதைக் கவனியுங்கள், பின்னர் உங்கள் கேமராவிற்கு மீண்டும் சைகை செய்யுங்கள்"
+    ],
+    [
+      "Weak signs:",
+      "பலவீனமான சைகைகள்:"
+    ],
+    [
+      "ACCESS CONTROL & GOVERNANCE",
+      "அணுகல் கட்டுப்பாடு மற்றும் ஆளுகை"
+    ],
+    [
+      "Actor",
+      "செயலாற்றுநர்"
+    ],
+    [
+      "Admin Secret (Required)",
+      "நிர்வாக ரகசியம் (தேவை)"
+    ],
+    [
+      "Administrative Access Restricted",
+      "நிர்வாக அணுகல் தடைசெய்யப்பட்டுள்ளது"
+    ],
+    [
+      "Administrative Audit Log",
+      "நிர்வாக தணிக்கை பதிவு"
+    ],
+    [
+      "Approved for AI Training",
+      "AI பயிற்சிக்காக அங்கீகரிக்கப்பட்டது"
+    ],
+    [
+      "Audit Reason",
+      "தணிக்கை காரணம்"
+    ],
+    [
+      "COMMUNITY EMPOWERMENT",
+      "சமூக வலுவூட்டல்"
+    ],
+    [
+      "Contribute New Sign",
+      "புதிய சைகையை பங்களிக்கவும்"
+    ],
+    [
+      "Contributor Dashboard",
+      "பங்களிப்பாளர் முகப்புப்பலகை"
+    ],
+    [
+      "e.g. Verified ISL educator certification",
+      "எ.கா. சரிபார்க்கப்பட்ட ISL கல்வியாளர் சான்றிதழ்"
+    ],
+    [
+      "Each sign requires approval from two independent verified reviewers.",
+      "ஒவ்வொரு சைகைக்கும் இரண்டு சுயாதீன சரிபார்க்கப்பட்ட மதிப்பாய்வாளர்களின் ஒப்புதல் தேவை."
+    ],
+    [
+      "Edit Role",
+      "பங்கைத் திருத்தவும்"
+    ],
+    [
+      "Editing:",
+      "திருத்துகிறது:"
+    ],
+    [
+      "Enter ADMIN_SECRET",
+      "ADMIN_SECRET-ஐ உள்ளிடவும்"
+    ],
+    [
+      "Help build the open Indian Sign Language dataset by recording signs with your camera.",
+      "உங்கள் கேமரா மூலம் சைகைகளைப் பதிவுசெய்து திறந்த இந்திய சைகை மொழி தரவுத்தொகுப்பை உருவாக்க உதவுங்கள்."
+    ],
+    [
+      "Learner (Standard)",
+      "கற்பவர் (நிலையானது)"
+    ],
+    [
+      "Loading administrative records...",
+      "நிர்வாகப் பதிவுகள் ஏற்றப்படுகின்றன..."
+    ],
+    [
+      "Loading your submissions...",
+      "உங்கள் சமர்ப்பிப்புகள் ஏற்றப்படுகின்றன..."
+    ],
+    [
+      "Manage platform permissions with strict administrative verification and inspect the immutable audit trail.",
+      "கடுமையான நிர்வாக சரிபார்ப்புடன் இயங்குதள அனுமதிகளை நிர்வகிக்கவும் மற்றும் மாறாத தணிக்கைப் பதிவை ஆய்வு செய்யவும்."
+    ],
+    [
+      "Modify Permissions",
+      "அனுமதிகளை மாற்றவும்"
+    ],
+    [
+      "New Role",
+      "புதிய பங்கு"
+    ],
+    [
+      "No role changes recorded in the audit log yet.",
+      "தணிக்கைப் பதிவில் இதுவரை எந்தப் பங்கு மாற்றங்களும் பதிவு செய்யப்படவில்லை."
+    ],
+    [
+      "No signs contributed yet",
+      "இதுவரை எந்த சைகைகளும் பங்களிக்கப்படவில்லை"
+    ],
+    [
+      "Pending Review",
+      "மதிப்பாய்வு நிலுவையில் உள்ளது"
+    ],
+    [
+      "Platform Users",
+      "இயங்குதளப் பயனர்கள்"
+    ],
+    [
+      "Reason",
+      "காரணம்"
+    ],
+    [
+      "Record First Sign",
+      "முதல் சைகையைப் பதிவு செய்யவும்"
+    ],
+    [
+      "Authorized via authenticated administrator session.",
+      "அங்கீகரிக்கப்பட்ட நிர்வாகி அமர்வு மூலம் அங்கீகரிக்கப்பட்டது."
+    ],
+    [
+      "Reviewer Feedback:",
+      "மதிப்பாய்வாளர் கருத்து:"
+    ],
+    [
+      "Role Management & Audit Log",
+      "பங்கு மேலாண்மை மற்றும் தணிக்கைப் பதிவு"
+    ],
+    [
+      "Role management and audit logging are restricted to authorized personnel and verified educators.",
+      "பங்கு மேலாண்மை மற்றும் தணிக்கைப் பதிவு ஆகியவை அங்கீகரிக்கப்பட்ட பணியாளர்கள் மற்றும் சரிபார்க்கப்பட்ட கல்வியாளர்களுக்கு மட்டுமே கட்டுப்படுத்தப்பட்டுள்ளன."
+    ],
+    [
+      "Select a user from the list to modify their role.",
+      "பயனரின் பங்கை மாற்ற பட்டியலிலிருந்து ஒருவரைத் தேர்ந்தெடுக்கவும்."
+    ],
+    [
+      "Select any account to update permissions with admin verification.",
+      "நிர்வாக சரிபார்ப்புடன் அனுமதிகளைப் புதுப்பிக்க ஏதேனும் கணக்கைத் தேர்ந்தெடுக்கவும்."
+    ],
+    [
+      "Tamper-evident record of role transitions and permission grants.",
+      "பங்கு மாற்றங்கள் और அனுமதி வழங்கல்களின் சேதமடையாத பதிவு."
+    ],
+    [
+      "Target User",
+      "இலக்கு பயனர்"
+    ],
+    [
+      "Teacher (Classroom Creator)",
+      "ஆசிரியர் (வகுப்பறை உருவாக்கியவர்)"
+    ],
+    [
+      "Timestamp",
+      "நேரமுத்திரை"
+    ],
+    [
+      "Total Submissions",
+      "மொத்த சமர்ப்பிப்புகள்"
+    ],
+    [
+      "Track your recorded ISL signs, monitor independent educator reviews, and see your contributions enrich the dataset.",
+      "நீங்கள் பதிவுசெய்த ISL சைகைகளைக் கண்காணிக்கவும், சுயாதீன கல்வியாளர் மதிப்பாய்வுகளைக் கவனிக்கவும், உங்கள் பங்களிப்புகள் தரவுத்தொகுப்பை எவ்வாறு வளப்படுத்துகின்றன என்பதைப் பார்க்கவும்."
+    ],
+    [
+      "Transition",
+      "மாற்றம்"
+    ],
+    [
+      "User Roles",
+      "பயனர் பங்குகள்"
+    ],
+    [
+      "Verified Reviewer (Sign Moderator)",
+      "சரிபார்க்கப்பட்ட மதிப்பாய்வாளர் (சைகை நடுவர்)"
+    ],
+    [
+      "Your Submitted Signs",
+      "நீங்கள் சமர்ப்பித்த சைகைகள்"
+    ],
+    [
+      "Classroom Progress Report",
+      "வகுப்பறை முன்னேற்ற அறிக்கை"
+    ],
+    [
+      "Per-classroom completion, assessment scores, and weak-sign diagnostics",
+      "வகுப்பறை வாரியான நிறைவு, மதிப்பீட்டு மதிப்பெண்கள் மற்றும் பலவீன சைகை கண்டறிதல்"
+    ],
+    [
+      "Class Average",
+      "வகுப்பு சராசரி"
+    ],
+    [
+      "Active Students",
+      "செயலில் உள்ள மாணவர்கள்"
+    ],
+    [
+      "Track Completion",
+      "பாடத்திட்ட நிறைவு"
+    ],
+    [
+      "Total Class XP",
+      "மொத்த வகுப்பு XP"
+    ],
+    [
+      "Module Breakdown",
+      "பகுதி விவரம்"
+    ],
+    [
+      "Spaced-repetition review reminders",
+      "இடைவெளி-மீள்பார்வை நினைவூட்டல்கள்"
+    ],
+    [
+      "Toggle spaced-repetition review reminders",
+      "இடைவெளி-மீள்பார்வை நினைவூட்டல்களை மாற்று"
+    ],
+    [
+      "Delivery channel",
+      "அனுப்பும் வழி"
+    ],
+    [
+      "Spaced-repetition reminder channel",
+      "இடைவெளி-மீள்பார்வை நினைவூட்டல் வழி"
+    ],
+    [
+      "Email",
+      "மின்னஞ்சல்"
+    ],
+    [
+      "Browser Push",
+      "உலாவி புஷ்"
+    ],
+    [
+      "Email & Browser Push",
+      "மின்னஞ்சல் மற்றும் உலாவி புஷ்"
+    ],
+    [
+      "Admin secret",
+      "நிர்வாக ரகசியம்"
+    ],
+    [
+      "Requires an authenticated administrator session and ADMIN_SECRET.",
+      "அங்கீகரிக்கப்பட்ட நிர்வாகி அமர்வு மற்றும் ADMIN_SECRET தேவை."
+    ]
+  ]
+}

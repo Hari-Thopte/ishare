@@ -1,0 +1,479 @@
+/* 3D Signer Avatar & Motion Visualization Styles */
+
+.sign-visual--compact {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.sign-visual--compact .sign-stage {
+  position: absolute;
+  top: -0.1rem;
+  left: 0.7rem;
+  width: 22rem;
+  height: 19rem;
+  scale: 0.46;
+  transform-origin: left top;
+}
+
+.sign-visual--compact .sign-arrow {
+  display: none;
+}
+
+.sign-avatar-stage {
+  position: relative;
+  display: grid;
+  width: min(22rem, 82vw);
+  min-height: 29rem;
+  place-items: center;
+}
+
+.sign-avatar-3d {
+  display: block;
+  width: 100%;
+  max-height: 30rem;
+  overflow: visible;
+}
+
+.sign-avatar-3d--webgl {
+  position: relative;
+  height: 29rem;
+  max-height: none;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(31, 35, 32, 0.1);
+  border-radius: 2rem;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(255, 255, 255, 0.72) 0 22%, rgba(255, 255, 255, 0.24) 48%, transparent 72%),
+    linear-gradient(145deg, rgba(207, 231, 125, 0.74), rgba(165, 202, 226, 0.62) 55%, rgba(204, 174, 221, 0.58));
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.52),
+    inset 0 -5rem 7rem rgba(56, 115, 95, 0.08),
+    0 18px 42px rgba(31, 35, 32, 0.1);
+}
+
+.sign-avatar-3d--webgl canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.sign-avatar-3d--loading {
+  display: grid;
+  place-content: center;
+  place-items: center;
+  gap: 0.75rem;
+}
+
+.sign-avatar-loading-spinner {
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 3px solid rgba(31, 35, 32, 0.14);
+  border-top-color: var(--coral);
+  border-radius: 999px;
+  animation: avatar-loading-spin 0.8s linear infinite;
+}
+
+.sign-avatar-loading-label {
+  color: var(--ink);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.landing-avatar-frame > .sign-avatar-3d--webgl {
+  height: 100%;
+  border: 0;
+  border-radius: 2.6rem;
+}
+
+.sign-avatar-rig-badge {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  border: 1px solid rgba(31, 35, 32, 0.08);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  padding: 0.45rem 0.7rem;
+  color: var(--ink);
+  font-size: 0.58rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 20px rgba(31, 35, 32, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.sign-avatar-controls {
+  position: absolute;
+  z-index: 4;
+  bottom: 0.75rem;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  max-width: calc(100% - 1.5rem);
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border: 1px solid rgba(31, 35, 32, 0.1);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0.4rem;
+  box-shadow: 0 12px 30px rgba(31, 35, 32, 0.14);
+  transform: translateX(-50%);
+  backdrop-filter: blur(12px);
+}
+
+.sign-avatar-controls button,
+.sign-avatar-speed-control {
+  display: inline-flex;
+  min-height: 2.1rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  border: 1px solid rgba(31, 35, 32, 0.1);
+  border-radius: 0.7rem;
+  background: rgba(255, 255, 255, 0.76);
+  padding: 0.42rem 0.58rem;
+  color: var(--ink);
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.sign-avatar-controls button {
+  cursor: pointer;
+}
+
+.sign-avatar-controls button:hover,
+.sign-avatar-controls button:focus-visible {
+  border-color: var(--coral);
+  background: white;
+  outline: none;
+}
+
+.sign-avatar-controls button.is-active {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+
+.sign-avatar--mirrored canvas {
+  transform: scaleX(-1);
+}
+
+.sign-avatar-speed-control {
+  padding-right: 0.35rem;
+}
+
+.sign-avatar-speed-control span {
+  font-size: 0.56rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sign-avatar-speed-control select {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  outline: none;
+}
+
+.sign-avatar-3d--webgl:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  background: #f4f5ed;
+}
+
+.sign-avatar-3d--webgl:fullscreen .sign-avatar-controls {
+  bottom: 1.25rem;
+}
+
+.sign-avatar-arm {
+  transform-box: view-box;
+  will-change: transform;
+}
+
+.sign-avatar-hand-focus {
+  filter: drop-shadow(0 10px 16px rgba(31, 35, 32, 0.16));
+}
+
+.sign-avatar-focus-path,
+.sign-avatar-motion-path {
+  stroke-dasharray: 10 8;
+  animation: avatar-motion-dash 0.8s linear infinite;
+}
+
+.motion-wave .sign-avatar-arm--right {
+  animation: avatar-wave 1.3s ease-in-out infinite;
+}
+.motion-lift .sign-avatar-arm--right {
+  animation: avatar-lift 1.55s ease-in-out infinite;
+}
+.motion-outward .sign-avatar-arm--right {
+  animation: avatar-outward 1.55s ease-in-out infinite;
+}
+.motion-tap .sign-avatar-arm--right {
+  animation: avatar-tap 1.15s ease-in-out infinite;
+}
+.motion-to-mouth .sign-avatar-arm--right {
+  animation: avatar-to-mouth 1.45s ease-in-out infinite;
+}
+.motion-lift-together .sign-avatar-arm {
+  animation: avatar-lift 1.5s ease-in-out infinite;
+}
+.motion-press .sign-avatar-arm--left {
+  animation: avatar-press-left 1.35s ease-in-out infinite;
+}
+.motion-press .sign-avatar-arm--right {
+  animation: avatar-press-right 1.35s ease-in-out infinite;
+}
+.motion-link .sign-avatar-arm--left {
+  animation: avatar-link-left 1.4s ease-in-out infinite;
+}
+.motion-link .sign-avatar-arm--right {
+  animation: avatar-link-right 1.4s ease-in-out infinite;
+}
+.motion-two-out .sign-avatar-arm--left {
+  animation: avatar-out-left 1.45s ease-in-out infinite;
+}
+.motion-two-out .sign-avatar-arm--right {
+  animation: avatar-out-right 1.45s ease-in-out infinite;
+}
+.motion-to-body .sign-avatar-arm--right {
+  animation: avatar-to-body 1.4s ease-in-out infinite;
+}
+.motion-turn .sign-avatar-arm--right {
+  animation: avatar-turn 1.45s ease-in-out infinite;
+}
+.motion-tap-down .sign-avatar-arm--right {
+  animation: avatar-tap-down 1.1s ease-in-out infinite;
+}
+.motion-alternate .sign-avatar-arm--left {
+  animation: avatar-alt-left 1.35s ease-in-out infinite;
+}
+.motion-alternate .sign-avatar-arm--right {
+  animation: avatar-alt-right 1.35s ease-in-out infinite;
+}
+
+.sign-motion-label {
+  position: absolute;
+  right: 0.8rem;
+  bottom: 4.35rem;
+  border: 1px solid rgba(31, 35, 32, 0.08);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  padding: 0.45rem 0.75rem;
+  color: var(--ink);
+  font-size: 0.61rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 22px rgba(31, 35, 32, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+.sign-visual--compact .sign-avatar-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.sign-visual--compact .sign-avatar-3d {
+  height: 100%;
+}
+.sign-visual--compact .sign-avatar-3d--webgl {
+  border-radius: 1.2rem;
+}
+.sign-visual--compact .sign-avatar-rig-badge {
+  display: none;
+}
+.sign-visual--compact .sign-motion-label {
+  display: none;
+}
+
+.sign-sequence-visual--compact .sign-visual--compact {
+  position: relative;
+  inset: auto;
+  height: 17rem;
+}
+
+.sign-sequence-visual--compact .sign-visual--compact .sign-avatar-stage {
+  position: relative;
+  top: auto;
+  left: auto;
+  width: min(22rem, 100%);
+  height: 17rem;
+  min-height: 17rem;
+  margin-inline: auto;
+}
+
+.sign-sequence-visual--compact .sign-visual--compact .sign-avatar-3d {
+  height: 17rem;
+}
+
+@keyframes avatar-wave {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes avatar-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes avatar-motion-dash {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+@keyframes avatar-lift {
+  0%,
+  100% {
+    transform: translateY(9px);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+@keyframes avatar-outward {
+  0%,
+  100% {
+    transform: translate(-12px, 8px) rotate(-3deg);
+  }
+  55% {
+    transform: translate(18px, -8px) rotate(5deg);
+  }
+}
+@keyframes avatar-tap {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-9px);
+  }
+}
+@keyframes avatar-to-mouth {
+  0%,
+  100% {
+    transform: translate(19px, 14px);
+  }
+  55% {
+    transform: translate(0, 0);
+  }
+}
+@keyframes avatar-press-left {
+  0%,
+  100% {
+    transform: translateX(-12px);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+}
+@keyframes avatar-press-right {
+  0%,
+  100% {
+    transform: translateX(12px);
+  }
+  50% {
+    transform: translateX(-3px);
+  }
+}
+@keyframes avatar-link-left {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+@keyframes avatar-link-right {
+  0%,
+  100% {
+    transform: rotate(3deg);
+  }
+  50% {
+    transform: rotate(-5deg);
+  }
+}
+@keyframes avatar-out-left {
+  0%,
+  100% {
+    transform: translateX(12px);
+  }
+  50% {
+    transform: translateX(-12px);
+  }
+}
+@keyframes avatar-out-right {
+  0%,
+  100% {
+    transform: translateX(-12px);
+  }
+  50% {
+    transform: translateX(12px);
+  }
+}
+@keyframes avatar-to-body {
+  0%,
+  100% {
+    transform: translateX(18px);
+  }
+  55% {
+    transform: translateX(0);
+  }
+}
+@keyframes avatar-turn {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+@keyframes avatar-tap-down {
+  0%,
+  100% {
+    transform: translateY(-10px);
+  }
+  55% {
+    transform: translateY(10px);
+  }
+}
+@keyframes avatar-alt-left {
+  0%,
+  100% {
+    transform: translateY(-9px);
+  }
+  50% {
+    transform: translateY(9px);
+  }
+}
+@keyframes avatar-alt-right {
+  0%,
+  100% {
+    transform: translateY(9px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}

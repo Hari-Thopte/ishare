@@ -1,0 +1,1496 @@
+{
+  "exact": {
+    "Everyday greetings": "ದೈನಂದಿನ ಶುಭಾಶಯಗಳು",
+    "Essential needs": "ಅಗತ್ಯ ಅವಶ್ಯಕತೆಗಳು",
+    "People & family": "ಜನರು ಮತ್ತು ಕುಟುಂಬ",
+    "Numbers 1–10": "ಸಂಖ್ಯೆಗಳು 1–10",
+    "Health & safety": "ಆರೋಗ್ಯ ಮತ್ತು ಸುರಕ್ಷತೆ",
+    "Question words": "ಪ್ರಶ್ನಾರ್ಥಕ ಪದಗಳು",
+    "Hello": "ನಮಸ್ಕಾರ",
+    "Good morning": "ಶುಭೋದಯ",
+    "Thank you": "ಧನ್ಯವಾದ",
+    "Goodbye": "ವಿದಾಯ",
+    "Hello, it is good to see you.": "ನಮಸ್ಕಾರ, ನಿಮ್ಮನ್ನು ನೋಡಿ ಸಂತೋಷವಾಯಿತು.",
+    "I hope you have a good morning.": "ನಿಮ್ಮ ಬೆಳಗ್ಗೆ ಶುಭವಾಗಲಿ.",
+    "Thank you for being here.": "ಇಲ್ಲಿರುವುದಕ್ಕೆ ಧನ್ಯವಾದ.",
+    "I am saying goodbye to you.": "ನಾನು ನಿಮಗೆ ವಿದಾಯ ಹೇಳುತ್ತಿದ್ದೇನೆ.",
+    "Hello, how are you?": "ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+    "Good morning, how are you?": "ಶುಭೋದಯ, ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+    "Goodbye, have a great night.": "ವಿದಾಯ, ನಿಮ್ಮ ರಾತ್ರಿ ಚೆನ್ನಾಗಿರಲಿ.",
+    "Thank you; you are great.": "ಧನ್ಯವಾದ; ನೀವು ಅದ್ಭುತ.",
+    "Hello! Good morning—how are you?": "ನಮಸ್ಕಾರ! ಶುಭೋದಯ—ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+    "Thank you, and have a great night.": "ಧನ್ಯವಾದ, ನಿಮ್ಮ ರಾತ್ರಿ ಚೆನ್ನಾಗಿರಲಿ.",
+    "Goodbye; I hope you have a great morning.": "ವಿದಾಯ; ನಿಮ್ಮ ಬೆಳಗ್ಗೆ ಚೆನ್ನಾಗಿರಲಿ.",
+    "Hello! You made my morning great—thank you.": "ನಮಸ್ಕಾರ! ನೀವು ನನ್ನ ಬೆಳಗ್ಗೆಯನ್ನು ಅದ್ಭುತಗೊಳಿಸಿದ್ದೀರಿ—ಧನ್ಯವಾದ.",
+    "Water": "ನೀರು",
+    "Food": "ಆಹಾರ",
+    "Help": "ಸಹಾಯ",
+    "Please": "ದಯವಿಟ್ಟು",
+    "Mother": "ತಾಯಿ",
+    "Father": "ತಂದೆ",
+    "Friend": "ಸ್ನೇಹಿತ",
+    "Teacher": "ಶಿಕ್ಷಕ",
+    "One": "ಒಂದು",
+    "Two": "ಎರಡು",
+    "Five": "ಐದು",
+    "Ten": "ಹತ್ತು",
+    "Doctor": "ವೈದ್ಯರು",
+    "Pain": "ನೋವು",
+    "Medicine": "ಔಷಧಿ",
+    "Emergency": "ತುರ್ತುಸ್ಥಿತಿ",
+    "What": "ಏನು",
+    "Where": "ಎಲ್ಲಿ",
+    "Who": "ಯಾರು",
+    "Why": "ಏಕೆ",
+    "How": "ಹೇಗೆ",
+    "You": "ನೀವು",
+    "Great": "ಅದ್ಭುತ",
+    "Night": "ರಾತ್ರಿ",
+    "Opening a conversation": "ಸಂಭಾಷಣೆ ಆರಂಭಿಸುವುದು",
+    "A morning greeting": "ಬೆಳಗಿನ ಶುಭಾಶಯ",
+    "Showing appreciation": "ಕೃತಜ್ಞತೆ ತೋರಿಸುವುದು",
+    "Closing a conversation": "ಸಂಭಾಷಣೆ ಮುಗಿಸುವುದು",
+    "Asking for water": "ನೀರು ಕೇಳುವುದು",
+    "Talking about a meal": "ಊಟದ ಬಗ್ಗೆ ಮಾತನಾಡುವುದು",
+    "Requesting assistance": "ಸಹಾಯ ಕೇಳುವುದು",
+    "Making a polite request": "ವಿನಯಪೂರ್ವಕ ವಿನಂತಿ",
+    "Talking about family": "ಕುಟುಂಬದ ಬಗ್ಗೆ ಮಾತನಾಡುವುದು",
+    "Introducing a friend": "ಸ್ನೇಹಿತರನ್ನು ಪರಿಚಯಿಸುವುದು",
+    "Classroom conversation": "ತರಗತಿ ಸಂಭಾಷಣೆ",
+    "Seeking medical care": "ವೈದ್ಯಕೀಯ ಆರೈಕೆ ಪಡೆಯುವುದು",
+    "Explaining discomfort": "ಅಸೌಕರ್ಯ ವಿವರಿಸುವುದು",
+    "Discussing treatment": "ಚಿಕಿತ್ಸೆ ಕುರಿತು ಚರ್ಚಿಸುವುದು",
+    "An urgent situation": "ತುರ್ತು ಪರಿಸ್ಥಿತಿ",
+    "Asking about a thing": "ವಸ್ತುವಿನ ಬಗ್ಗೆ ಕೇಳುವುದು",
+    "Asking about a place": "ಸ್ಥಳದ ಬಗ್ಗೆ ಕೇಳುವುದು",
+    "Asking about a person": "ವ್ಯಕ್ತಿಯ ಬಗ್ಗೆ ಕೇಳುವುದು",
+    "Asking for a reason": "ಕಾರಣ ಕೇಳುವುದು",
+    "START HERE": "ಇಲ್ಲಿಂದ ಆರಂಭಿಸಿ",
+    "DAILY LIFE": "ದೈನಂದಿನ ಜೀವನ",
+    "CONNECTIONS": "ಸಂಬಂಧಗಳು",
+    "BUILD RANGE": "ವ್ಯಾಪ್ತಿ ಬೆಳೆಸಿ",
+    "ESSENTIAL": "ಅಗತ್ಯ",
+    "CONVERSATION": "ಸಂಭಾಷಣೆ",
+    "Asking about someone’s condition": "ಯಾರದೋ ಸ್ಥಿತಿ ಕೇಳುವುದು",
+    "Referring to the conversation partner": "ಸಂಭಾಷಣೆಯ ಸಂಗಾತಿಯನ್ನು ಉಲ್ಲೇಖಿಸುವುದು",
+    "Describing something very positively": "ಯಾವುದನ್ನಾದರೂ ತುಂಬಾ ಧನಾತ್ಮಕವಾಗಿ ವಿವರಿಸುವುದು",
+    "Referring to the evening or nighttime": "ಸಂಜೆ ಅಥವಾ ರಾತ್ರಿ ಉಲ್ಲೇಖಿಸುವುದು",
+    "Counting from one": "ಒಂದರಿಂದ ಎಣಿಸುವುದು",
+    "Counting a pair": "ಜೋಡಿಯನ್ನು ಎಣಿಸುವುದು",
+    "Counting a group": "ಗುಂಪನ್ನು ಎಣಿಸುವುದು",
+    "Completing the set": "ಗುಂಪು ಪೂರ್ಣಗೊಳಿಸುವುದು",
+    "One hand": "ಒಂದು ಕೈ",
+    "Two hands": "ಎರಡು ಕೈಗಳು",
+    "Alternating hands": "ಪರ್ಯಾಯ ಕೈಗಳು",
+    "No hand movement": "ಕೈ ಚಲನೆ ಇಲ್ಲ",
+    "Beside the face": "ಮುಖದ ಪಕ್ಕದಲ್ಲಿ",
+    "Above the shoulder": "ಭುಜದ ಮೇಲೆ",
+    "Near the mouth or chin": "ಬಾಯಿ ಅಥವಾ ಗಲ್ಲದ ಬಳಿ",
+    "Near the temple": "ಕಪಾಳದ ಬಳಿ",
+    "Hands stacked": "ಕೈಗಳು ಒಂದರ ಮೇಲೊಂದು",
+    "At the centre of the body": "ದೇಹದ ಮಧ್ಯದಲ್ಲಿ",
+    "Hands apart": "ಕೈಗಳು ಬೇರ್ಪಟ್ಟು",
+    "At the upper chest": "ಮೇಲಿನ ಎದೆಯಲ್ಲಿ",
+    "Near the lower torso": "ಕೆಳಗಿನ ಮುಂಡದ ಬಳಿ",
+    "Two signs": "ಎರಡು ಸಂಕೇತಗಳು",
+    "Three signs": "ಮೂರು ಸಂಕೇತಗಳು",
+    "Four signs": "ನಾಲ್ಕು ಸಂಕೇತಗಳು",
+    "Five or more signs": "ಐದು ಅಥವಾ ಹೆಚ್ಚು ಸಂಕೇತಗಳು",
+    "First position": "ಮೊದಲ ಸ್ಥಾನ",
+    "Second position": "ಎರಡನೇ ಸ್ಥಾನ",
+    "Third position": "ಮೂರನೇ ಸ್ಥಾನ",
+    "Final position": "ಕೊನೆಯ ಸ್ಥಾನ",
+    "Four-part ISL assessment": "ನಾಲ್ಕು ಭಾಗದ ISL ಮೌಲ್ಯಮಾಪನ",
+    "What meaning matches the complete ISL sequence performed by the avatar?": "ಅವತಾರ ಮಾಡಿದ ಸಂಪೂರ್ಣ ISL ಸರಣಿಯ ಅರ್ಥವೇನು?",
+    "What does the ISL sign performed by the avatar mean?": "ಅವತಾರ ಮಾಡಿದ ISL ಸಂಕೇತದ ಅರ್ಥವೇನು?",
+    "Basic everyday vocabulary, simple handshapes, and clear one-sign recognition.": "ಮೂಲ ದೈನಂದಿನ ಪದಗಳು, ಸರಳ ಕೈ ಆಕಾರಗಳು ಮತ್ತು ಸ್ಪಷ್ಟ ಒಂದು-ಸಂಕೇತ ಗುರುತು.",
+    "Broader vocabulary, signing locations, orientations, and simple two-handed contrasts.": "ವಿಶಾಲ ಪದಸಂಪತ್ತು, ಸಂಕೇತ ಸ್ಥಳಗಳು, ದಿಕ್ಕುಗಳು ಮತ್ತು ಸರಳ ಎರಡು-ಕೈ ವ್ಯತ್ಯಾಸಗಳು.",
+    "Movement-based distinctions and the first short category sentence sequences.": "ಚಲನೆ ಆಧಾರಿತ ವ್ಯತ್ಯಾಸಗಳು ಮತ್ತು ಮೊದಲ ಚಿಕ್ಕ ವರ್ಗ ವಾಕ್ಯ ಸರಣಿಗಳು.",
+    "Longer sequences, coordinated signs, sign order, and context-dependent application.": "ಉದ್ದ ಸರಣಿಗಳು, ಸಮನ್ವಯ ಸಂಕೇತಗಳು, ಸಂಕೇತ ಕ್ರಮ ಮತ್ತು ಸಂದರ್ಭ ಆಧಾರಿತ ಬಳಕೆ.",
+    "Four-sign sequences and fine movement, position, orientation, and recall differences.": "ನಾಲ್ಕು-ಸಂಕೇತ ಸರಣಿಗಳು ಮತ್ತು ಸೂಕ್ಷ್ಮ ಚಲನೆ, ಸ್ಥಾನ, ದಿಕ್ಕು, ನೆನಪು ವ್ಯತ್ಯಾಸಗಳು.",
+    "Build confidence with friendly signs used at the beginning and end of conversations.": "ಸಂಭಾಷಣೆಯ ಆರಂಭ ಮತ್ತು ಕೊನೆಯಲ್ಲಿ ಬಳಸುವ ಸ್ನೇಹಪರ ಸಂಕೇತಗಳಿಂದ ಆತ್ಮವಿಶ್ವಾಸ ಬೆಳೆಸಿಕೊಳ್ಳಿ.",
+    "Communicate common needs clearly in home, classroom, and public settings.": "ಮನೆ, ತರಗತಿ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸ್ಥಳಗಳಲ್ಲಿ ಸಾಮಾನ್ಯ ಅಗತ್ಯಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಸಿ.",
+    "Introduce people and describe the relationships that matter to you.": "ಜನರನ್ನು ಪರಿಚಯಿಸಿ ಮತ್ತು ನಿಮಗೆ ಮುಖ್ಯವಾದ ಸಂಬಂಧಗಳನ್ನು ವಿವರಿಸಿ.",
+    "Practise a foundational number set for age, quantity, time, and everyday tasks.": "ವಯಸ್ಸು, ಪ್ರಮಾಣ, ಸಮಯ ಮತ್ತು ದೈನಂದಿನ ಕೆಲಸಗಳಿಗೆ ಮೂಲ ಸಂಖ್ಯೆಗಳ ಅಭ್ಯಾಸ ಮಾಡಿ.",
+    "Learn high-value vocabulary for health, discomfort, and urgent situations.": "ಆರೋಗ್ಯ, ಅಸೌಕರ್ಯ ಮತ್ತು ತುರ್ತು ಸಂದರ್ಭಗಳಿಗೆ ಪ್ರಮುಖ ಪದಗಳನ್ನು ಕಲಿಯಿರಿ.",
+    "Move from isolated vocabulary to simple, useful two-way conversations.": "ಪ್ರತ್ಯೇಕ ಪದಗಳಿಂದ ಸರಳ, ಉಪಯುಕ್ತ ಎರಡು-ದಿಕ್ಕಿನ ಸಂಭಾಷಣೆಗೆ ಮುಂದುವರಿಯಿರಿ.",
+    "A BETTER WAY TO BEGIN": "ಪ್ರಾರಂಭಿಸಲು ಉತ್ತಮ ಮಾರ್ಗ",
+    "See it. Sign it. Remember it.": "ನೋಡಿ. ಸಂಕೇತ ಮಾಡಿ. ನೆನಪಿಡಿ.",
+    "Ishare turns a large dictionary into a small daily habit. Each loop combines trusted source material, active practice, and lightweight feedback.": "Ishare ದೊಡ್ಡ ನಿಘಂಟನ್ನು ಸಣ್ಣ ದೈನಂದಿನ ಅಭ್ಯಾಸವಾಗಿ ಮಾಡುತ್ತದೆ. ಪ್ರತಿಯೊಂದು ಸುತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲ, ಸಕ್ರಿಯ ಅಭ್ಯಾಸ ಮತ್ತು ಸರಳ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಸೇರಿಸುತ್ತದೆ.",
+    "Short visual lessons": "ಚಿಕ್ಕ ದೃಶ್ಯ ಪಾಠಗಳು",
+    "Learn useful ISL vocabulary in focused, beginner-friendly sets.": "ಉಪಯುಕ್ತ ISL ಪದಗಳನ್ನು ಕೇಂದ್ರೀಕೃತ, ಆರಂಭಿಕರಿಗೆ ಸುಲಭವಾದ ಗುಂಪುಗಳಲ್ಲಿ ಕಲಿಯಿರಿ.",
+    "Camera practice": "ಕ್ಯಾಮೆರಾ ಅಭ್ಯಾಸ",
+    "Use live hand landmarks to check framing before recording practice.": "ಅಭ್ಯಾಸ ದಾಖಲಿಸುವ ಮೊದಲು ಫ್ರೇಮ್ ಪರಿಶೀಲಿಸಲು ಲೈವ್ ಕೈ ಗುರುತುಗಳನ್ನು ಬಳಸಿ.",
+    "Progress that sticks": "ಉಳಿಯುವ ಪ್ರಗತಿ",
+    "Build streaks, collect XP, and see what to practise next.": "ದೈನಂದಿನ ಸರಣಿ ನಿರ್ಮಿಸಿ, XP ಸಂಗ್ರಹಿಸಿ, ಮುಂದೆ ಏನು ಅಭ್ಯಾಸ ಮಾಡಬೇಕೆಂದು ನೋಡಿ.",
+    "BUILT FOR AN INCLUSIVE INDIA": "ಒಳಗೊಳ್ಳುವ ಭಾರತಕ್ಕಾಗಿ ನಿರ್ಮಿಸಲಾಗಿದೆ",
+    "A shared language starts with one sign.": "ಹಂಚಿಕೊಂಡ ಭಾಷೆ ಒಂದು ಸಂಕೇತದಿಂದ ಆರಂಭವಾಗುತ್ತದೆ.",
+    "For students, teachers, families, healthcare teams, and anyone who wants to communicate with more care.": "ವಿದ್ಯಾರ್ಥಿಗಳು, ಶಿಕ್ಷಕರು, ಕುಟುಂಬಗಳು, ಆರೋಗ್ಯ ತಂಡಗಳು ಮತ್ತು ಹೆಚ್ಚು ಕಾಳಜಿಯಿಂದ ಸಂವಹನ ಬಯಸುವ ಎಲ್ಲರಿಗಾಗಿ.",
+    "Begin lesson one": "ಮೊದಲ ಪಾಠ ಆರಂಭಿಸಿ",
+    "Learning content should be reviewed by qualified ISL educators before production use.": "ಬಳಕೆಗೆ ಮೊದಲು ಕಲಿಕಾ ವಿಷಯವನ್ನು ಅರ್ಹ ISL ಶಿಕ್ಷಕರು ಪರಿಶೀಲಿಸಬೇಕು.",
+    "© 2026 Ishare · Hackathon MVP": "© 2026 Ishare · ಹ್ಯಾಕಥಾನ್ MVP",
+    "Ishare animated introduction": "Ishare ಅನಿಮೇಟೆಡ್ ಪರಿಚಯ",
+    "Ishare home": "Ishare ಮುಖಪುಟ",
+    "Indian Sign Language learning · Hackathon MVP": "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆ ಕಲಿಕೆ · ಹ್ಯಾಕಥಾನ್ MVP",
+    "LESSON 01": "ಪಾಠ 01",
+    "TODAY’S SIGN": "ಇಂದಿನ ಸಂಕೇತ",
+    "EVERYDAY GREETINGS": "ದೈನಂದಿನ ಶುಭಾಶಯಗಳು",
+    "Start a conversation": "ಸಂಭಾಷಣೆ ಆರಂಭಿಸಿ",
+    "CURRENT STREAK": "ಪ್ರಸ್ತುತ ಸರಣಿ",
+    "YOUR LEARNING SPACE": "ನಿಮ್ಮ ಕಲಿಕೆಯ ಸ್ಥಳ",
+    "A little practice every day makes conversations feel possible.": "ಪ್ರತಿದಿನ ಸ್ವಲ್ಪ ಅಭ್ಯಾಸ ಸಂಭಾಷಣೆಯನ್ನು ಸಾಧ್ಯವಾಗಿಸುತ್ತದೆ.",
+    "CONTINUE WHERE YOU LEFT OFF": "ನೀವು ನಿಲ್ಲಿಸಿದ ಸ್ಥಳದಿಂದ ಮುಂದುವರಿಸಿ",
+    "Keep practising": "ಅಭ್ಯಾಸ ಮುಂದುವರಿಸಿ",
+    "Start course": "ಕೋರ್ಸ್ ಆರಂಭಿಸಿ",
+    "WEEKLY GOAL": "ವಾರದ ಗುರಿ",
+    "Goal complete. Beautiful work!": "ಗುರಿ ಪೂರ್ಣವಾಗಿದೆ. ಅದ್ಭುತ ಕೆಲಸ!",
+    "Levels mastered": "ಪೂರ್ಣಗೊಳಿಸಿದ ಹಂತಗಳು",
+    "Experience points": "ಅನುಭವ ಅಂಕಗಳು",
+    "Best-score average": "ಅತ್ಯುತ್ತಮ ಅಂಕಗಳ ಸರಾಸರಿ",
+    "YOUR PATH": "ನಿಮ್ಮ ಹಾದಿ",
+    "Next up": "ಮುಂದೆ",
+    "View all lessons →": "ಎಲ್ಲಾ ಪಾಠಗಳನ್ನು ನೋಡಿ →",
+    "All 100 levels mastered": "ಎಲ್ಲಾ 100 ಹಂತಗಳು ಪೂರ್ಣ",
+    "Level": "ಹಂತ",
+    "LEVEL": "ಹಂತ",
+    "levels": "ಹಂತಗಳು",
+    "questions": "ಪ್ರಶ್ನೆಗಳು",
+    "focused signs": "ಕೇಂದ್ರೀಕೃತ ಸಂಕೇತಗಳು",
+    "sign sentences": "ಸಂಕೇತ ವಾಕ್ಯಗಳು",
+    "Pass": "ಉತ್ತೀರ್ಣ",
+    "day streak": "ದಿನದ ಸರಣಿ",
+    "of 3 mastered": "3 ರಲ್ಲಿ ಪೂರ್ಣ",
+    "100 LEVELS": "100 ಹಂತಗಳು",
+    "CURRICULUM": "ಪಠ್ಯಕ್ರಮ",
+    "Learn at your pace.": "ನಿಮ್ಮ ವೇಗದಲ್ಲಿ ಕಲಿಯಿರಿ.",
+    "Master every sign with a focused recall check, then revisit lessons whenever your score can improve.": "ಕೇಂದ್ರೀಕೃತ ನೆನಪು ಪರೀಕ್ಷೆಯೊಂದಿಗೆ ಪ್ರತಿ ಸಂಕೇತ ಕಲಿತು, ಅಂಕ ಸುಧಾರಿಸಲು ಪಾಠಗಳನ್ನು ಮತ್ತೆ ನೋಡಿ.",
+    "Search lessons": "ಪಾಠಗಳನ್ನು ಹುಡುಕಿ",
+    "Filter lessons by level": "ಹಂತದ ಪ್ರಕಾರ ಪಾಠಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ",
+    "All": "ಎಲ್ಲಾ",
+    "Beginner": "ಆರಂಭಿಕ",
+    "Elementary": "ಪ್ರಾಥಮಿಕ",
+    "Intermediate": "ಮಧ್ಯಮ",
+    "Advanced": "ಮುನ್ನಡೆದ",
+    "Expert": "ತಜ್ಞ",
+    "No lessons match that search. Try another keyword or level.": "ಈ ಹುಡುಕಾಟಕ್ಕೆ ಪಾಠಗಳಿಲ್ಲ. ಬೇರೆ ಪದ ಅಥವಾ ಹಂತ ಪ್ರಯತ್ನಿಸಿ.",
+    "The curriculum is unavailable.": "ಪಠ್ಯಕ್ರಮ ಲಭ್ಯವಿಲ್ಲ.",
+    "Content note: this MVP organises vocabulary and links to official ISLRTC resources. Sign demonstrations and descriptions should be validated by qualified ISL educators before a public launch.": "ವಿಷಯ ಸೂಚನೆ: ಈ MVP ಪದಗಳನ್ನು ವ್ಯವಸ್ಥೆಗೊಳಿಸಿ ಅಧಿಕೃತ ISLRTC ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಜೋಡಿಸುತ್ತದೆ. ಸಾರ್ವಜನಿಕ ಬಿಡುಗಡೆಗೂ ಮೊದಲು ಸಂಕೇತ ಪ್ರದರ್ಶನಗಳನ್ನು ಅರ್ಹ ISL ಶಿಕ್ಷಕರು ಪರಿಶೀಲಿಸಬೇಕು.",
+    "All sessions": "ಎಲ್ಲಾ ಅವಧಿಗಳು",
+    "Current challenge": "ಪ್ರಸ್ತುತ ಸವಾಲು",
+    "Reward": "ಬಹುಮಾನ",
+    "Level difficulty": "ಹಂತದ ಕಠಿಣತೆ",
+    "Easy · Levels 1–50": "ಸುಲಭ · ಹಂತಗಳು 1–50",
+    "Individual signs": "ಪ್ರತ್ಯೇಕ ಸಂಕೇತಗಳು",
+    "Hard · Levels 51–100": "ಕಠಿಣ · ಹಂತಗಳು 51–100",
+    "Category sentences": "ವರ್ಗದ ವಾಕ್ಯಗಳು",
+    "LEVEL MAP": "ಹಂತದ ನಕ್ಷೆ",
+    "Complete": "ಪೂರ್ಣ",
+    "Current": "ಪ್ರಸ್ತುತ",
+    "Locked": "ಲಾಕ್ ಆಗಿದೆ",
+    "Unlocked": "ಅನ್‌ಲಾಕ್ ಆಗಿದೆ",
+    "SIGN": "ಸಂಕೇತ",
+    "SENT": "ವಾಕ್ಯ",
+    "This level path could not be loaded.": "ಈ ಹಂತದ ಹಾದಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "YOUR MOMENTUM": "ನಿಮ್ಮ ಪ್ರಗತಿ",
+    "Small steps, visible progress.": "ಸಣ್ಣ ಹೆಜ್ಜೆಗಳು, ಗೋಚರ ಪ್ರಗತಿ.",
+    "Each category has 100 increasingly difficult levels. Every attempt, unlock, and XP reward stays visible.": "ಪ್ರತಿ ವರ್ಗದಲ್ಲಿ ಕಠಿಣತೆ ಹೆಚ್ಚುವ 100 ಹಂತಗಳಿವೆ. ಪ್ರತಿಯೊಂದು ಪ್ರಯತ್ನ, ಅನ್‌ಲಾಕ್ ಮತ್ತು XP ಬಹುಮಾನ ಕಾಣಿಸುತ್ತದೆ.",
+    "Current streak": "ಪ್ರಸ್ತುತ ಸರಣಿ",
+    "Total XP": "ಒಟ್ಟು XP",
+    "COURSE MASTERY": "ಕೋರ್ಸ್ ಪರಿಣತಿ",
+    "COURSE HISTORY": "ಕೋರ್ಸ್ ಇತಿಹಾಸ",
+    "Your six learning paths": "ನಿಮ್ಮ ಆರು ಕಲಿಕೆಯ ಹಾದಿಗಳು",
+    "All levels mastered": "ಎಲ್ಲಾ ಹಂತಗಳು ಪೂರ್ಣ",
+    "In progress": "ಪ್ರಗತಿಯಲ್ಲಿದೆ",
+    "Not started": "ಪ್ರಾರಂಭಿಸಿಲ್ಲ",
+    "Level 1 is ready": "ಹಂತ 1 ಸಿದ್ಧವಾಗಿದೆ",
+    "NEXT MILESTONE": "ಮುಂದಿನ ಮೈಲಿಗಲ್ಲು",
+    "of 600 levels": "600 ಹಂತಗಳಲ್ಲಿ",
+    "Your progress could not be loaded.": "ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "ACCOUNT & PRIVACY": "ಖಾತೆ ಮತ್ತು ಗೌಪ್ಯತೆ",
+    "Your learning data, under your control.": "ನಿಮ್ಮ ಕಲಿಕಾ ಡೇಟಾ, ನಿಮ್ಮ ನಿಯಂತ್ರಣದಲ್ಲಿ.",
+    "Signed in as": "ಈ ಹೆಸರಿನಲ್ಲಿ ಸೈನ್ ಇನ್",
+    "EMAIL VERIFIED": "ಇಮೇಲ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ",
+    "VERIFICATION PENDING": "ಪರಿಶೀಲನೆ ಬಾಕಿ",
+    "Send verification link": "ಪರಿಶೀಲನೆ ಲಿಂಕ್ ಕಳುಹಿಸಿ",
+    "Use local link": "ಸ್ಥಳೀಯ ಲಿಂಕ್ ಬಳಸಿ",
+    "Portability": "ಡೇಟಾ ವರ್ಗಾವಣೆ",
+    "Export account data": "ಖಾತೆ ಡೇಟಾ ರಫ್ತು ಮಾಡಿ",
+    "Preparing…": "ಸಿದ್ಧವಾಗುತ್ತಿದೆ…",
+    "Download my data": "ನನ್ನ ಡೇಟಾ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "On this device only": "ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ",
+    "Camera references": "ಕ್ಯಾಮೆರಾ ಉಲ್ಲೇಖಗಳು",
+    "Clear local references": "ಸ್ಥಳೀಯ ಉಲ್ಲೇಖಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ",
+    "Permanent action": "ಶಾಶ್ವತ ಕ್ರಮ",
+    "Delete account": "ಖಾತೆ ಅಳಿಸಿ",
+    "Confirm your password": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ದೃಢಪಡಿಸಿ",
+    "Deleting…": "ಅಳಿಸಲಾಗುತ್ತಿದೆ…",
+    "Delete my account": "ನನ್ನ ಖಾತೆ ಅಳಿಸಿ",
+    "Privacy boundary": "ಗೌಪ್ಯತಾ ಗಡಿ",
+    "Review what is stored, download a portable copy, clear local camera references, or permanently delete your account.": "ಉಳಿಸಿದ ಡೇಟಾ ಪರಿಶೀಲಿಸಿ, ಪ್ರತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ಸ್ಥಳೀಯ ಕ್ಯಾಮೆರಾ ಉಲ್ಲೇಖಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ ಅಥವಾ ಖಾತೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ.",
+    "Download your profile, activity dates, mastery records, weak terms, review schedule, and attempt history as JSON.": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್, ಚಟುವಟಿಕೆ ದಿನಾಂಕಗಳು, ಪರಿಣತಿ ದಾಖಲೆಗಳು, ದುರ್ಬಲ ಪದಗಳು, ಪರಿಶೀಲನೆ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಪ್ರಯತ್ನ ಇತಿಹಾಸವನ್ನು JSON ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+    "Teacher landmark sequences never leave this browser. Clearing them does not affect lessons or quiz progress.": "ಶಿಕ್ಷಕರ ಗುರುತು ಸರಣಿಗಳು ಈ ಬ್ರೌಸರ್‌ನಿಂದ ಹೊರಹೋಗುವುದಿಲ್ಲ. ಅವನ್ನು ತೆರವುಗೊಳಿಸುವುದರಿಂದ ಪಾಠ ಅಥವಾ ಕ್ವಿಜ್ ಪ್ರಗತಿಗೆ ಪರಿಣಾಮವಿಲ್ಲ.",
+    "I understand that my profile, sessions, progress, and attempt history will be permanently deleted.": "ನನ್ನ ಪ್ರೊಫೈಲ್, ಅವಧಿಗಳು, ಪ್ರಗತಿ ಮತ್ತು ಪ್ರಯತ್ನ ಇತಿಹಾಸ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ ಎಂದು ನನಗೆ ತಿಳಿದಿದೆ.",
+    "Quiz progress is stored with your account. Camera frames and teacher references are processed locally and are never uploaded by Ishare.": "ಕ್ವಿಜ್ ಪ್ರಗತಿ ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ ಉಳಿಯುತ್ತದೆ. ಕ್ಯಾಮೆರಾ ಫ್ರೇಮ್ ಮತ್ತು ಶಿಕ್ಷಕರ ಉಲ್ಲೇಖಗಳನ್ನು ಸ್ಥಳೀಯವಾಗಿ ಸಂಸ್ಕರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು Ishareಗೆ ಅಪ್‌ಲೋಡ್ ಆಗುವುದಿಲ್ಲ.",
+    "Your browser uses a short-lived, HTTP-only access session. Refresh sessions rotate automatically and are not readable by page scripts.": "ನಿಮ್ಮ ಬ್ರೌಸರ್ ಅಲ್ಪಾವಧಿಯ HTTP-only ಅವಧಿ ಬಳಸುತ್ತದೆ. ರಿಫ್ರೆಶ್ ಅವಧಿಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬದಲಾಗುತ್ತವೆ ಮತ್ತು ಪುಟ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು ಅವನ್ನು ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+    "Loading your learning space…": "ನಿಮ್ಮ ಕಲಿಕೆಯ ಸ್ಥಳ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "We could not load this page.": "ಈ ಪುಟವನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "Check your connection and try again.": "ನಿಮ್ಮ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "Try again": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "Loading Ishare…": "Ishare ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "ACCOUNT RECOVERY": "ಖಾತೆ ಮರುಪಡೆಯುವಿಕೆ",
+    "CHOOSE A NEW PASSWORD": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ",
+    "Reset your password.": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ.",
+    "Find your account.": "ನಿಮ್ಮ ಖಾತೆ ಹುಡುಕಿ.",
+    "New password": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್",
+    "Confirm password": "ಪಾಸ್‌ವರ್ಡ್ ದೃಢಪಡಿಸಿ",
+    "Update password": "ಪಾಸ್‌ವರ್ಡ್ ನವೀಕರಿಸಿ",
+    "Send reset link": "ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ಕಳುಹಿಸಿ",
+    "Use local development reset link": "ಸ್ಥಳೀಯ ಅಭಿವೃದ್ಧಿ ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ಬಳಸಿ",
+    "Return to sign in": "ಸೈನ್ ಇನ್‌ಗೆ ಹಿಂತಿರುಗಿ",
+    "EMAIL VERIFICATION": "ಇಮೇಲ್ ಪರಿಶೀಲನೆ",
+    "Email verified.": "ಇಮೇಲ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.",
+    "Confirming your email.": "ನಿಮ್ಮ ಇಮೇಲ್ ದೃಢಪಡಿಸಲಾಗುತ್ತಿದೆ.",
+    "Continue": "ಮುಂದುವರಿಸಿ",
+    "Verifying your email…": "ನಿಮ್ಮ ಇಮೇಲ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…",
+    "Passwords do not match.": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.",
+    "If that account exists, a password reset link has been sent.": "ಆ ಖಾತೆ ಇದ್ದರೆ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ಕಳುಹಿಸಲಾಗಿದೆ.",
+    "Password updated. You can now sign in.": "ಪಾಸ್‌ವರ್ಡ್ ನವೀಕರಿಸಲಾಗಿದೆ. ಈಗ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು.",
+    "Verification email sent.": "ಪರಿಶೀಲನೆ ಇಮೇಲ್ ಕಳುಹಿಸಲಾಗಿದೆ.",
+    "Email verified successfully.": "ಇಮೇಲ್ ಯಶಸ್ವಿಯಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.",
+    "Password is incorrect.": "ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ.",
+    "Something went wrong. Please try again.": "ಏನೋ ತಪ್ಪಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "Loading the curriculum…": "ಪಠ್ಯಕ್ರಮ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "Building your 100-level path…": "ನಿಮ್ಮ 100-ಹಂತದ ಹಾದಿ ನಿರ್ಮಿಸಲಾಗುತ್ತಿದೆ…",
+    "Calculating your progress…": "ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಲೆಕ್ಕಿಸಲಾಗುತ್ತಿದೆ…",
+    "Preparing your lesson…": "ನಿಮ್ಮ ಪಾಠ ಸಿದ್ಧವಾಗುತ್ತಿದೆ…",
+    "Back to level map": "ಹಂತದ ನಕ್ಷೆಗೆ ಹಿಂತಿರುಗಿ",
+    "DONE": "ಪೂರ್ಣ",
+    "USE IT FOR": "ಇದಕ್ಕಾಗಿ ಬಳಸಿ",
+    "Start mastery check": "ಪರಿಣತಿ ಪರೀಕ್ಷೆ ಆರಂಭಿಸಿ",
+    "Next sentence": "ಮುಂದಿನ ವಾಕ್ಯ",
+    "Next sign": "ಮುಂದಿನ ಸಂಕೇತ",
+    "Meaning challenge": "ಅರ್ಥದ ಸವಾಲು",
+    "The sign cue is hidden.": "ಸಂಕೇತದ ಸುಳಿವು ಮರೆಮಾಡಲಾಗಿದೆ.",
+    "Recall it from memory before time runs out.": "ಸಮಯ ಮುಗಿಯುವ ಮೊದಲು ನೆನಪಿಸಿಕೊಳ್ಳಿ.",
+    "Avatar-based": "ಅವತಾರ ಆಧಾರಿತ",
+    "Understanding": "ತಿಳುವಳಿಕೆ",
+    "Playing above": "ಮೇಲೆ ಪ್ಲೇ ಆಗುತ್ತಿದೆ",
+    "Preview this avatar sign": "ಈ ಅವತಾರ ಸಂಕೇತ ಪೂರ್ವವೀಕ್ಷಿಸಿ",
+    "Check answer": "ಉತ್ತರ ಪರಿಶೀಲಿಸಿ",
+    "See my result": "ನನ್ನ ಫಲಿತಾಂಶ ನೋಡಿ",
+    "ANSWER REVIEW": "ಉತ್ತರ ಪರಿಶೀಲನೆ",
+    "CORRECT ISL REVIEW": "ಸರಿಯಾದ ISL ಪರಿಶೀಲನೆ",
+    "Score": "ಅಂಕ",
+    "Correct": "ಸರಿಯಾಗಿದೆ",
+    "Incorrect": "ತಪ್ಪಾಗಿದೆ",
+    "LEVEL COMPLETE": "ಹಂತ ಪೂರ್ಣ",
+    "REVIEW AND RETRY": "ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "COMPLETE": "ಪೂರ್ಣ",
+    "NOT YET COMPLETE": "ಇನ್ನೂ ಪೂರ್ಣವಾಗಿಲ್ಲ",
+    "Correct answer:": "ಸರಿಯಾದ ಉತ್ತರ:",
+    "Question": "ಪ್ರಶ್ನೆ",
+    "Excellent!": "ಅತ್ಯುತ್ತಮ!",
+    "Great job!": "ಅದ್ಭುತ ಕೆಲಸ!",
+    "Keep practicing!": "ಅಭ್ಯಾಸ ಮುಂದುವರಿಸಿ!",
+    "Review the signs and try again.": "ಸಂಕೇತಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "Completed course": "ಕೋರ್ಸ್ ಪೂರ್ಣ",
+    "View completed course": "ಪೂರ್ಣಗೊಂಡ ಕೋರ್ಸ್ ನೋಡಿ",
+    "MASTERY UNLOCKED": "ಪರಿಣತಿ ಅನ್‌ಲಾಕ್",
+    "ONE MORE ROUND": "ಇನ್ನೊಂದು ಸುತ್ತು",
+    "Practical ISL situation": "ಪ್ರಾಯೋಗಿಕ ISL ಸಂದರ್ಭ",
+    "ISL knowledge check": "ISL ಜ್ಞಾನ ಪರೀಕ್ಷೆ",
+    "1 · ISL to meaning": "1 · ISL ನಿಂದ ಅರ್ಥ",
+    "2 · Meaning to ISL": "2 · ಅರ್ಥದಿಂದ ISL",
+    "3 · ISL knowledge": "3 · ISL ಜ್ಞಾನ",
+    "4 · Practical application": "4 · ಪ್ರಾಯೋಗಿಕ ಬಳಕೆ",
+    "ISL assessment": "ISL ಮೌಲ್ಯಮಾಪನ",
+    "Retry level": "ಹಂತವನ್ನು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "Replay sign": "ಸಂಕೇತ ಮತ್ತೆ ಪ್ಲೇ ಮಾಡಿ",
+    "Slow motion": "ನಿಧಾನ ಚಲನೆ",
+    "This lesson could not be opened.": "ಈ ಪಾಠವನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "Choose from memory—this question intentionally has no animation hint.": "ನೆನಪಿನಿಂದ ಆಯ್ಕೆ ಮಾಡಿ—ಈ ಪ್ರಶ್ನೆಯಲ್ಲಿ ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಅನಿಮೇಷನ್ ಸುಳಿವು ಇಲ್ಲ.",
+    "Check every question and replay its correct sign": "ಪ್ರತಿ ಪ್ರಶ್ನೆ ಪರಿಶೀಲಿಸಿ ಅದರ ಸರಿಯಾದ ಸಂಕೇತವನ್ನು ಮತ್ತೆ ಪ್ಲೇ ಮಾಡಿ",
+    "Recall the ISL movement before time runs out.": "ಸಮಯ ಮುಗಿಯುವ ಮೊದಲು ISL ಚಲನೆ ನೆನಪಿಸಿಕೊಳ್ಳಿ.",
+    "Apply what you learned about hand use, position, movement, and context.": "ಕೈ ಬಳಕೆ, ಸ್ಥಾನ, ಚಲನೆ ಮತ್ತು ಸಂದರ್ಭದ ಬಗ್ಗೆ ಕಲಿತದ್ದನ್ನು ಅನ್ವಯಿಸಿ.",
+    "Official references for each sign": "ಪ್ರತಿ ಸಂಕೇತಕ್ಕೆ ಅಧಿಕೃತ ಉಲ್ಲೇಖಗಳು",
+    "Open ISLRTC reference": "ISLRTC ಉಲ್ಲೇಖ ತೆರೆಯಿರಿ",
+    "Sentence grammar and transitions are pending educator review.": "ವಾಕ್ಯ ವ್ಯಾಕರಣ ಮತ್ತು ಬದಲಾವಣೆಗಳು ಶಿಕ್ಷಕರ ಪರಿಶೀಲನೆಗಾಗಿ ಬಾಕಿವೆ.",
+    "Saving this attempt…": "ಈ ಪ್ರಯತ್ನ ಉಳಿಸಲಾಗುತ್ತಿದೆ…",
+    "Retry saving": "ಮತ್ತೆ ಉಳಿಸಲು ಪ್ರಯತ್ನಿಸಿ",
+    "Review lesson": "ಪಾಠ ಪರಿಶೀಲಿಸಿ",
+    "Review signs": "ಸಂಕೇತಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "Try quiz again": "ಕ್ವಿಜ್ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "Review:": "ಪರಿಶೀಲನೆ:",
+    "PRACTICE LOCKED": "ಅಭ್ಯಾಸ ಲಾಕ್ ಆಗಿದೆ",
+    "Complete any 5 levels first.": "ಮೊದಲು ಯಾವುದೇ 5 ಹಂತಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.",
+    "Finish any five lesson levels": "ಯಾವುದೇ ಐದು ಪಾಠ ಹಂತಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ",
+    "Pass any five level quizzes across any mix of lesson sessions. Easy and Hard levels both count toward unlocking Practice.": "ಯಾವುದೇ ಪಾಠ ಅವಧಿಗಳಲ್ಲಿ ಐದು ಹಂತದ ಕ್ವಿಜ್ ಪಾಸ್ ಮಾಡಿ. ಸುಲಭ ಮತ್ತು ಕಠಿಣ ಎರಡೂ ಹಂತಗಳು ಅಭ್ಯಾಸ ತೆರೆಯಲು ಎಣಿಸಲಾಗುತ್ತವೆ.",
+    "Continue learning": "ಕಲಿಕೆ ಮುಂದುವರಿಸಿ",
+    "Combine completed levels from different courses or finish five Hard levels. Each passed quiz adds one to this total.": "ಬೇರೆ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಿದ ಹಂತಗಳನ್ನು ಸೇರಿಸಿ ಅಥವಾ ಐದು ಕಠಿಣ ಹಂತಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ. ಪ್ರತಿ ಪಾಸ್ ಆದ ಕ್ವಿಜ್ ಈ ಮೊತ್ತಕ್ಕೆ ಒಂದನ್ನು ಸೇರಿಸುತ್ತದೆ.",
+    "Practice access could not be checked.": "ಅಭ್ಯಾಸ ಪ್ರವೇಶ ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "Checking your Practice unlock…": "ಅಭ್ಯಾಸ ಅನ್‌ಲಾಕ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…",
+    "Ishare asks a meaning question without showing the answer. Perform the matching Indian Sign Language sign and the coach will tell you whether it recognized the right word.": "Ishare ಉತ್ತರ ತೋರಿಸದೆ ಅರ್ಥ ಕೇಳುತ್ತದೆ. ಹೊಂದುವ ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯ ಸಂಕೇತ ಮಾಡಿ; ಸರಿಯಾದ ಪದ ಗುರುತಾಯಿತೇ ಎಂದು ತರಬೇತುದಾರ ತಿಳಿಸುತ್ತಾನೆ.",
+    "Add more light": "ಹೆಚ್ಚು ಬೆಳಕು ಸೇರಿಸಿ",
+    "Too many hands. Recording is disabled until only one signer is in frame.": "ತುಂಬಾ ಕೈಗಳು ಕಾಣುತ್ತಿವೆ. ಫ್ರೇಮ್‌ನಲ್ಲಿ ಒಬ್ಬ ಸಂಕೇತಕಾರ ಮಾತ್ರ ಇರುವವರೆಗೆ ದಾಖಲೆ ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ.",
+    "Answer using ISL. The word remains hidden until your sign has been checked.": "ISL ನಲ್ಲಿ ಉತ್ತರಿಸಿ. ನಿಮ್ಮ ಸಂಕೇತ ಪರಿಶೀಲಿಸುವವರೆಗೆ ಪದ ಮರೆಮಾಡಿರುತ್ತದೆ.",
+    "This setup area reveals answers. Learners do not need to choose a sign during practice.": "ಈ ಸೆಟಪ್ ಪ್ರದೇಶ ಉತ್ತರಗಳನ್ನು ತೋರಿಸುತ್ತದೆ. ಅಭ್ಯಾಸದಲ್ಲಿ ಕಲಿಯುವವರು ಸಂಕೇತ ಆಯ್ಕೆ ಮಾಡುವ ಅಗತ್ಯವಿಲ್ಲ.",
+    "Recording starts only when exactly one or two hands are visible. A third hand pauses the attempt.": "ಒಂದು ಅಥವಾ ಎರಡು ಕೈಗಳು ಮಾತ್ರ ಕಾಣಿಸಿದಾಗ ದಾಖಲೆ ಆರಂಭವಾಗುತ್ತದೆ. ಮೂರನೇ ಕೈ ಪ್ರಯತ್ನ ನಿಲ್ಲಿಸುತ್ತದೆ.",
+    "Personalized matching, not universal translation.": "ವೈಯಕ್ತಿಕ ಹೊಂದಾಣಿಕೆ; ಸಾರ್ವತ್ರಿಕ ಅನುವಾದವಲ್ಲ.",
+    "Face and pose context improve comparison when available; accuracy still depends on correct references and framing.": "ಮುಖ ಮತ್ತು ಭಂಗಿ ಮಾಹಿತಿ ಇದ್ದರೆ ಹೋಲಿಕೆ ಸುಧಾರಿಸುತ್ತದೆ; ನಿಖರತೆ ಸರಿಯಾದ ಉಲ್ಲೇಖ ಮತ್ತು ಫ್ರೇಮ್ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ.",
+    "References and camera frames stay on this device.": "ಉಲ್ಲೇಖಗಳು ಮತ್ತು ಕ್ಯಾಮೆರಾ ಫ್ರೇಮ್‌ಗಳು ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ.",
+    "Closest signs": "ಅತ್ಯಂತ ಹತ್ತಿರದ ಸಂಕೇತಗಳು",
+    "Camera is off": "ಕ್ಯಾಮೆರಾ ಆಫ್ ಆಗಿದೆ",
+    "Loading private on-device tracking…": "ಸಾಧನದ ಖಾಸಗಿ ಟ್ರ್ಯಾಕಿಂಗ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "Move your hands, face, and shoulders inside the guide": "ನಿಮ್ಮ ಕೈಗಳು, ಮುಖ ಮತ್ತು ಭುಜಗಳನ್ನು ಮಾರ್ಗದರ್ಶಿಯೊಳಗೆ ಇರಿಸಿ",
+    "Camera permission was denied. Allow access in browser settings and retry.": "ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ಬ್ರೌಸರ್ ಸೆಟ್ಟಿಂಗ್‌ನಲ್ಲಿ ಅನುಮತಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "Camera or landmark model could not start. Check your connection and retry.": "ಕ್ಯಾಮೆರಾ ಅಥವಾ ಗುರುತು ಮಾದರಿ ಆರಂಭವಾಗಲಿಲ್ಲ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "Record a teacher reference first.": "ಮೊದಲು ಶಿಕ್ಷಕರ ಉಲ್ಲೇಖ ದಾಖಲಿಸಿ.",
+    "No hands detected — show one or two hands before recording.": "ಕೈಗಳು ಕಂಡುಬಂದಿಲ್ಲ — ದಾಖಲಿಸುವ ಮೊದಲು ಒಂದು ಅಥವಾ ಎರಡು ಕೈ ತೋರಿಸಿ.",
+    "Not enough frames were captured. Record the full sign.": "ಸಾಕಷ್ಟು ಫ್ರೇಮ್‌ಗಳು ದಾಖಲಾಗಿಲ್ಲ. ಸಂಪೂರ್ಣ ಸಂಕೇತ ದಾಖಲಿಸಿ.",
+    "Keep your hand visible for the full recording.": "ಸಂಪೂರ್ಣ ದಾಖಲೆಯಲ್ಲಿ ಕೈ ಕಾಣುವಂತೆ ಇರಿಸಿ.",
+    "Good match": "ಉತ್ತಮ ಹೊಂದಾಣಿಕೆ",
+    "Teach the recognizer at least one sign before using automatic identification.": "ಸ್ವಯಂಚಾಲಿತ ಗುರುತಿಸುವಿಕೆಗೂ ಮೊದಲು ಗುರುತಿಸುವಿಕೆಗೆ ಕನಿಷ್ಠ ಒಂದು ಸಂಕೇತ ಕಲಿಸಿ.",
+    "I do not recognize this sign yet. Try again or add a clearer reference.": "ಈ ಸಂಕೇತ ಇನ್ನೂ ಗುರುತಿಸಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಸ್ಪಷ್ಟ ಉಲ್ಲೇಖ ಸೇರಿಸಿ.",
+    "ISL RECOGNITION COACH": "ISL ಗುರುತಿಸುವ ತರಬೇತುದಾರ",
+    "Read the meaning. Sign the answer.": "ಅರ್ಥ ಓದಿ. ಸಂಕೇತದಲ್ಲಿ ಉತ್ತರಿಸಿ.",
+    "Private · runs in browser": "ಖಾಸಗಿ · ಬ್ರೌಸರ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತದೆ",
+    "GET READY": "ಸಿದ್ಧರಾಗಿ",
+    "Start camera": "ಕ್ಯಾಮೆರಾ ಆರಂಭಿಸಿ",
+    "Stop camera": "ಕ್ಯಾಮೆರಾ ನಿಲ್ಲಿಸಿ",
+    "SIGN THE MEANING": "ಅರ್ಥವನ್ನು ಸಂಕೇತಿಸಿ",
+    "SETUP NEEDED": "ಸೆಟಪ್ ಅಗತ್ಯ",
+    "Skip question": "ಪ್ರಶ್ನೆ ಬಿಟ್ಟುಬಿಡಿ",
+    "Automatic sign identification": "ಸ್ವಯಂಚಾಲಿತ ಸಂಕೇತ ಗುರುತು",
+    "Ready for your answer": "ನಿಮ್ಮ ಉತ್ತರಕ್ಕೆ ಸಿದ್ಧ",
+    "Teacher setup required": "ಶಿಕ್ಷಕರ ಸೆಟಪ್ ಅಗತ್ಯ",
+    "Sign my answer": "ನನ್ನ ಉತ್ತರ ಸಂಕೇತಿಸಿ",
+    "Teacher reference setup": "ಶಿಕ್ಷಕರ ಉಲ್ಲೇಖ ಸೆಟಪ್",
+    "Reference answer": "ಉಲ್ಲೇಖ ಉತ್ತರ",
+    "Record correct reference": "ಸರಿಯಾದ ಉಲ್ಲೇಖ ದಾಖಲಿಸಿ",
+    "Tracking quality": "ಟ್ರ್ಯಾಕಿಂಗ್ ಗುಣಮಟ್ಟ",
+    "Camera setup": "ಕ್ಯಾಮೆರಾ ಸೆಟಪ್",
+    "Camera device": "ಕ್ಯಾಮೆರಾ ಸಾಧನ",
+    "Mirror preview": "ಕನ್ನಡಿ ಪೂರ್ವವೀಕ್ಷಣೆ",
+    "Reference saved": "ಉಲ್ಲೇಖ ಉಳಿಸಲಾಗಿದೆ",
+    "Recording incomplete": "ದಾಖಲೆ ಅಪೂರ್ಣ",
+    "Next question": "ಮುಂದಿನ ಪ್ರಶ್ನೆ",
+    "Open ISL assistant": "ISL ಸಹಾಯಕ ತೆರೆಯಿರಿ",
+    "Close ISL assistant": "ISL ಸಹಾಯಕ ಮುಚ್ಚಿ",
+    "Ask an ISL doubt…": "ISL ಪ್ರಶ್ನೆ ಕೇಳಿ…",
+    "Send ISL question": "ISL ಪ್ರಶ್ನೆ ಕಳುಹಿಸಿ",
+    "Ask ISL Guide": "ISL ಮಾರ್ಗದರ್ಶಿಯನ್ನು ಕೇಳಿ",
+    "Ask an Indian Sign Language question": "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯ ಪ್ರಶ್ನೆ ಕೇಳಿ",
+    "Indian Sign Language only": "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆ ಮಾತ್ರ",
+    "Course-grounded guidance · no camera or chat upload": "ಕೋರ್ಸ್ ಆಧಾರಿತ ಮಾರ್ಗದರ್ಶನ · ಕ್ಯಾಮೆರಾ ಅಥವಾ ಚಾಟ್ ಅಪ್‌ಲೋಡ್ ಇಲ್ಲ",
+    "ISL assistant conversation": "ISL ಸಹಾಯಕ ಸಂಭಾಷಣೆ",
+    "Speed": "ವೇಗ",
+    "Pause sign": "ಸಂಕೇತ ವಿರಾಮಗೊಳಿಸಿ",
+    "Play sign": "ಸಂಕೇತ ಪ್ಲೇ ಮಾಡಿ",
+    "Animation speed": "ಅನಿಮೇಷನ್ ವೇಗ",
+    "Zoom in on hands": "ಕೈಗಳ ಮೇಲೆ ಝೂಮ್ ಇನ್ ಮಾಡಿ",
+    "Zoom out from signer": "ಸಂಕೇತಕಾರರಿಂದ ಝೂಮ್ ಔಟ್ ಮಾಡಿ",
+    "Reset camera": "ಕ್ಯಾಮೆರಾ ಮರುಹೊಂದಿಸಿ",
+    "Reset view": "ದೃಶ್ಯ ಮರುಹೊಂದಿಸಿ",
+    "Enable quarter-speed slow motion": "ಕಾಲು ವೇಗದ ನಿಧಾನ ಚಲನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    "Enable slow motion": "ನಿಧಾನ ಚಲನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    "Disable slow motion": "ನಿಧಾನ ಚಲನೆ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ",
+    "3D signer controls": "3D ಸಂಕೇತಕಾರ ನಿಯಂತ್ರಣಗಳು",
+    "Loading 3D signer…": "3D ಸಂಕೇತಕಾರ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "Rigged 3D signer simulation": "ರಿಗ್ ಮಾಡಿದ 3D ಸಂಕೇತಕಾರ ಅನುಕರಣ",
+    "Imported GLB": "ಆಮದು ಮಾಡಿದ GLB",
+    "finger bones": "ಬೆರಳಿನ ಎಲುಬುಗಳು",
+    "wave": "ಕೈ ಬೀಸಿ",
+    "lift": "ಮೇಲಕ್ಕೆತ್ತಿ",
+    "move out": "ಹೊರಕ್ಕೆ ಚಲಿಸಿ",
+    "question": "ಪ್ರಶ್ನೆ",
+    "point outward": "ಮುಂದಕ್ಕೆ ಸೂಚಿಸಿ",
+    "positive lift": "ಸಕಾರಾತ್ಮಕ ಮೇಲೇಳಿಕೆ",
+    "night": "ರಾತ್ರಿ",
+    "repeat": "ಪುನರಾವರ್ತಿಸಿ",
+    "to mouth": "ಬಾಯಿಯ ಕಡೆಗೆ",
+    "lift together": "ಒಟ್ಟಿಗೆ ಮೇಲಕ್ಕೆತ್ತಿ",
+    "bring together": "ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ತನ್ನಿ",
+    "near temple": "ಕಪಾಳದ ಬದಿಯಲ್ಲಿ",
+    "near face": "ಮುಖದ ಹತ್ತಿರ",
+    "link": "ಜೋಡಿಸಿ",
+    "move both": "ಎರಡೂ ಕೈಗಳನ್ನು ಚಲಿಸಿ",
+    "hold": "ಸ್ಥಿರವಾಗಿ ಹಿಡಿಯಿರಿ",
+    "at chest": "ಎದೆಯ ಬಳಿ",
+    "indicate area": "ಸ್ಥಳವನ್ನು ತೋರಿಸಿ",
+    "turn": "ತಿರುಗಿಸಿ",
+    "turn palm": "ಅಂಗೈಯನ್ನು ತಿರುಗಿಸಿ",
+    "alternate": "ಪರ್ಯಾಯವಾಗಿ ಚಲಿಸಿ",
+    "near chin": "ಗಲ್ಲದ ಕೆಳಭಾಗದ ಹತ್ತಿರ",
+    "Open palm beside the face · wave side to side": "ತೆರೆದ ಅಂಗೈಯನ್ನು ಮುಖದ ಪಕ್ಕದಲ್ಲಿ ಇಟ್ಟು · ಅಕ್ಕಪಕ್ಕಕ್ಕೆ ಬೀಸಿ",
+    "Rounded handshape held up · lift as shown": "ದುಂಡಾದ ಕೈಆಕಾರವನ್ನು ಮೇಲಿಟ್ಟು · ತೋರಿಸಿದಂತೆ ಮೇಲಕ್ಕೆತ್ತಿ",
+    "Open hand begins near the chin · move outward": "ತೆರೆದ ಕೈಯನ್ನು ಗಲ್ಲದ ಕೆಳಭಾಗದ ಹತ್ತಿರದಿಂದ ಆರಂಭಿಸಿ · ಹೊರಕ್ಕೆ ಚಲಿಸಿ",
+    "Question handshape at center · use the official reference for exact orientation": "ಪ್ರಶ್ನೆಯ ಕೈಆಕಾರವನ್ನು ಮಧ್ಯದಲ್ಲಿ ಇರಿಸಿ · ನಿಖರ ದಿಕ್ಕಿಗಾಗಿ ಅಧಿಕೃತ ಉಲ್ಲೇಖ ನೋಡಿ",
+    "Index toward the conversation partner · keep the movement controlled": "ತೋರುಬೆರಳನ್ನು ಮಾತಿನ ಸಂಗಾತಿಯ ಕಡೆಗೆ ಇರಿಸಿ · ಚಲನೆಯನ್ನು ನಿಯಂತ್ರಿತವಾಗಿಡಿ",
+    "Positive handshape at center · confirm the exact ISL movement in the official reference": "ಸಕಾರಾತ್ಮಕ ಕೈಆಕಾರವನ್ನು ಮಧ್ಯದಲ್ಲಿ ಇರಿಸಿ · ನಿಖರ ISL ಚಲನೆಯನ್ನು ಅಧಿಕೃತ ಉಲ್ಲೇಖದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ",
+    "Two-hand nighttime concept · confirm handshape and orientation in the official reference": "ಎರಡು ಕೈಗಳಿಂದ ರಾತ್ರಿಯ ಪರಿಕಲ್ಪನೆ ತೋರಿಸಿ · ಕೈಆಕಾರ ಮತ್ತು ದಿಕ್ಕನ್ನು ಅಧಿಕೃತ ಉಲ್ಲೇಖದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ",
+    "Curved hand near the mouth · repeat the shown motion": "ಬಾಗಿದ ಕೈಯನ್ನು ಬಾಯಿಯ ಹತ್ತಿರ ಇಟ್ಟು · ತೋರಿಸಿದ ಚಲನೆಯನ್ನು ಪುನರಾವರ್ತಿಸಿ",
+    "Gathered fingertips point upward · lift to the lips and briefly hold": "ಒಟ್ಟುಗೂಡಿದ ಬೆರಳ ತುದಿಗಳನ್ನು ಮೇಲಕ್ಕೆ ಇಟ್ಟು · ತುಟಿಗಳವರೆಗೆ ಎತ್ತಿ ಸ್ವಲ್ಪ ಹೊತ್ತು ಹಿಡಿಯಿರಿ",
+    "Dominant hand over an open support hand · lift together": "ಮುಖ್ಯ ಕೈಯನ್ನು ತೆರೆದ ಸಹಾಯಕ ಕೈಯ ಮೇಲೆ ಇಟ್ಟು · ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ಮೇಲಕ್ಕೆತ್ತಿ",
+    "Bring both palms together · follow the video movement": "ಎರಡೂ ಅಂಗೈಗಳನ್ನು ಒಟ್ಟಿಗೆ ತನ್ನಿ · ವೀಡಿಯೊದಲ್ಲಿನ ಚಲನೆಯನ್ನು ಅನುಸರಿಸಿ",
+    "Handshape beside the head · repeat as demonstrated": "ಕೈಆಕಾರವನ್ನು ತಲೆಯ ಪಕ್ಕದಲ್ಲಿ ಇಟ್ಟು · ತೋರಿಸಿದಂತೆ ಪುನರಾವರ್ತಿಸಿ",
+    "Kinship handshape beside the face · copy the official lesson": "ಸಂಬಂಧದ ಕೈಆಕಾರವನ್ನು ಮುಖದ ಪಕ್ಕದಲ್ಲಿ ಇಟ್ಟು · ಅಧಿಕೃತ ಪಾಠವನ್ನು ಅನುಸರಿಸಿ",
+    "Link both hands · repeat with the demonstrated orientation": "ಎರಡೂ ಕೈಗಳನ್ನು ಜೋಡಿಸಿ · ತೋರಿಸಿದ ದಿಕ್ಕಿನಲ್ಲಿ ಪುನರಾವರ್ತಿಸಿ",
+    "Use both hands together · move outward as demonstrated": "ಎರಡೂ ಕೈಗಳನ್ನು ಒಟ್ಟಿಗೆ ಬಳಸಿ · ತೋರಿಸಿದಂತೆ ಹೊರಕ್ಕೆ ಚಲಿಸಿ",
+    "One-hand number shape · hold steady": "ಒಂದು ಕೈಯ ಸಂಖ್ಯೆಯ ಆಕಾರ · ಸ್ಥಿರವಾಗಿ ಹಿಡಿಯಿರಿ",
+    "Two-finger number shape · hold steady": "ಎರಡು ಬೆರಳಿನ ಸಂಖ್ಯೆಯ ಆಕಾರ · ಸ್ಥಿರವಾಗಿ ಹಿಡಿಯಿರಿ",
+    "Open five-finger handshape · hold steady": "ಐದು ಬೆರಳುಗಳ ತೆರೆದ ಕೈಆಕಾರ · ಸ್ಥಿರವಾಗಿ ಹಿಡಿಯಿರಿ",
+    "One-hand number shape · match the exact fingers in the video": "ಒಂದು ಕೈಯ ಸಂಖ್ಯೆಯ ಆಕಾರ · ವೀಡಿಯೊದಲ್ಲಿನ ಬೆರಳುಗಳನ್ನು ನಿಖರವಾಗಿ ಹೊಂದಿಸಿ",
+    "Hand at the upper chest · repeat the demonstrated movement": "ಕೈಯನ್ನು ಎದೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಇಟ್ಟು · ತೋರಿಸಿದ ಚಲನೆಯನ್ನು ಪುನರಾವರ್ತಿಸಿ",
+    "Direct the hand toward the affected area · show discomfort": "ಕೈಯನ್ನು ಬಾಧಿತ ಭಾಗದ ಕಡೆಗೆ ತೋರಿಸಿ · ಅಸೌಕರ್ಯದ ಭಾವ ತೋರಿಸಿ",
+    "Small gathered handshape · turn as demonstrated": "ಸಣ್ಣ ಒಟ್ಟುಗೂಡಿದ ಕೈಆಕಾರ ಮಾಡಿ · ತೋರಿಸಿದಂತೆ ತಿರುಗಿಸಿ",
+    "Dominant hand above an open support hand · repeat urgently": "ಮುಖ್ಯ ಕೈಯನ್ನು ತೆರೆದ ಸಹಾಯಕ ಕೈಯ ಮೇಲಿಟ್ಟು · ತುರ್ತಾಗಿ ಪುನರಾವರ್ತಿಸಿ",
+    "Open palm facing up · turn as demonstrated": "ತೆರೆದ ಅಂಗೈಯನ್ನು ಮೇಲ್ಮುಖವಾಗಿ ಇಟ್ಟು · ತೋರಿಸಿದಂತೆ ತಿರುಗಿಸಿ",
+    "Open hands apart · alternate the demonstrated movement": "ತೆರೆದ ಕೈಗಳನ್ನು ಬೇರೆಬೇರೆ ಇಟ್ಟು · ತೋರಿಸಿದ ಚಲನೆಯನ್ನು ಪರ್ಯಾಯವಾಗಿ ಮಾಡಿ",
+    "Finger near the chin · repeat the demonstrated movement": "ಬೆರಳನ್ನು ಗಲ್ಲದ ಕೆಳಭಾಗದ ಹತ್ತಿರ ಇಟ್ಟು · ತೋರಿಸಿದ ಚಲನೆಯನ್ನು ಪುನರಾವರ್ತಿಸಿ",
+    "Question expression with an open hand · follow the video": "ತೆರೆದ ಕೈಯೊಂದಿಗೆ ಪ್ರಶ್ನೆಯ ಭಾವ ತೋರಿಸಿ · ವೀಡಿಯೊವನ್ನು ಅನುಸರಿಸಿ",
+    "Enter fullscreen": "ಪೂರ್ಣ ಪರದೆ ತೆರೆಯಿರಿ",
+    "Exit fullscreen": "ಪೂರ್ಣ ಪರದೆಯಿಂದ ನಿರ್ಗಮಿಸಿ",
+    "Slow": "ನಿಧಾನ",
+    "HAND FOCUS": "ಕೈ ಕೇಂದ್ರೀಕರಣ",
+    "This GLB has no facial morph targets; head and neck movement provide non-manual cues.": "ಈ GLBಯಲ್ಲಿ ಮುಖದ ಮಾರ್ಫ್ ಗುರಿಗಳಿಲ್ಲ; ತಲೆ ಮತ್ತು ಕುತ್ತಿಗೆಯ ಚಲನೆ ಕೈಯಲ್ಲದ ಸುಳಿವುಗಳನ್ನು ನೀಡುತ್ತದೆ.",
+    "Open official demonstration": "ಅಧಿಕೃತ ಪ್ರದರ್ಶನ ತೆರೆಯಿರಿ",
+    "Open on YouTube": "YouTube ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+    "Privacy-enhanced YouTube player": "ಗೌಪ್ಯತೆ ಹೆಚ್ಚಿಸಿದ YouTube ಪ್ಲೇಯರ್",
+    "Choose optional diagnostics": "ಐಚ್ಛಿಕ ಪರಿಶೀಲನೆ ಆಯ್ಕೆಮಾಡಿ",
+    "Privacy choices": "ಗೌಪ್ಯತಾ ಆಯ್ಕೆಗಳು",
+    "Consent controls": "ಸಮ್ಮತಿ ನಿಯಂತ್ರಣಗಳು",
+    "Optional diagnostics": "ಐಚ್ಛಿಕ ಪರಿಶೀಲನೆ",
+    "Product analytics": "ಉತ್ಪನ್ನ ವಿಶ್ಲೇಷಣೆ",
+    "Client error reports": "ಕ್ಲೈಂಟ್ ದೋಷ ವರದಿಗಳು",
+    "Essential only": "ಅಗತ್ಯ ಮಾತ್ರ",
+    "Allow diagnostics": "ಪರಿಶೀಲನೆಗೆ ಅನುಮತಿಸಿ",
+    "Essential sessions and progress always work. Anonymous product events and client error reports stay off unless you allow them.": "ಅಗತ್ಯ ಅವಧಿಗಳು ಮತ್ತು ಪ್ರಗತಿ ಯಾವಾಗಲೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ. ನೀವು ಅನುಮತಿಸದಿದ್ದರೆ ಅನಾಮಧೇಯ ಉತ್ಪನ್ನ ಘಟನೆಗಳು ಮತ್ತು ದೋಷ ವರದಿಗಳು ಆಫ್ ಆಗಿರುತ್ತವೆ.",
+    "Stores page and learning-flow events for 90 days with your account. No camera frames or sign references.": "ಪುಟ ಮತ್ತು ಕಲಿಕಾ ಘಟನೆಗಳನ್ನು ಖಾತೆಯೊಂದಿಗೆ 90 ದಿನ ಉಳಿಸುತ್ತದೆ. ಕ್ಯಾಮೆರಾ ಫ್ರೇಮ್ ಅಥವಾ ಸಂಕೇತ ಉಲ್ಲೇಖಗಳಿಲ್ಲ.",
+    "Sends technical errors without default personal information when a monitoring DSN is configured.": "ಮೇಲ್ವಿಚಾರಣೆಯ DSN ಹೊಂದಿಸಿದಾಗ ಪೂರ್ವನಿಯೋಜಿತ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯಿಲ್ಲದೆ ತಾಂತ್ರಿಕ ದೋಷಗಳನ್ನು ಕಳುಹಿಸುತ್ತದೆ.",
+    "Ishare hit an unexpected error.": "Ishare ನಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ದೋಷ ಸಂಭವಿಸಿದೆ.",
+    "Reload the app to continue. Your saved progress is safe.": "ಮುಂದುವರಿಸಲು ಆಪ್ ಮರುಲೋಡ್ ಮಾಡಿ. ಉಳಿಸಿದ ಪ್ರಗತಿ ಸುರಕ್ಷಿತವಾಗಿದೆ.",
+    "Reload Ishare": "Ishare ಮರುಲೋಡ್ ಮಾಡಿ",
+    "You’re offline. Downloaded pages and the on-device coach remain available.": "ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪುಟಗಳು ಮತ್ತು ಸಾಧನದ ತರಬೇತುದಾರ ಲಭ್ಯವಿರುತ್ತಾರೆ.",
+    "2-Handed ISL Standard": "2-ಕೈ ISL ಗುಣಮಟ್ಟ",
+    "Adaptive Review": "ಹೊಂದಾಣಿಕೆಯ ವಿಮರ್ಶೆ",
+    "Assigned Modules": "ನಿಯೋಜಿಸಲಾದ ಮಾಡ್ಯೂಲ್‌ಗಳು",
+    "Assigned Tracks": "ನಿಯೋಜಿಸಲಾದ ಟ್ರ್ಯಾಕ್‌ಗಳು",
+    "Back to Dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಹಿಂತಿರುಗಿ",
+    "Cancel": "ರದ್ದುಮಾಡಿ",
+    "Certified ISL Educator": "ಪ್ರಮಾಣೀಕೃತ ISL ಶಿಕ್ಷಕರು",
+    "Classroom name (e.g. Grade 4 - Sign Language Club)": "ತರಗತಿಯ ಹೆಸರು (ಉದಾ. ತರಗತಿ 4 - ಸನ್ನೆ ಭಾಷಾ ಕ್ಲಬ್)",
+    "Close modal": "ಕಿಟಕಿಯನ್ನು ಮುಚ್ಚಿ",
+    "Community Signer / Learner": "ಸಮುದಾಯ ಸಂಕೇತಕಾರ / ಕಲಿಯುವವರು",
+    "Contribute an ISL Sign": "ಒಂದು ISL ಸನ್ನೆ ಕೊಡುಗೆ ನೀಡಿ",
+    "Contribute sign to review queue": "ವಿಮರ್ಶೆ ಸಾಲಿಗೆ ಸನ್ನೆಯನ್ನು ಕೊಡುಗೆ ನೀಡಿ",
+    "Contribution Submitted": "ಕೊಡುಗೆಯನ್ನು ಸಲ್ಲಿಸಲಾಗಿದೆ",
+    "Core ISL Curriculum": "ಮುಖ್ಯ ISL ಪಠ್ಯಕ್ರಮ",
+    "Create a classroom, assign lesson tracks, and monitor student signing milestones. Designed for schools for the Deaf and inclusive educators.": "ತರಗತಿಯನ್ನು ರಚಿಸಿ, ಪಾಠದ ಟ್ರ್ಯಾಕ್‌ಗಳನ್ನು ನಿಯೋಜಿಸಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳ ಸಂಕೇತ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ. ಕಿವುಡರ ಶಾಲೆಗಳು ಮತ್ತು ಅಂತರ್ಗತ ಶಿಕ್ಷಕರಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ.",
+    "Create Classroom": "ತರಗತಿಯನ್ನು ರಚಿಸಿ",
+    "Daily Mistake Buster": "ದೈನಂದಿನ ತಪ್ಪು ತಿದ್ದುಪಡಿ",
+    "Deaf Native Signer": "ಕಿವುಡ ಸ್ಥಳೀಯ ಸಂಕೇತಕಾರ",
+    "Describe any regional variations (e.g. Northern vs Southern ISL) or specific handshape nuances...": "ಪ್ರಾದೇಶಿಕ ವ್ಯತ್ಯಾಸಗಳು (ಉದಾ. ಉತ್ತರ vs ದಕ್ಷಿಣ ISL) ಅಥವಾ ನಿರ್ದಿಷ್ಟ ಕೈ ಆಕಾರದ ಸೂಕ್ಷ್ಮತೆಗಳನ್ನು ವಿವರಿಸಿ...",
+    "Done": "ಆಗಿದೆ",
+    "Drill these signs": "ಈ ಸನ್ನೆಗಳನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ",
+    "e.g. Hello, Teacher, Water": "ಉದಾ. ನಮಸ್ಕಾರ, ಶಿಕ್ಷಕರು, ನೀರು",
+    "Enrolled Students": "ದಾಖಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳು",
+    "Enter a name above to begin practice.": "ಅಭ್ಯಾಸ ಆರಂಭಿಸಲು ಮೇಲೆ ಒಂದು ಹೆಸರನ್ನು ನಮೂದಿಸಿ.",
+    "ENTER CLASS CODE (E.G. ISL-XXXX)": "ತರಗತಿ ಕೋಡ್ ನಮೂದಿಸಿ (ಉದಾ. ISL-XXXX)",
+    "Facial grammar:": "ಮುಖದ ವ್ಯಾಕರಣ:",
+    "Focus on the signs you previously struggled with during quizzes and practice:": "ರಸಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಅಭ್ಯಾಸದ ಸಮಯದಲ್ಲಿ ನೀವು ಕಷ್ಟಪಟ್ಟ ಸನ್ನೆಗಳ ಮೇಲೆ ಗಮನಹರಿಸಿ:",
+    "How to Sign": "ಸನ್ನೆ ಮಾಡುವುದು ಹೇಗೆ",
+    "I agree and provide informed consent": "ನಾನು ಒಪ್ಪುತ್ತೇನೆ ಮತ್ತು ತಿಳುವಳಿಕೆಯುಳ್ಳ ಒಪ್ಪಿಗೆ ನೀಡುತ್ತೇನೆ",
+    "I confirm that I am submitting landmark motion coordinates (not raw video). I consent to having this recording reviewed by Deaf educators and included in Ishare's community validation library.": "ನಾನು ಲ್ಯಾಂಡ್‌ಮಾರ್ಕ್ ಚಲನೆಯ ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ಸಲ್ಲಿಸುತ್ತಿದ್ದೇನೆ (ಮೂಲ ವೀಡಿಯೊ ಅಲ್ಲ) ಎಂದು ನಾನು ದೃಢೀಕರಿಸುತ್ತೇನೆ. ಈ ಧ್ವನಿಮುದ್ರಣವನ್ನು ಕಿವುಡ ಶಿಕ್ಷಕರು ಪರಿಶೀಲಿಸಲು ಮತ್ತು Ishare ಸಮುದಾಯ ಮೌಲ್ಯೀಕರಣ ಲೈಬ್ರರಿಯಲ್ಲಿ ಸೇರಿಸಲು ನಾನು ಒಪ್ಪಿಗೆ ನೀಡುತ್ತೇನೆ.",
+    "Inclusive ISL learning for schools": "ಶಾಲೆಗಳಿಗಾಗಿ ಅಂತರ್ಗತ ISL ಕಲಿಕೆ",
+    "Indian Sign Language uses a standardized two-handed manual alphabet. Master fingerspelling to communicate names, places, and unfamiliar vocabulary.": "ಭಾರತೀಯ ಸನ್ನೆ ಭಾಷೆಯು ಪ್ರಮಾಣೀಕೃತ ಎರಡು ಕೈಗಳ ವರ್ಣಮಾಲೆಯನ್ನು ಬಳಸುತ್ತದೆ. ಹೆಸರುಗಳು, ಸ್ಥಳಗಳು ಮತ್ತು ಅಪರಿಚಿತ ಶಬ್ದಕೋಶವನ್ನು ಸಂವಹಿಸಲು ಬೆರಳುಚ್ಚಾರಣೆಯನ್ನು ಕರಗತ ಮಾಡಿಕೊಳ್ಳಿ.",
+    "Informed Consent & Privacy": "ತಿಳುವಳಿಕೆಯುಳ್ಳ ಒಪ್ಪಿಗೆ ಮತ್ತು ಗೌಪ್ಯತೆ",
+    "Interactive Name & Word Speller": "ಸಂವಾದಾತ್ಮಕ ಹೆಸರು ಮತ್ತು ಪದ ಕಾಗುಣಿತ",
+    "ISL FINGERSPELLING & NUMBERS": "ISL ಬೆರಳುಚ್ಚಾರಣೆ ಮತ್ತು ಸಂಖ್ಯೆಗಳು",
+    "Join Class": "ತರಗತಿಗೆ ಸೇರಿ",
+    "Linguistic Notes / Dialect Context": "ಭಾಷಾ ಟಿಪ್ಪಣಿಗಳು / ಉಪಭಾಷಾ ಸಂದರ್ಭ",
+    "Load 3D model": "3D ಮಾದರಿಯನ್ನು ಲೋಡ್ ಮಾಡಿ",
+    "Loading classrooms...": "ತರಗತಿಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "New Classroom": "ಹೊಸ ತರಗತಿ",
+    "Next letter": "ಮುಂದಿನ ಅಕ್ಷರ",
+    "No classrooms yet. Create one or join with a code above.": "ಇನ್ನೂ ಯಾವುದೇ ತರಗತಿಗಳಿಲ್ಲ. ಒಂದನ್ನು ರಚಿಸಿ ಅಥವಾ ಮೇಲಿನ ಕೋಡ್‌ನೊಂದಿಗೆ ಸೇರಿಕೊಳ್ಳಿ.",
+    "Peer-reviewed by Deaf educators": "ಕಿವುಡ ಶಿಕ್ಷಣತಜ್ಞರಿಂದ ವಿಮರ್ಶಿಸಲ್ಪಟ್ಟಿದೆ",
+    "Previous letter": "ಹಿಂದಿನ ಅಕ್ಷರ",
+    "Quick Cue": "ತ್ವರಿತ ಸುಳಿವು",
+    "Save Classroom": "ತರಗತಿಯನ್ನು ಉಳಿಸಿ",
+    "Share invite code": "ಆಹ್ವಾನ ಕೋಡ್ ಹಂಚಿಕೊಳ್ಳಿ",
+    "Sign Term / Word": "ಸನ್ನೆ ಪದ",
+    "Spell words and names in sign": "ಸನ್ನೆಯಲ್ಲಿ ಪದಗಳು ಮತ್ತು ಹೆಸರುಗಳನ್ನು ಬರೆಯಿರಿ",
+    "Assignment deadline (optional)": "ನಿಯೋಜನೆಯ ಕೊನೆಯ ದಿನಾಂಕ (ಐಚ್ಛಿಕ)",
+    "Camera practice. Press C to start or stop the camera, and M to mirror the preview.": "ಕ್ಯಾಮೆರಾ ಅಭ್ಯಾಸ. ಕ್ಯಾಮೆರಾ ಪ್ರಾರಂಭಿಸಲು ಅಥವಾ ನಿಲ್ಲಿಸಲು C ಒತ್ತಿ, ಪೂರ್ವವೀಕ್ಷಣೆಯನ್ನು ಪ್ರತಿಬಿಂಬಿಸಲು M ಒತ್ತಿ.",
+    "Export CSV": "CSV ರಫ್ತು ಮಾಡಿ",
+    "Most-missed signs": "ಹೆಚ್ಚು ತಪ್ಪಿದ ಸಂಕೇತಗಳು",
+    "No missed-sign data yet.": "ಇನ್ನೂ ತಪ್ಪಿದ ಸಂಕೇತಗಳ ಡೇಟಾ ಇಲ್ಲ.",
+    "Submitted for independent Deaf/ISL educator review": "ಸ್ವತಂತ್ರ ಕಿವುಡ/ISL ಶಿಕ್ಷಕರ ಪರಿಶೀಲನೆಗೆ ಸಲ್ಲಿಸಲಾಗಿದೆ",
+    "Transcript note:": "ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ ಟಿಪ್ಪಣಿ:",
+    "Student Roster": "ವಿದ್ಯಾರ್ಥಿಗಳ ಪಟ್ಟಿ",
+    "TEACHER & CLASSROOM MODE": "ಶಿಕ್ಷಕ ಮತ್ತು ತರಗತಿ ಮೋಡ್",
+    "Thank you for sharing your knowledge. Your sign recording is now queued for validation by certified ISL educators.": "ನಿಮ್ಮ ಜ್ಞಾನವನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ನಿಮ್ಮ ಸನ್ನೆ ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಪ್ರಮಾಣೀಕೃತ ISL ಶಿಕ್ಷಕರ ಪರಿಶೀಲನೆಗಾಗಿ ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+    "TYPE A NAME (E.G. HARSHIKA)": "ಒಂದು ಹೆಸರನ್ನು ಟೈಪ್ ಮಾಡಿ (ಉದಾ. HARSHIKA)",
+    "Type your name, hometown, or any word to see the step-by-step ISL fingerspelling sequence:": "ಹಂತ-ಹಂತದ ISL ಬೆರಳುಚ್ಚಾರಣೆ ಅನುಕ್ರಮವನ್ನು ನೋಡಲು ನಿಮ್ಮ ಹೆಸರು, ಊರು ಅಥವಾ ಯಾವುದೇ ಪದವನ್ನು ಟೈಪ್ ಮಾಡಿ:",
+    "with students to enroll them.": "ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ನೋಂದಾಯಿಸಲು ಅವರೊಂದಿಗೆ.",
+    "Your Classrooms": "ನಿಮ್ಮ ತರಗತಿಗಳು",
+    "Your Contributor Role": "ನಿಮ್ಮ ಕೊಡುಗೆದಾರರ ಪಾತ್ರ",
+    "Side-by-side ON": "ಪಕ್ಕ-ಪಕ್ಕ ಆನ್",
+    "Side-by-side view": "ಪಕ್ಕ-ಪಕ್ಕ ನೋಟ",
+    "Side-by-side avatar guide": "ಪಕ್ಕ-ಪಕ್ಕ ಅವತಾರ ಮಾರ್ಗದರ್ಶಿ",
+    "Mirror": "ಕನ್ನಡಿ",
+    "Loop": "ಲೂಪ್",
+    "Loop segment": "ವಿಭಾಗ ಲೂಪ್",
+    "Mirror view (so learners can copy from their own perspective)": "ಕನ್ನಡಿ ನೋಟ (ಕಲಿಯುವವರು ತಮ್ಮದೇ ದೃಷ್ಟಿಕೋನದಿಂದ ನಕಲಿಸಲು)",
+    "Loop the core sign motion without return to rest": "ವಿಶ್ರಾಂತಿಗೆ ಮರಳದೆ ಮುಖ್ಯ ಸನ್ನೆ ಚಲನೆಯನ್ನು ಲೂಪ್ ಮಾಡಿ",
+    "Loop core gesture segment": "ಮುಖ್ಯ ಸನ್ನೆ ವಿಭಾಗವನ್ನು ಲೂಪ್ ಮಾಡಿ",
+    "Disable mirror view": "ಕನ್ನಡಿ ನೋಟ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ",
+    "Enable mirror view": "ಕನ್ನಡಿ ನೋಟ ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    "Disable segment loop": "ವಿಭಾಗ ಲೂಪ್ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ",
+    "Sign model: {target}": "ಸನ್ನೆ ಮಾದರಿ: {target}",
+    "Toggle side-by-side view with 3D avatar": "3D ಅವತಾರದೊಂದಿಗೆ ಪಕ್ಕ-ಪಕ್ಕದ ನೋಟವನ್ನು ಟಾಗಲ್ ಮಾಡಿ",
+    "✓ Excellent execution! No common learner mistakes detected in this recording.": "✓ ಅತ್ಯುತ್ತಮ ಪ್ರದರ್ಶನ! ಈ ರೆಕಾರ್ಡಿಂಗ್‌ನಲ್ಲಿ ಯಾವುದೇ ಸಾಮಾನ್ಯ ಕಲಿಯುವವರ ತಪ್ಪುಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+    "Accuracy Metric": "ನಿಖರತೆಯ ಮೆಟ್ರಿಕ್",
+    "AI Practice Peer": "AI ಅಭ್ಯಾಸದ ಜೊತೆಗಾರ",
+    "Assign Directly to Classroom (Optional)": "ನೇರವಾಗಿ ತರಗತಿಗೆ ನಿಯೋಜಿಸಿ (ಐಚ್ಛಿಕ)",
+    "Click to add or remove signs": "ಸಂಕೇತಗಳನ್ನು ಸೇರಿಸಲು ಅಥವಾ ತೆಗೆದುಹಾಕಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
+    "Close curriculum builder": "ಪಠ್ಯಕ್ರಮ ರಚನೆಕಾರರನ್ನು ಮುಚ್ಚಿ",
+    "Common learner pitfalls detected in your signing execution.": "ನಿಮ್ಮ ಸಂಕೇತ ಪ್ರದರ್ಶನದಲ್ಲಿ ಸಾಮಾನ್ಯ ಕಲಿಯುವವರ ದೋಷಗಳು ಕಂಡುಬಂದಿವೆ.",
+    "Curriculum Builder": "ಪಠ್ಯಕ್ರಮ ರಚನೆಕಾರ",
+    "Curriculum Title": "ಪಠ್ಯಕ್ರಮ ಶೀರ್ಷಿಕೆ",
+    "Description / Learning Goal": "ವಿವರಣೆ / ಕಲಿಕೆಯ ಗುರಿ",
+    "Design custom ISL lesson packs tailored to your classroom.": "ನಿಮ್ಮ ತರಗತಿಗೆ ಅನುಗುಣವಾಗಿ ಕಸ್ಟಮ್ ISL ಪಾಠ ಪ್ಯಾಕ್‌ಗಳನ್ನು ವಿನ್ಯಾಸಗೊಳಿಸಿ.",
+    "Do not assign yet": "ಇನ್ನೂ ನಿಯೋಜಿಸಬೇಡಿ",
+    "Download lesson signs to practice offline without internet connectivity.": "ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲದೆ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡಲು ಪಾಠ ಸಂಕೇತಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+    "e.g. Grade 4 - Everyday Conversations Pack": "ಉದಾ. 4 ನೇ ತರಗತಿ - ದೈನಂದಿನ ಸಂಭಾಷಣೆ ಪ್ಯಾಕ್",
+    "Educator Corrective Guidance": "ಶಿಕ್ಷಣತಜ್ಞರ ತಿದ್ದುಪಡಿ ಮಾರ್ಗದರ್ಶನ",
+    "Educator-Approved Reference": "ಶಿಕ್ಷಣತಜ್ಞ-ಅನುಮೋದಿತ ಉಲ್ಲೇಖ",
+    "Exit Room": "ಕೋಣೆಯಿಂದ ನಿರ್ಗಮಿಸಿ",
+    "Finger articulation & orientation": "ಬೆರಳಿನ ಸ್ಪಷ್ಟತೆ ಮತ್ತು ದೃಷ್ಟಿಕೋನ",
+    "Focus on fluid two-handed greetings and question facial grammar.": "ಸುಲಭವಾದ ಎರಡು ಕೈಗಳ ಶುಭಾಶಯಗಳು ಮತ್ತು ಮುಖದ ವ್ಯಾಕರಣದ ಮೇಲೆ ಗಮನಹರಿಸಿ.",
+    "Gesture timeline frame scrubber": "ಸಂಜ್ಞೆ ಕಾಲಾವಧಿ ಫ್ರೇಮ್ ಸ್ಕ್ರಬ್ಬರ್",
+    "Gold Standard Reference": "ಚಿನ್ನದ ಗುಣಮಟ್ಟದ ಉಲ್ಲೇಖ",
+    "Identified Common Mistakes": "ಗುರುತಿಸಲಾದ ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು",
+    "Inspect granular performance across all 5 formational dimensions of Indian Sign Language.": "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯ ಎಲ್ಲಾ 5 ರಚನಾತ್ಮಕ ಆಯಾಮಗಳಲ್ಲಿ ವಿವರವಾದ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "Inspect Performance Breakdown": "ಕಾರ್ಯಕ್ಷಮತೆಯ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "Invite Peer": "ಜೊತೆಗಾರರನ್ನು ಆಹ್ವಾನಿಸಿ",
+    "ISLRTC Certified": "ISLRTC ಪ್ರಮಾಣೀಕೃತ",
+    "Linguistic Differential Analysis": "ಭಾಷಾ ವ್ಯತ್ಯಾಸದ ವಿಶ್ಲೇಷಣೆ",
+    "Linguistic Parameter Breakdown": "ಭಾಷಾ ನಿಯತಾಂಕಗಳ ವಿಭಜನೆ",
+    "Loading available vocabulary packs...": "ಲಭ್ಯವಿರುವ ಶಬ್ದಕೋಶ ಪ್ಯಾಕ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "Local Camera": "ಸ್ಥಳೀಯ ಕ್ಯಾಮೆರಾ",
+    "Motion trajectory and height": "ಚಲನೆಯ ಪಥ ಮತ್ತು ಎತ್ತರ",
+    "Next frame": "ಮುಂದಿನ ಫ್ರೇಮ್",
+    "Offline Ready": "ಆಫ್‌ಲೈನ್ ಸಿದ್ಧವಾಗಿದೆ",
+    "Offline Vocabulary Packs": "ಆಫ್‌ಲೈನ್ ಶಬ್ದಕೋಶ ಪ್ಯಾಕ್‌ಗಳು",
+    "Overall Match": "ಒಟ್ಟಾರೆ ಹೊಂದಾಣಿಕೆ",
+    "Peer Accuracy": "ಜೊತೆಗಾರನ ನಿಖರತೆ",
+    "Peer Signer (Signer 2)": "ಸಹ ಸಂಜ್ಞೆಗಾರ (ಸಂಜ್ಞೆಗಾರ 2)",
+    "Practice Indian Sign Language live with a peer or conversational practice partner in real time.": "ನೈಜ ಸಮಯದಲ್ಲಿ ಸ್ನೇಹಿತ ಅಥವಾ ಸಂಭಾಷಣೆ ಅಭ್ಯಾಸ ಪಾಲುದಾರರೊಂದಿಗೆ ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯನ್ನು ಲೈವ್ ಆಗಿ ಅಭ್ಯಾಸ ಮಾಡಿ.",
+    "Previous frame": "ಹಿಂದಿನ ಫ್ರೇಮ್",
+    "Re-record": "ಮತ್ತೆ ರೆಕಾರ್ಡ್ ಮಾಡಿ",
+    "Remedy:": "ಪರಿಹಾರ:",
+    "Remove Pack": "ಪ್ಯಾಕ್ ತೆಗೆದುಹಾಕಿ",
+    "Side-by-side comparison between your recorded gesture and the educator-verified gold standard.": "ನಿಮ್ಮ ರೆಕಾರ್ಡ್ ಮಾಡಿದ ಸಂಜ್ಞೆ ಮತ್ತು ಶಿಕ್ಷಣತಜ್ಞ-ಪರಿಶೀಲಿಸಿದ ಚಿನ್ನದ ಗುಣಮಟ್ಟದ ನಡುವಿನ ಹೋಲಿಕೆ.",
+    "Sign Performance Comparator": "ಸಂಕೇತ ಕಾರ್ಯಕ್ಷಮತೆ ಹೋಲಿಕೆ",
+    "Sign Performance Comparison": "ಸಂಕೇತ ಕಾರ್ಯಕ್ಷಮತೆ ಹೋಲಿಕೆ",
+    "Solo Camera Practice": "ಏಕವ್ಯಕ್ತಿ ಕ್ಯಾಮೆರಾ ಅಭ್ಯಾಸ",
+    "Status:": "ಸ್ಥಿತಿ:",
+    "Synchronous Peer Practice": "ಸಮಕಾಲಿಕ ಜೊತೆಗಾರ ಅಭ್ಯಾಸ",
+    "Tandem Coordination Status": "ಜಂಟಿ ಸಮನ್ವಯ ಸ್ಥಿತಿ",
+    "Tandem Synchrony": "ಜಂಟಿ ಸಿಂಕ್ರೊನಿ",
+    "Target Sign:": "ಗುರಿ ಸಂಕೇತ:",
+    "Temporal alignment & pause rhythm": "ಸಮಯದ ಹೊಂದಾಣಿಕೆ ಮತ್ತು ವಿರಾಮದ ಲಯ",
+    "Two-Person Live Signing Room": "ಇಬ್ಬರು ವ್ಯಕ್ತಿಗಳ ಲೈವ್ ಸಂಜ್ಞೆ ಕೊಠಡಿ",
+    "Two-Person Practice Room": "ಇಬ್ಬರು ವ್ಯಕ್ತಿಗಳ ಅಭ್ಯಾಸ ಕೊಠಡಿ",
+    "What was observed": "ಏನನ್ನು ಗಮನಿಸಲಾಗಿದೆ",
+    "You (Signer 1)": "ನೀವು (ಸಂಜ್ಞೆಗಾರ 1)",
+    "Your Accuracy": "ನಿಮ್ಮ ನಿಖರತೆ",
+    "Your Recorded Motion": "ನಿಮ್ಮ ರೆಕಾರ್ಡ್ ಮಾಡಿದ ಚಲನೆ",
+    "Got it": "ಅರ್ಥವಾಯಿತು",
+    "Replay the 3D signer and camera coaching tips.": "3D ಸೈನರ್ ಮತ್ತು ಕ್ಯಾಮೆರಾ ತರಬೇತಿ ಸಲಹೆಗಳನ್ನು ಮತ್ತೆ ನೋಡಿ.",
+    "Reset onboarding guides": "ಆನ್‌ಬೋರ್ಡಿಂಗ್ ಮಾರ್ಗದರ್ಶಿಗಳನ್ನು ಮರುಹೊಂದಿಸಿ"
+  },
+  "templates": [
+    [
+      "Namaste, {name}.",
+      "ನಮಸ್ತೆ, {name}."
+    ],
+    [
+      "{count} day streak",
+      "{count} ದಿನದ ಸರಣಿ"
+    ],
+    [
+      "{count} more to reach this week’s goal",
+      "ಈ ವಾರದ ಗುರಿ ತಲುಪಲು ಇನ್ನೂ {count}"
+    ],
+    [
+      "Level {level} of 100",
+      "100 ರಲ್ಲಿ ಹಂತ {level}"
+    ],
+    [
+      "{count}/100 complete",
+      "{count}/100 ಪೂರ್ಣ"
+    ],
+    [
+      "Levels {start} to {end}",
+      "ಹಂತಗಳು {start} ರಿಂದ {end}"
+    ],
+    [
+      "Level {level}",
+      "ಹಂತ {level}"
+    ],
+    [
+      "Play level {level}",
+      "ಹಂತ {level} ಪ್ಲೇ ಮಾಡಿ"
+    ],
+    [
+      "Reach {count} mastered levels",
+      "{count} ಪೂರ್ಣ ಹಂತಗಳನ್ನು ತಲುಪಿ"
+    ],
+    [
+      "{count} days",
+      "{count} ದಿನಗಳು"
+    ],
+    [
+      "{count} seconds",
+      "{count} ಸೆಕೆಂಡುಗಳು"
+    ],
+    [
+      "Sign option {letter}",
+      "ಸಂಕೇತ ಆಯ್ಕೆ {letter}"
+    ],
+    [
+      "Correct — the answer is {answer}.",
+      "ಸರಿ — ಉತ್ತರ {answer}."
+    ],
+    [
+      "Not quite. The correct answer is {answer}.",
+      "ಸರಿಯಾಗಿಲ್ಲ. ಸರಿಯಾದ ಉತ್ತರ {answer}."
+    ],
+    [
+      "{count}-sign four-part assessment",
+      "{count}-ಸಂಕೇತ ನಾಲ್ಕು ಭಾಗದ ಮೌಲ್ಯಮಾಪನ"
+    ],
+    [
+      "{lesson} — level {level}, question {question}: {prompt}",
+      "{lesson} — ಹಂತ {level}, ಪ್ರಶ್ನೆ {question}: {prompt}"
+    ],
+    [
+      "Which avatar option correctly communicates this meaning: {meaning}?",
+      "ಈ ಅರ್ಥವನ್ನು ಸರಿಯಾಗಿ ತಿಳಿಸುವ ಅವತಾರ ಆಯ್ಕೆ ಯಾವುದು: {meaning}?"
+    ],
+    [
+      "In this situation, which ISL sign or sequence should you use: {scenario}?",
+      "ಈ ಸಂದರ್ಭದಲ್ಲಿ ಯಾವ ISL ಸಂಕೇತ ಅಥವಾ ಸರಣಿಯನ್ನು ಬಳಸಬೇಕು: {scenario}?"
+    ],
+    [
+      "How many individual signs are in the taught sequence “{sentence}”?",
+      "ಕಲಿಸಿದ “{sentence}” ಸರಣಿಯಲ್ಲಿ ಎಷ್ಟು ಪ್ರತ್ಯೇಕ ಸಂಕೇತಗಳಿವೆ?"
+    ],
+    [
+      "In “{sentence}”, which sequence position contains the “{sign}” sign?",
+      "“{sentence}” ನಲ್ಲಿ “{sign}” ಸಂಕೇತ ಯಾವ ಸ್ಥಾನದಲ್ಲಿದೆ?"
+    ],
+    [
+      "According to the taught ISL entry, how many hands are active in “{sign}”?",
+      "ಕಲಿಸಿದ ISL ದಾಖಲೆಯ ಪ್ರಕಾರ “{sign}” ನಲ್ಲಿ ಎಷ್ಟು ಕೈಗಳು ಸಕ್ರಿಯವಾಗಿವೆ?"
+    ],
+    [
+      "Where is the main signing location for the taught “{sign}” entry?",
+      "ಕಲಿಸಿದ “{sign}” ಸಂಕೇತದ ಮುಖ್ಯ ಸ್ಥಳ ಎಲ್ಲಿದೆ?"
+    ],
+    [
+      "Which movement pattern distinguishes the taught “{sign}” sign?",
+      "ಯಾವ ಚಲನೆಯ ಮಾದರಿ ಕಲಿಸಿದ “{sign}” ಸಂಕೇತವನ್ನು ವಿಭಿನ್ನಗೊಳಿಸುತ್ತದೆ?"
+    ],
+    [
+      "Which palm or finger orientation is stored for the taught “{sign}” sign?",
+      "ಕಲಿಸಿದ “{sign}” ಸಂಕೇತಕ್ಕೆ ಯಾವ ಅಂಗೈ ಅಥವಾ ಬೆರಳಿನ ದಿಕ್ಕು ದಾಖಲಿಸಲಾಗಿದೆ?"
+    ],
+    [
+      "Continue at level {level} of 100 in this session.",
+      "ಈ ಅವಧಿಯಲ್ಲಿ 100 ರಲ್ಲಿ ಹಂತ {level} ರಿಂದ ಮುಂದುವರಿಸಿ."
+    ],
+    [
+      "{completed}/100 complete - Next level {level}",
+      "{completed}/100 ಪೂರ್ಣ - ಮುಂದಿನ ಹಂತ {level}"
+    ],
+    [
+      "Level {level} is complete. The next level unlocks after this result is saved.",
+      "ಹಂತ {level} ಪೂರ್ಣವಾಗಿದೆ. ಫಲಿತಾಂಶ ಉಳಿಸಿದ ನಂತರ ಮುಂದಿನ ಹಂತ ತೆರೆಯುತ್ತದೆ."
+    ],
+    [
+      "You need {count} correct answers to complete this level.",
+      "ಈ ಹಂತ ಪೂರ್ಣಗೊಳಿಸಲು {count} ಸರಿಯಾದ ಉತ್ತರಗಳು ಬೇಕು."
+    ],
+    [
+      "Attempt {attempt} saved · Best {score}%",
+      "ಪ್ರಯತ್ನ {attempt} ಉಳಿಸಲಾಗಿದೆ · ಅತ್ಯುತ್ತಮ {score}%"
+    ],
+    [
+      "Start level {level}",
+      "ಹಂತ {level} ಆರಂಭಿಸಿ"
+    ],
+    [
+      "You scored {score}%",
+      "ನೀವು {score}% ಅಂಕ ಪಡೆದಿದ್ದೀರಿ"
+    ],
+    [
+      "Previewing sign option {letter}",
+      "ಸಂಕೇತ ಆಯ್ಕೆ {letter} ಪೂರ್ವವೀಕ್ಷಣೆ"
+    ],
+    [
+      "{count} hands detected — only one signer should be in the frame.",
+      "{count} ಕೈಗಳು ಕಂಡುಬಂದಿವೆ — ಫ್ರೇಮ್‌ನಲ್ಲಿ ಒಬ್ಬ ಸಂಕೇತಕಾರ ಮಾತ್ರ ಇರಬೇಕು."
+    ],
+    [
+      "{count} hand tracked — ready to record.",
+      "{count} ಕೈ ಟ್ರ್ಯಾಕ್ ಆಗಿದೆ — ದಾಖಲಿಸಲು ಸಿದ್ಧ."
+    ],
+    [
+      "{count} hands tracked — ready to record.",
+      "{count} ಕೈಗಳು ಟ್ರ್ಯಾಕ್ ಆಗಿವೆ — ದಾಖಲಿಸಲು ಸಿದ್ಧ."
+    ],
+    [
+      "I think you are signing {sign}.",
+      "ನೀವು {sign} ಸಂಕೇತ ಮಾಡುತ್ತಿದ್ದೀರಿ ಎಂದು ಅನಿಸುತ್ತದೆ."
+    ],
+    [
+      "This looks equally close to {first} and {second}.",
+      "ಇದು {first} ಮತ್ತು {second} ಎರಡಕ್ಕೂ ಸಮಾನವಾಗಿ ಹತ್ತಿರವಾಗಿದೆ."
+    ],
+    [
+      "Imported 3D ISL signer guide for {term}. {cue}",
+      "{term}ಗಾಗಿ ಆಮದು ಮಾಡಿದ 3D ISL ಸಂಕೇತಕಾರ ಮಾರ್ಗದರ್ಶಿ. {cue}"
+    ],
+    [
+      "All community sign submissions in this category have been processed.",
+      "ಈ ವರ್ಗದ ಎಲ್ಲಾ ಸಮುದಾಯ ಸಂಕೇತ ಸಲ್ಲಿಕೆಗಳನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲಾಗಿದೆ."
+    ],
+    [
+      "Approve Sign",
+      "ಸಂಕೇತವನ್ನು ಅನುಮೋದಿಸಿ"
+    ],
+    [
+      "COMMUNITY GOVERNANCE",
+      "ಸಮುದಾಯ ಆಡಳಿತ"
+    ],
+    [
+      "Contributor Notes:",
+      "ಕೊಡುಗೆದಾರರ ಟಿಪ್ಪಣಿಗಳು:"
+    ],
+    [
+      "Daily notifications",
+      "ದೈನಂದಿನ ಅಧಿಸೂಚನೆಗಳು"
+    ],
+    [
+      "Daily Streak Reminders",
+      "ದೈನಂದಿನ ಸ್ಟ್ರೀಕ್ ಜ್ಞಾಪನೆಗಳು"
+    ],
+    [
+      "e.g. Accurate wrist movement and finger shape verified...",
+      "ಉದಾ. ನಿಖರವಾದ ಮಣಿಕಟ್ಟಿನ ಚಲನೆ ಮತ್ತು ಬೆರಳಿನ ಆಕಾರವನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ..."
+    ],
+    [
+      "Filter by sign category",
+      "ಸಂಕೇತ ವರ್ಗದ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ"
+    ],
+    [
+      "Filter:",
+      "ಫಿಲ್ಟರ್:"
+    ],
+    [
+      "Habit & Practice",
+      "ಅಭ್ಯಾಸ ಮತ್ತು ಅಭ್ಯಾಸ"
+    ],
+    [
+      "Indian Sign Language Visual Dictionary",
+      "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯ ದೃಶ್ಯ ನಿಘಂಟು"
+    ],
+    [
+      "ISLRTC OFFICIAL DICTIONARY",
+      "ISLRTC ಅಧಿಕೃತ ನಿಘಂಟು"
+    ],
+    [
+      "Loading contributions...",
+      "ಕೊಡುಗೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+    ],
+    [
+      "No matching signs found",
+      "ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಯ ಸಂಕೇತಗಳು ಕಂಡುಬಂದಿಲ್ಲ"
+    ],
+    [
+      "Observe handshape, movement trajectory, and facial grammar above.",
+      "ಮೇಲೆ ಕೈ ಆಕಾರ, ಚಲನೆಯ ಪಥ ಮತ್ತು ಮುಖದ ವ್ಯಾಕರಣವನ್ನು ಗಮನಿಸಿ."
+    ],
+    [
+      "Official ISLRTC Portal",
+      "ಅಧಿಕೃತ ISLRTC ಪೋರ್ಟಲ್"
+    ],
+    [
+      "Official reference",
+      "ಅಧಿಕೃತ ಉಲ್ಲೇಖ"
+    ],
+    [
+      "Official video demonstration available",
+      "ಅಧಿಕೃತ ವೀಡಿಯೊ ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಲಭ್ಯವಿದೆ"
+    ],
+    [
+      "Practice sign →",
+      "ಸಂಕೇತವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ →"
+    ],
+    [
+      "Preferred reminder time",
+      "ಆದ್ಯತೆಯ ಜ್ಞಾಪನೆ ಸಮಯ"
+    ],
+    [
+      "Refresh Queue",
+      "ಸರತಿಯನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+    ],
+    [
+      "Reject",
+      "ತಿರಸ್ಕರಿಸಿ"
+    ],
+    [
+      "Replay avatar sign",
+      "ಅವತಾರ್ ಸಂಕೇತವನ್ನು ಮರುಪ್ಲೇ ಮಾಡಿ"
+    ],
+    [
+      "Review Feedback:",
+      "ವಿಮರ್ಶೆ ಪ್ರತಿಕ್ರಿಯೆ:"
+    ],
+    [
+      "Review landmark sequences recorded by community members and educators before they are approved for platform training.",
+      "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ತರಬೇತಿಗಾಗಿ ಅನುಮೋದಿಸುವ ಮೊದಲು ಸಮುದಾಯದ ಸದಸ್ಯರು ಮತ್ತು ಶಿಕ್ಷಕರು ರೆಕಾರ್ಡ್ ಮಾಡಿದ ಲ್ಯಾಂಡ್‌ಮಾರ್ಕ್ ಅನುಕ್ರಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+    ],
+    [
+      "Reviewer Feedback",
+      "ವಿಮರ್ಶಕರ ಪ್ರತಿಕ್ರಿಯೆ"
+    ],
+    [
+      "Search ISL dictionary",
+      "ISL ನಿಘಂಟನ್ನು ಹುಡುಕಿ"
+    ],
+    [
+      "Search signs, words, or meanings...",
+      "ಸಂಕೇತಗಳು, ಪದಗಳು ಅಥವಾ ಅರ್ಥಗಳನ್ನು ಹುಡುಕಿ..."
+    ],
+    [
+      "Search standard ISL signs with click-to-load video demonstrations from the Indian Sign Language Research and Training Centre (ISLRTC).",
+      "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷಾ ಸಂಶೋಧನೆ ಮತ್ತು ತರಬೇತಿ ಕೇಂದ್ರದಿಂದ (ISLRTC) ಕ್ಲಿಕ್-ಟು-ಲೋಡ್ ವೀಡಿಯೊ ಪ್ರಾತ್ಯಕ್ಷಿಕೆಗಳೊಂದಿಗೆ ಪ್ರಮಾಣಿತ ISL ಸಂಕೇತಗಳನ್ನು ಹುಡುಕಿ."
+    ],
+    [
+      "Select reminder time",
+      "ಜ್ಞಾಪನೆ ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+    ],
+    [
+      "Sign Contribution Moderation",
+      "ಸಂಕೇತ ಕೊಡುಗೆ ಮಾಡರೇಶನ್"
+    ],
+    [
+      "Sign contribution moderation is reserved for certified educators and verified Deaf native signers.",
+      "ಸಂಕೇತ ಕೊಡುಗೆ ಮಾಡರೇಶನ್ ಪ್ರಮಾಣೀಕೃತ ಶಿಕ್ಷಕರು ಮತ್ತು ಪರಿಶೀಲಿಸಿದ ಕಿವುಡ ಸ್ಥಳೀಯ ಸಂಕೇತಕಾರರಿಗೆ ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ."
+    ],
+    [
+      "Sign-Back Avatar Coach",
+      "ಸೈನ್-ಬ್ಯಾಕ್ ಅವತಾರ್ ಕೋಚ್"
+    ],
+    [
+      "Sign-Back avatar mode",
+      "ಸೈನ್-ಬ್ಯಾಕ್ ಅವತಾರ್ ಮೋಡ್"
+    ],
+    [
+      "Try adjusting your search query or selecting \"All\" categories.",
+      "ನಿಮ್ಮ ಹುಡುಕಾಟ ಪ್ರಶ್ನೆಯನ್ನು ಹೊಂದಿಸಲು ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ \"ಎಲ್ಲಾ\" ವರ್ಗಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+    ],
+    [
+      "Verified Reviewer",
+      "ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರು"
+    ],
+    [
+      "Verified Reviewers Only",
+      "ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರು ಮಾತ್ರ"
+    ],
+    [
+      "Watch the avatar demonstrate, then sign it back to your camera",
+      "ಅವತಾರ್ ಪ್ರದರ್ಶಿಸುವುದನ್ನು ವೀಕ್ಷಿಸಿ, ನಂತರ ನಿಮ್ಮ ಕ್ಯಾಮೆರಾಗೆ ಹಿಂತಿರುಗಿ ಸಂಕೇತ ಮಾಡಿ"
+    ],
+    [
+      "Weak signs:",
+      "ದುರ್ಬಲ ಸಂಕೇತಗಳು:"
+    ],
+    [
+      "ACCESS CONTROL & GOVERNANCE",
+      "ಪ್ರವೇಶ ನಿಯಂತ್ರಣ ಮತ್ತು ಆಡಳಿತ"
+    ],
+    [
+      "Actor",
+      "ಕರ್ತೃ"
+    ],
+    [
+      "Admin Secret (Required)",
+      "ನಿರ್ವಾಹಕ ರಹಸ್ಯ (ಅಗತ್ಯವಿದೆ)"
+    ],
+    [
+      "Administrative Access Restricted",
+      "ಆಡಳಿತಾತ್ಮಕ ಪ್ರವೇಶವನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"
+    ],
+    [
+      "Administrative Audit Log",
+      "ಆಡಳಿತಾತ್ಮಕ ಲೆಕ್ಕಪರಿಶೋಧನಾ ದಾಖಲೆ"
+    ],
+    [
+      "Approved for AI Training",
+      "AI ತರಬೇತಿಗೆ ಅನುಮೋದಿಸಲಾಗಿದೆ"
+    ],
+    [
+      "Audit Reason",
+      "ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ಕಾರಣ"
+    ],
+    [
+      "COMMUNITY EMPOWERMENT",
+      "ಸಮುದಾಯ ಸಬಲೀಕರಣ"
+    ],
+    [
+      "Contribute New Sign",
+      "ಹೊಸ ಸಂಕೇತವನ್ನು ಕೊಡುಗೆ ನೀಡಿ"
+    ],
+    [
+      "Contributor Dashboard",
+      "ಕೊಡುಗೆದಾರರ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್"
+    ],
+    [
+      "e.g. Verified ISL educator certification",
+      "ಉದಾ. ಪರಿಶೀಲಿಸಿದ ISL ಶಿಕ್ಷಣತಜ್ಞರ ಪ್ರಮಾಣಪತ್ರ"
+    ],
+    [
+      "Each sign requires approval from two independent verified reviewers.",
+      "ಪ್ರತಿಯೊಂದು ಸಂಕೇತಕ್ಕೂ ಇಬ್ಬರು ಸ್ವತಂತ್ರ ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರ ಅನುಮೋದನೆ ಅಗತ್ಯವಿದೆ."
+    ],
+    [
+      "Edit Role",
+      "ಪಾತ್ರವನ್ನು ಸಂಪಾದಿಸಿ"
+    ],
+    [
+      "Editing:",
+      "ಸಂಪಾದಿಸಲಾಗುತ್ತಿದೆ:"
+    ],
+    [
+      "Enter ADMIN_SECRET",
+      "ADMIN_SECRET ಅನ್ನು ನಮೂದಿಸಿ"
+    ],
+    [
+      "Help build the open Indian Sign Language dataset by recording signs with your camera.",
+      "ನಿಮ್ಮ ಕ್ಯಾಮೆರಾದೊಂದಿಗೆ ಸಂಕೇತಗಳನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡುವ ಮೂಲಕ ಮುಕ್ತ ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯ ಡೇಟಾಸೆಟ್ ನಿರ್ಮಿಸಲು ಸಹಾಯ ಮಾಡಿ."
+    ],
+    [
+      "Learner (Standard)",
+      "ಕಲಿಯುವವರು (ಪ್ರಮಾಣಿತ)"
+    ],
+    [
+      "Loading administrative records...",
+      "ಆಡಳಿತಾತ್ಮಕ ದಾಖಲೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+    ],
+    [
+      "Loading your submissions...",
+      "ನಿಮ್ಮ ಸಲ್ಲಿಕೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+    ],
+    [
+      "Manage platform permissions with strict administrative verification and inspect the immutable audit trail.",
+      "ಕಟ್ಟುನಿಟ್ಟಾದ ಆಡಳಿತಾತ್ಮಕ ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಅನುಮತಿಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ಬದಲಾಯಿಸಲಾಗದ ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ಹಾದಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+    ],
+    [
+      "Modify Permissions",
+      "ಅನುಮತಿಗಳನ್ನು ಮಾರ್ಪಡಿಸಿ"
+    ],
+    [
+      "New Role",
+      "ಹೊಸ ಪಾತ್ರ"
+    ],
+    [
+      "No role changes recorded in the audit log yet.",
+      "ಲೆಕ್ಕಪರಿಶೋಧನಾ ದಾಖಲೆಯಲ್ಲಿ ಇನ್ನೂ ಯಾವುದೇ ಪಾತ್ರ ಬದಲಾವಣೆಗಳು ದಾಖಲಾಗಿಲ್ಲ."
+    ],
+    [
+      "No signs contributed yet",
+      "ಇನ್ನೂ ಯಾವುದೇ ಸಂಕೇತಗಳನ್ನು ಕೊಡುಗೆ ನೀಡಿಲ್ಲ"
+    ],
+    [
+      "Pending Review",
+      "ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ"
+    ],
+    [
+      "Platform Users",
+      "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಬಳಕೆದಾರರು"
+    ],
+    [
+      "Reason",
+      "ಕಾರಣ"
+    ],
+    [
+      "Record First Sign",
+      "ಮೊದಲ ಸಂಕೇತವನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ"
+    ],
+    [
+      "Authorized via authenticated administrator session.",
+      "ದೃಢೀಕರಿಸಿದ ನಿರ್ವಾಹಕ ಸೆಷನ್ ಮೂಲಕ ಅಧಿಕೃತಗೊಳಿಸಲಾಗಿದೆ."
+    ],
+    [
+      "Reviewer Feedback:",
+      "ವಿಮರ್ಶಕರ ಪ್ರತಿಕ್ರಿಯೆ:"
+    ],
+    [
+      "Role Management & Audit Log",
+      "ಪಾತ್ರ ನಿರ್ವಹಣೆ ಮತ್ತು ಲೆಕ್ಕಪರಿಶೋಧನಾ ದಾಖಲೆ"
+    ],
+    [
+      "Role management and audit logging are restricted to authorized personnel and verified educators.",
+      "ಪಾತ್ರ ನಿರ್ವಹಣೆ ಮತ್ತು ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ದಾಖಲಾತಿಯು ಅಧಿಕೃತ ಸಿಬ್ಬಂದಿ ಮತ್ತು ಪರಿಶೀಲಿಸಿದ ಶಿಕ್ಷಣತಜ್ಞರಿಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿದೆ."
+    ],
+    [
+      "Select a user from the list to modify their role.",
+      "ಬಳಕೆದಾರರ ಪಾತ್ರವನ್ನು ಮಾರ್ಪಡಿಸಲು ಪಟ್ಟಿಯಿಂದ ಅವರನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+    ],
+    [
+      "Select any account to update permissions with admin verification.",
+      "ನಿರ್ವಾಹಕ ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಅನುಮತಿಗಳನ್ನು ನವೀಕರಿಸಲು ಯಾವುದೇ ಖಾತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+    ],
+    [
+      "Tamper-evident record of role transitions and permission grants.",
+      "ಪಾತ್ರ ಪರಿವರ್ತನೆಗಳು ಮತ್ತು ಅನುಮತಿ ಅನುದಾನಗಳ ತಿರುಚಲಾಗದ ದಾಖಲೆ."
+    ],
+    [
+      "Target User",
+      "ಗುರಿ ಬಳಕೆದಾರ"
+    ],
+    [
+      "Teacher (Classroom Creator)",
+      "ಶಿಕ್ಷಕರು (ತರಗತಿ ರಚನೆಕಾರರು)"
+    ],
+    [
+      "Timestamp",
+      "ಸಮಯಮುದ್ರೆ"
+    ],
+    [
+      "Total Submissions",
+      "ಒಟ್ಟು ಸಲ್ಲಿಕೆಗಳು"
+    ],
+    [
+      "Track your recorded ISL signs, monitor independent educator reviews, and see your contributions enrich the dataset.",
+      "ನಿಮ್ಮ ರೆಕಾರ್ಡ್ ಮಾಡಿದ ISL ಸಂಕೇತಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ, ಸ್ವತಂತ್ರ ಶಿಕ್ಷಣತಜ್ಞರ ವಿಮರ್ಶೆಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಕೊಡುಗೆಗಳು ಡೇಟಾಸೆಟ್ ಅನ್ನು ಹೇಗೆ ಶ್ರೀಮಂತಗೊಳಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ನೋಡಿ."
+    ],
+    [
+      "Transition",
+      "ಬದಲಾವಣೆ"
+    ],
+    [
+      "User Roles",
+      "ಬಳಕೆದಾರ ಪಾತ್ರಗಳು"
+    ],
+    [
+      "Verified Reviewer (Sign Moderator)",
+      "ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರು (ಸಂಕೇತ ಮಾಡರೇಟರ್)"
+    ],
+    [
+      "Your Submitted Signs",
+      "ನಿಮ್ಮ ಸಲ್ಲಿಕೆಯಾದ ಸಂಕೇತಗಳು"
+    ],
+    [
+      "All community sign submissions in this category have been processed.",
+      "ಈ ವರ್ಗದ ಎಲ್ಲಾ ಸಮುದಾಯ ಸಂಕೇತ ಸಲ್ಲಿಕೆಗಳನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲಾಗಿದೆ."
+    ],
+    [
+      "Approve Sign",
+      "ಸಂಕೇತವನ್ನು ಅನುಮೋದಿಸಿ"
+    ],
+    [
+      "COMMUNITY GOVERNANCE",
+      "ಸಮುದಾಯ ಆಡಳಿತ"
+    ],
+    [
+      "Contributor Notes:",
+      "ಕೊಡುಗೆದಾರರ ಟಿಪ್ಪಣಿಗಳು:"
+    ],
+    [
+      "Daily notifications",
+      "ದೈನಂದಿನ ಅಧಿಸೂಚನೆಗಳು"
+    ],
+    [
+      "Daily Streak Reminders",
+      "ದೈನಂದಿನ ಸ್ಟ್ರೀಕ್ ಜ್ಞಾಪನೆಗಳು"
+    ],
+    [
+      "e.g. Accurate wrist movement and finger shape verified...",
+      "ಉದಾ. ನಿಖರವಾದ ಮಣಿಕಟ್ಟಿನ ಚಲನೆ ಮತ್ತು ಬೆರಳಿನ ಆಕಾರವನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ..."
+    ],
+    [
+      "Filter by sign category",
+      "ಸಂಕೇತ ವರ್ಗದ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ"
+    ],
+    [
+      "Filter:",
+      "ಫಿಲ್ಟರ್:"
+    ],
+    [
+      "Habit & Practice",
+      "ಅಭ್ಯಾಸ ಮತ್ತು ಅಭ್ಯಾಸ"
+    ],
+    [
+      "Indian Sign Language Visual Dictionary",
+      "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯ ದೃಶ್ಯ ನಿಘಂಟು"
+    ],
+    [
+      "ISLRTC OFFICIAL DICTIONARY",
+      "ISLRTC ಅಧಿಕೃತ ನಿಘಂಟು"
+    ],
+    [
+      "Loading contributions...",
+      "ಕೊಡುಗೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+    ],
+    [
+      "No matching signs found",
+      "ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಯ ಸಂಕೇತಗಳು ಕಂಡುಬಂದಿಲ್ಲ"
+    ],
+    [
+      "Observe handshape, movement trajectory, and facial grammar above.",
+      "ಮೇಲೆ ಕೈ ಆಕಾರ, ಚಲನೆಯ ಪಥ ಮತ್ತು ಮುಖದ ವ್ಯಾಕರಣವನ್ನು ಗಮನಿಸಿ."
+    ],
+    [
+      "Official ISLRTC Portal",
+      "ಅಧಿಕೃತ ISLRTC ಪೋರ್ಟಲ್"
+    ],
+    [
+      "Official reference",
+      "ಅಧಿಕೃತ ಉಲ್ಲೇಖ"
+    ],
+    [
+      "Official video demonstration available",
+      "ಅಧಿಕೃತ ವೀಡಿಯೊ ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಲಭ್ಯವಿದೆ"
+    ],
+    [
+      "Practice sign →",
+      "ಸಂಕೇತವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ →"
+    ],
+    [
+      "Preferred reminder time",
+      "ಆದ್ಯತೆಯ ಜ್ಞಾಪನೆ ಸಮಯ"
+    ],
+    [
+      "Refresh Queue",
+      "ಸರತಿಯನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+    ],
+    [
+      "Reject",
+      "ತಿರಸ್ಕರಿಸಿ"
+    ],
+    [
+      "Replay avatar sign",
+      "ಅವತಾರ್ ಸಂಕೇತವನ್ನು ಮರುಪ್ಲೇ ಮಾಡಿ"
+    ],
+    [
+      "Review Feedback:",
+      "ವಿಮರ್ಶೆ ಪ್ರತಿಕ್ರಿಯೆ:"
+    ],
+    [
+      "Review landmark sequences recorded by community members and educators before they are approved for platform training.",
+      "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ತರಬೇತಿಗಾಗಿ ಅನುಮೋದಿಸುವ ಮೊದಲು ಸಮುದಾಯದ ಸದಸ್ಯರು ಮತ್ತು ಶಿಕ್ಷಕರು ರೆಕಾರ್ಡ್ ಮಾಡಿದ ಲ್ಯಾಂಡ್‌ಮಾರ್ಕ್ ಅನುಕ್ರಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+    ],
+    [
+      "Reviewer Feedback",
+      "ವಿಮರ್ಶಕರ ಪ್ರತಿಕ್ರಿಯೆ"
+    ],
+    [
+      "Search ISL dictionary",
+      "ISL ನಿಘಂಟನ್ನು ಹುಡುಕಿ"
+    ],
+    [
+      "Search signs, words, or meanings...",
+      "ಸಂಕೇತಗಳು, ಪದಗಳು ಅಥವಾ ಅರ್ಥಗಳನ್ನು ಹುಡುಕಿ..."
+    ],
+    [
+      "Search standard ISL signs with click-to-load video demonstrations from the Indian Sign Language Research and Training Centre (ISLRTC).",
+      "ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷಾ ಸಂಶೋಧನೆ ಮತ್ತು ತರಬೇತಿ ಕೇಂದ್ರದಿಂದ (ISLRTC) ಕ್ಲಿಕ್-ಟು-ಲೋಡ್ ವೀಡಿಯೊ ಪ್ರಾತ್ಯಕ್ಷಿಕೆಗಳೊಂದಿಗೆ ಪ್ರಮಾಣಿತ ISL ಸಂಕೇತಗಳನ್ನು ಹುಡುಕಿ."
+    ],
+    [
+      "Select reminder time",
+      "ಜ್ಞಾಪನೆ ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+    ],
+    [
+      "Sign Contribution Moderation",
+      "ಸಂಕೇತ ಕೊಡುಗೆ ಮಾಡರೇಶನ್"
+    ],
+    [
+      "Sign contribution moderation is reserved for certified educators and verified Deaf native signers.",
+      "ಸಂಕೇತ ಕೊಡುಗೆ ಮಾಡರೇಶನ್ ಪ್ರಮಾಣೀಕೃತ ಶಿಕ್ಷಕರು ಮತ್ತು ಪರಿಶೀಲಿಸಿದ ಕಿವುಡ ಸ್ಥಳೀಯ ಸಂಕೇತಕಾರರಿಗೆ ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ."
+    ],
+    [
+      "Sign-Back Avatar Coach",
+      "ಸೈನ್-ಬ್ಯಾಕ್ ಅವತಾರ್ ಕೋಚ್"
+    ],
+    [
+      "Sign-Back avatar mode",
+      "ಸೈನ್-ಬ್ಯಾಕ್ ಅವತಾರ್ ಮೋಡ್"
+    ],
+    [
+      "Try adjusting your search query or selecting \"All\" categories.",
+      "ನಿಮ್ಮ ಹುಡುಕಾಟ ಪ್ರಶ್ನೆಯನ್ನು ಹೊಂದಿಸಲು ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ \"ಎಲ್ಲಾ\" ವರ್ಗಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+    ],
+    [
+      "Verified Reviewer",
+      "ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರು"
+    ],
+    [
+      "Verified Reviewers Only",
+      "ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರು ಮಾತ್ರ"
+    ],
+    [
+      "Watch the avatar demonstrate, then sign it back to your camera",
+      "ಅವತಾರ್ ಪ್ರದರ್ಶಿಸುವುದನ್ನು ವೀಕ್ಷಿಸಿ, ನಂತರ ನಿಮ್ಮ ಕ್ಯಾಮೆರಾಗೆ ಹಿಂತಿರುಗಿ ಸಂಕೇತ ಮಾಡಿ"
+    ],
+    [
+      "Weak signs:",
+      "ದುರ್ಬಲ ಸಂಕೇತಗಳು:"
+    ],
+    [
+      "ACCESS CONTROL & GOVERNANCE",
+      "ಪ್ರವೇಶ ನಿಯಂತ್ರಣ ಮತ್ತು ಆಡಳಿತ"
+    ],
+    [
+      "Actor",
+      "ಕರ್ತೃ"
+    ],
+    [
+      "Admin Secret (Required)",
+      "ನಿರ್ವಾಹಕ ರಹಸ್ಯ (ಅಗತ್ಯವಿದೆ)"
+    ],
+    [
+      "Administrative Access Restricted",
+      "ಆಡಳಿತಾತ್ಮಕ ಪ್ರವೇಶವನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"
+    ],
+    [
+      "Administrative Audit Log",
+      "ಆಡಳಿತಾತ್ಮಕ ಲೆಕ್ಕಪರಿಶೋಧನಾ ದಾಖಲೆ"
+    ],
+    [
+      "Approved for AI Training",
+      "AI ತರಬೇತಿಗೆ ಅನುಮೋದಿಸಲಾಗಿದೆ"
+    ],
+    [
+      "Audit Reason",
+      "ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ಕಾರಣ"
+    ],
+    [
+      "COMMUNITY EMPOWERMENT",
+      "ಸಮುದಾಯ ಸಬಲೀಕರಣ"
+    ],
+    [
+      "Contribute New Sign",
+      "ಹೊಸ ಸಂಕೇತವನ್ನು ಕೊಡುಗೆ ನೀಡಿ"
+    ],
+    [
+      "Contributor Dashboard",
+      "ಕೊಡುಗೆದಾರರ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್"
+    ],
+    [
+      "e.g. Verified ISL educator certification",
+      "ಉದಾ. ಪರಿಶೀಲಿಸಿದ ISL ಶಿಕ್ಷಣತಜ್ಞರ ಪ್ರಮಾಣಪತ್ರ"
+    ],
+    [
+      "Each sign requires approval from two independent verified reviewers.",
+      "ಪ್ರತಿಯೊಂದು ಸಂಕೇತಕ್ಕೂ ಇಬ್ಬರು ಸ್ವತಂತ್ರ ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರ ಅನುಮೋದನೆ ಅಗತ್ಯವಿದೆ."
+    ],
+    [
+      "Edit Role",
+      "ಪಾತ್ರವನ್ನು ಸಂಪಾದಿಸಿ"
+    ],
+    [
+      "Editing:",
+      "ಸಂಪಾದಿಸಲಾಗುತ್ತಿದೆ:"
+    ],
+    [
+      "Enter ADMIN_SECRET",
+      "ADMIN_SECRET ಅನ್ನು ನಮೂದಿಸಿ"
+    ],
+    [
+      "Help build the open Indian Sign Language dataset by recording signs with your camera.",
+      "ನಿಮ್ಮ ಕ್ಯಾಮೆರಾದೊಂದಿಗೆ ಸಂಕೇತಗಳನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡುವ ಮೂಲಕ ಮುಕ್ತ ಭಾರತೀಯ ಸಂಕೇತ ಭಾಷೆಯ ಡೇಟಾಸೆಟ್ ನಿರ್ಮಿಸಲು ಸಹಾಯ ಮಾಡಿ."
+    ],
+    [
+      "Learner (Standard)",
+      "ಕಲಿಯುವವರು (ಪ್ರಮಾಣಿತ)"
+    ],
+    [
+      "Loading administrative records...",
+      "ಆಡಳಿತಾತ್ಮಕ ದಾಖಲೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+    ],
+    [
+      "Loading your submissions...",
+      "ನಿಮ್ಮ ಸಲ್ಲಿಕೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+    ],
+    [
+      "Manage platform permissions with strict administrative verification and inspect the immutable audit trail.",
+      "ಕಟ್ಟುನಿಟ್ಟಾದ ಆಡಳಿತಾತ್ಮಕ ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಅನುಮತಿಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ಬದಲಾಯಿಸಲಾಗದ ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ಹಾದಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+    ],
+    [
+      "Modify Permissions",
+      "ಅನುಮತಿಗಳನ್ನು ಮಾರ್ಪಡಿಸಿ"
+    ],
+    [
+      "New Role",
+      "ಹೊಸ ಪಾತ್ರ"
+    ],
+    [
+      "No role changes recorded in the audit log yet.",
+      "ಲೆಕ್ಕಪರಿಶೋಧನಾ ದಾಖಲೆಯಲ್ಲಿ ಇನ್ನೂ ಯಾವುದೇ ಪಾತ್ರ ಬದಲಾವಣೆಗಳು ದಾಖಲಾಗಿಲ್ಲ."
+    ],
+    [
+      "No signs contributed yet",
+      "ಇನ್ನೂ ಯಾವುದೇ ಸಂಕೇತಗಳನ್ನು ಕೊಡುಗೆ ನೀಡಿಲ್ಲ"
+    ],
+    [
+      "Pending Review",
+      "ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ"
+    ],
+    [
+      "Platform Users",
+      "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಬಳಕೆದಾರರು"
+    ],
+    [
+      "Reason",
+      "ಕಾರಣ"
+    ],
+    [
+      "Record First Sign",
+      "ಮೊದಲ ಸಂಕೇತವನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ"
+    ],
+    [
+      "Authorized via authenticated administrator session.",
+      "ದೃಢೀಕರಿಸಿದ ನಿರ್ವಾಹಕ ಸೆಷನ್ ಮೂಲಕ ಅಧಿಕೃತಗೊಳಿಸಲಾಗಿದೆ."
+    ],
+    [
+      "Reviewer Feedback:",
+      "ವಿಮರ್ಶಕರ ಪ್ರತಿಕ್ರಿಯೆ:"
+    ],
+    [
+      "Role Management & Audit Log",
+      "ಪಾತ್ರ ನಿರ್ವಹಣೆ ಮತ್ತು ಲೆಕ್ಕಪರಿಶೋಧನಾ ದಾಖಲೆ"
+    ],
+    [
+      "Role management and audit logging are restricted to authorized personnel and verified educators.",
+      "ಪಾತ್ರ ನಿರ್ವಹಣೆ ಮತ್ತು ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ದಾಖಲಾತಿಯು ಅಧಿಕೃತ ಸಿಬ್ಬಂದಿ ಮತ್ತು ಪರಿಶೀಲಿಸಿದ ಶಿಕ್ಷಣತಜ್ಞರಿಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿದೆ."
+    ],
+    [
+      "Select a user from the list to modify their role.",
+      "ಬಳಕೆದಾರರ ಪಾತ್ರವನ್ನು ಮಾರ್ಪಡಿಸಲು ಪಟ್ಟಿಯಿಂದ ಅವರನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+    ],
+    [
+      "Select any account to update permissions with admin verification.",
+      "ನಿರ್ವಾಹಕ ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಅನುಮತಿಗಳನ್ನು ನವೀಕರಿಸಲು ಯಾವುದೇ ಖಾತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+    ],
+    [
+      "Tamper-evident record of role transitions and permission grants.",
+      "ಪಾತ್ರ ಪರಿವರ್ತನೆಗಳು ಮತ್ತು ಅನುಮತಿ ಅನುದಾನಗಳ ತಿರುಚಲಾಗದ ದಾಖಲೆ."
+    ],
+    [
+      "Target User",
+      "ಗುರಿ ಬಳಕೆದಾರ"
+    ],
+    [
+      "Teacher (Classroom Creator)",
+      "ಶಿಕ್ಷಕರು (ತರಗತಿ ರಚನೆಕಾರರು)"
+    ],
+    [
+      "Timestamp",
+      "ಸಮಯಮುದ್ರೆ"
+    ],
+    [
+      "Total Submissions",
+      "ಒಟ್ಟು ಸಲ್ಲಿಕೆಗಳು"
+    ],
+    [
+      "Track your recorded ISL signs, monitor independent educator reviews, and see your contributions enrich the dataset.",
+      "ನಿಮ್ಮ ರೆಕಾರ್ಡ್ ಮಾಡಿದ ISL ಸಂಕೇತಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ, ಸ್ವತಂತ್ರ ಶಿಕ್ಷಣತಜ್ಞರ ವಿಮರ್ಶೆಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಕೊಡುಗೆಗಳು ಡೇಟಾಸೆಟ್ ಅನ್ನು ಹೇಗೆ ಶ್ರೀಮಂತಗೊಳಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ನೋಡಿ."
+    ],
+    [
+      "Transition",
+      "ಬದಲಾವಣೆ"
+    ],
+    [
+      "User Roles",
+      "ಬಳಕೆದಾರ ಪಾತ್ರಗಳು"
+    ],
+    [
+      "Verified Reviewer (Sign Moderator)",
+      "ಪರಿಶೀಲಿಸಿದ ವಿಮರ್ಶಕರು (ಸಂಕೇತ ಮಾಡರೇಟರ್)"
+    ],
+    [
+      "Your Submitted Signs",
+      "ನಿಮ್ಮ ಸಲ್ಲಿಕೆಯಾದ ಸಂಕೇತಗಳು"
+    ],
+    [
+      "Classroom Progress Report",
+      "ತರಗತಿ ಪ್ರಗತಿ ವರದಿ"
+    ],
+    [
+      "Per-classroom completion, assessment scores, and weak-sign diagnostics",
+      "ಪ್ರತಿ ತರಗತಿಯ ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ, ಮೌಲ್ಯಮಾಪನ ಅಂಕಗಳು ಮತ್ತು ದುರ್ಬಲ ಸಂಕೇತ ವಿಶ್ಲೇಷಣೆ"
+    ],
+    [
+      "Class Average",
+      "ತರಗತಿ ಸರಾಸರಿ"
+    ],
+    [
+      "Active Students",
+      "ಸಕ್ರಿಯ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    ],
+    [
+      "Track Completion",
+      "ಟ್ರ್ಯಾಕ್ ಪೂರ್ಣತೆ"
+    ],
+    [
+      "Total Class XP",
+      "ಒಟ್ಟು ತರಗತಿ XP"
+    ],
+    [
+      "Module Breakdown",
+      "ಮಾಡ್ಯೂಲ್ ವಿವರ"
+    ],
+    [
+      "Spaced-repetition review reminders",
+      "ಸ್ಪೇಸ್ಡ್-ರಿಪೀಟಿಷನ್ ವಿಮರ್ಶೆ ಜ್ಞಾಪನೆಗಳು"
+    ],
+    [
+      "Toggle spaced-repetition review reminders",
+      "ಸ್ಪೇಸ್ಡ್-ರಿಪೀಟಿಷನ್ ವಿಮರ್ಶೆ ಜ್ಞಾಪನೆಗಳನ್ನು ಟಾಗಲ್ ಮಾಡಿ"
+    ],
+    [
+      "Delivery channel",
+      "ತಲುಪಿಸುವ ಮಾರ್ಗ"
+    ],
+    [
+      "Spaced-repetition reminder channel",
+      "ಸ್ಪೇಸ್ಡ್-ರಿಪೀಟಿಷನ್ ಜ್ಞಾಪನೆ ಮಾರ್ಗ"
+    ],
+    [
+      "Email",
+      "ಇಮೇಲ್"
+    ],
+    [
+      "Browser Push",
+      "ಬ್ರೌಸರ್ ಪುಶ್"
+    ],
+    [
+      "Email & Browser Push",
+      "ಇಮೇಲ್ ಮತ್ತು ಬ್ರೌಸರ್ ಪುಶ್"
+    ],
+    [
+      "Admin secret",
+      "ನಿರ್ವಾಹಕ ಕೀ"
+    ],
+    [
+      "Requires an authenticated administrator session and ADMIN_SECRET.",
+      "ದೃಢೀಕರಿಸಿದ ನಿರ್ವಾಹಕ ಸೆಷನ್ ಮತ್ತು ADMIN_SECRET ಅಗತ್ಯವಿದೆ."
+    ]
+  ]
+}

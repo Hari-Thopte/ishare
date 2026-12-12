@@ -1,0 +1,1496 @@
+{
+  "exact": {
+    "Everyday greetings": "दैनंदिन अभिवादन",
+    "Essential needs": "अत्यावश्यक गरजा",
+    "People & family": "लोक आणि कुटुंब",
+    "Numbers 1–10": "संख्या 1–10",
+    "Health & safety": "आरोग्य आणि सुरक्षितता",
+    "Question words": "प्रश्नार्थक शब्द",
+    "Hello": "नमस्कार",
+    "Good morning": "शुभ प्रभात",
+    "Thank you": "धन्यवाद",
+    "Goodbye": "निरोप",
+    "Hello, it is good to see you.": "नमस्कार, तुम्हाला पाहून आनंद झाला.",
+    "I hope you have a good morning.": "तुमची सकाळ छान जावो.",
+    "Thank you for being here.": "इथे असल्याबद्दल धन्यवाद.",
+    "I am saying goodbye to you.": "मी तुम्हाला निरोप देत आहे.",
+    "Hello, how are you?": "नमस्कार, तुम्ही कसे आहात?",
+    "Good morning, how are you?": "शुभ प्रभात, तुम्ही कसे आहात?",
+    "Goodbye, have a great night.": "निरोप, तुमची रात्र छान जावो.",
+    "Thank you; you are great.": "धन्यवाद; तुम्ही उत्तम आहात.",
+    "Hello! Good morning—how are you?": "नमस्कार! शुभ प्रभात—तुम्ही कसे आहात?",
+    "Thank you, and have a great night.": "धन्यवाद, तुमची रात्र छान जावो.",
+    "Goodbye; I hope you have a great morning.": "निरोप; तुमची सकाळ छान जावो.",
+    "Hello! You made my morning great—thank you.": "नमस्कार! तुम्ही माझी सकाळ सुंदर केली—धन्यवाद.",
+    "Water": "पाणी",
+    "Food": "अन्न",
+    "Help": "मदत",
+    "Please": "कृपया",
+    "Mother": "आई",
+    "Father": "वडील",
+    "Friend": "मित्र",
+    "Teacher": "शिक्षक",
+    "One": "एक",
+    "Two": "दोन",
+    "Five": "पाच",
+    "Ten": "दहा",
+    "Doctor": "डॉक्टर",
+    "Pain": "वेदना",
+    "Medicine": "औषध",
+    "Emergency": "आपत्काल",
+    "What": "काय",
+    "Where": "कुठे",
+    "Who": "कोण",
+    "Why": "का",
+    "How": "कसे",
+    "You": "तुम्ही",
+    "Great": "उत्तम",
+    "Night": "रात्र",
+    "Opening a conversation": "संवाद सुरू करणे",
+    "A morning greeting": "सकाळचे अभिवादन",
+    "Showing appreciation": "कृतज्ञता व्यक्त करणे",
+    "Closing a conversation": "संवाद संपवणे",
+    "Asking for water": "पाणी मागणे",
+    "Talking about a meal": "जेवणाबद्दल बोलणे",
+    "Requesting assistance": "मदत मागणे",
+    "Making a polite request": "नम्र विनंती करणे",
+    "Talking about family": "कुटुंबाबद्दल बोलणे",
+    "Introducing a friend": "मित्राची ओळख करून देणे",
+    "Classroom conversation": "वर्गातील संवाद",
+    "Seeking medical care": "वैद्यकीय मदत घेणे",
+    "Explaining discomfort": "अस्वस्थता सांगणे",
+    "Discussing treatment": "उपचाराबद्दल चर्चा करणे",
+    "An urgent situation": "तातडीची परिस्थिती",
+    "Asking about a thing": "एखाद्या वस्तूबद्दल विचारणे",
+    "Asking about a place": "एखाद्या ठिकाणाबद्दल विचारणे",
+    "Asking about a person": "एखाद्या व्यक्तीबद्दल विचारणे",
+    "Asking for a reason": "कारण विचारणे",
+    "START HERE": "येथून सुरू करा",
+    "DAILY LIFE": "दैनंदिन जीवन",
+    "CONNECTIONS": "नातेसंबंध",
+    "BUILD RANGE": "व्याप्ती वाढवा",
+    "ESSENTIAL": "अत्यावश्यक",
+    "CONVERSATION": "संवाद",
+    "Asking about someone’s condition": "एखाद्याची अवस्था विचारणे",
+    "Referring to the conversation partner": "संवादातील साथीदाराचा उल्लेख करणे",
+    "Describing something very positively": "एखाद्या गोष्टीचे खूप सकारात्मक वर्णन करणे",
+    "Referring to the evening or nighttime": "संध्याकाळ किंवा रात्रीचा उल्लेख करणे",
+    "Counting from one": "एकपासून मोजणे",
+    "Counting a pair": "जोडी मोजणे",
+    "Counting a group": "समूह मोजणे",
+    "Completing the set": "संच पूर्ण करणे",
+    "One hand": "एक हात",
+    "Two hands": "दोन हात",
+    "Alternating hands": "आलटून पालटून हात",
+    "No hand movement": "हाताची हालचाल नाही",
+    "Beside the face": "चेहऱ्याच्या बाजूला",
+    "Above the shoulder": "खांद्याच्या वर",
+    "Near the mouth or chin": "तोंड किंवा हनुवटीजवळ",
+    "Near the temple": "कपाळाच्या बाजूला",
+    "Hands stacked": "हात एकावर एक",
+    "At the centre of the body": "शरीराच्या मध्यभागी",
+    "Hands apart": "हात वेगळे",
+    "At the upper chest": "छातीच्या वरच्या भागात",
+    "Near the lower torso": "खालच्या धडाजवळ",
+    "Two signs": "दोन संकेत",
+    "Three signs": "तीन संकेत",
+    "Four signs": "चार संकेत",
+    "Five or more signs": "पाच किंवा अधिक संकेत",
+    "First position": "पहिले स्थान",
+    "Second position": "दुसरे स्थान",
+    "Third position": "तिसरे स्थान",
+    "Final position": "अंतिम स्थान",
+    "Four-part ISL assessment": "चार-भाग ISL मूल्यमापन",
+    "What meaning matches the complete ISL sequence performed by the avatar?": "अवतारने केलेल्या पूर्ण ISL क्रमाचा अर्थ काय?",
+    "What does the ISL sign performed by the avatar mean?": "अवतारने केलेल्या ISL संकेताचा अर्थ काय?",
+    "Basic everyday vocabulary, simple handshapes, and clear one-sign recognition.": "मूलभूत दैनंदिन शब्दसंग्रह, सोपे हातांचे आकार आणि स्पष्ट एक-संकेत ओळख.",
+    "Broader vocabulary, signing locations, orientations, and simple two-handed contrasts.": "विस्तृत शब्दसंग्रह, संकेत स्थाने, दिशा आणि सोपे दोन-हात फरक.",
+    "Movement-based distinctions and the first short category sentence sequences.": "हालचालीवर आधारित फरक आणि पहिल्या लहान श्रेणी वाक्य-मालिका.",
+    "Longer sequences, coordinated signs, sign order, and context-dependent application.": "लांब मालिका, समन्वित संकेत, संकेत क्रम आणि संदर्भाधारित वापर.",
+    "Four-sign sequences and fine movement, position, orientation, and recall differences.": "चार-संकेत मालिका आणि सूक्ष्म हालचाल, स्थान, दिशा व स्मरणातील फरक.",
+    "Build confidence with friendly signs used at the beginning and end of conversations.": "संवादाच्या सुरुवातीला आणि शेवटी वापरल्या जाणाऱ्या मैत्रीपूर्ण संकेतांनी आत्मविश्वास वाढवा.",
+    "Communicate common needs clearly in home, classroom, and public settings.": "घर, वर्ग आणि सार्वजनिक ठिकाणी सामान्य गरजा स्पष्टपणे सांगा.",
+    "Introduce people and describe the relationships that matter to you.": "लोकांची ओळख करून द्या आणि महत्त्वाच्या नात्यांचे वर्णन करा.",
+    "Practise a foundational number set for age, quantity, time, and everyday tasks.": "वय, प्रमाण, वेळ आणि दैनंदिन कामांसाठी मूलभूत संख्यांचा सराव करा.",
+    "Learn high-value vocabulary for health, discomfort, and urgent situations.": "आरोग्य, अस्वस्थता आणि तातडीच्या परिस्थितीसाठी महत्त्वाचा शब्दसंग्रह शिका.",
+    "Move from isolated vocabulary to simple, useful two-way conversations.": "स्वतंत्र शब्दांपासून सोप्या, उपयुक्त द्विमार्गी संवादाकडे जा.",
+    "A BETTER WAY TO BEGIN": "सुरुवात करण्याचा उत्तम मार्ग",
+    "See it. Sign it. Remember it.": "पाहा. संकेत करा. लक्षात ठेवा.",
+    "Ishare turns a large dictionary into a small daily habit. Each loop combines trusted source material, active practice, and lightweight feedback.": "Ishare मोठ्या शब्दकोशाचे छोट्या दैनंदिन सवयीत रूपांतर करते. प्रत्येक फेरीत विश्वसनीय स्रोत, सक्रिय सराव आणि सोपा अभिप्राय असतो.",
+    "Short visual lessons": "लहान दृश्य धडे",
+    "Learn useful ISL vocabulary in focused, beginner-friendly sets.": "उपयुक्त ISL शब्दसंग्रह केंद्रित, नवशिक्यांसाठी सोप्या संचांमध्ये शिका.",
+    "Camera practice": "कॅमेरा सराव",
+    "Use live hand landmarks to check framing before recording practice.": "सराव रेकॉर्ड करण्यापूर्वी फ्रेम तपासण्यासाठी थेट हाताचे बिंदू वापरा.",
+    "Progress that sticks": "टिकणारी प्रगती",
+    "Build streaks, collect XP, and see what to practise next.": "दैनंदिन क्रम तयार करा, XP मिळवा आणि पुढे काय सराव करायचा ते पाहा.",
+    "BUILT FOR AN INCLUSIVE INDIA": "सर्वसमावेशक भारतासाठी तयार केले",
+    "A shared language starts with one sign.": "सामायिक भाषा एका संकेताने सुरू होते.",
+    "For students, teachers, families, healthcare teams, and anyone who wants to communicate with more care.": "विद्यार्थी, शिक्षक, कुटुंबे, आरोग्यसेवा संघ आणि अधिक काळजीपूर्वक संवाद साधू इच्छिणाऱ्या प्रत्येकासाठी.",
+    "Begin lesson one": "पहिला धडा सुरू करा",
+    "Learning content should be reviewed by qualified ISL educators before production use.": "वापरापूर्वी शिक्षण सामग्रीचे पात्र ISL शिक्षकांनी पुनरावलोकन केले पाहिजे.",
+    "© 2026 Ishare · Hackathon MVP": "© 2026 Ishare · हॅकाथॉन MVP",
+    "Ishare animated introduction": "Ishare अॅनिमेटेड परिचय",
+    "Ishare home": "Ishare होम",
+    "Indian Sign Language learning · Hackathon MVP": "भारतीय सांकेतिक भाषा शिक्षण · हॅकाथॉन MVP",
+    "LESSON 01": "धडा 01",
+    "TODAY’S SIGN": "आजचा संकेत",
+    "EVERYDAY GREETINGS": "दैनंदिन अभिवादन",
+    "Start a conversation": "संवाद सुरू करा",
+    "CURRENT STREAK": "सध्याचा क्रम",
+    "YOUR LEARNING SPACE": "तुमची शिकण्याची जागा",
+    "A little practice every day makes conversations feel possible.": "दररोजचा थोडा सराव संवाद शक्य करतो.",
+    "CONTINUE WHERE YOU LEFT OFF": "जिथे थांबलात तिथून पुढे सुरू करा",
+    "Keep practising": "सराव सुरू ठेवा",
+    "Start course": "अभ्यासक्रम सुरू करा",
+    "WEEKLY GOAL": "साप्ताहिक ध्येय",
+    "Goal complete. Beautiful work!": "ध्येय पूर्ण. उत्कृष्ट काम!",
+    "Levels mastered": "पूर्ण केलेल्या पातळ्या",
+    "Experience points": "अनुभव गुण",
+    "Best-score average": "सर्वोत्तम गुणांची सरासरी",
+    "YOUR PATH": "तुमचा मार्ग",
+    "Next up": "पुढे काय",
+    "View all lessons →": "सर्व धडे पहा →",
+    "All 100 levels mastered": "सर्व 100 पातळ्या पूर्ण",
+    "Level": "पातळी",
+    "LEVEL": "पातळी",
+    "levels": "पातळ्या",
+    "questions": "प्रश्न",
+    "focused signs": "केंद्रित संकेत",
+    "sign sentences": "संकेत वाक्ये",
+    "Pass": "उत्तीर्ण",
+    "day streak": "दिवसांचा क्रम",
+    "of 3 mastered": "3 पैकी पूर्ण",
+    "100 LEVELS": "100 पातळ्या",
+    "CURRICULUM": "अभ्यासक्रम",
+    "Learn at your pace.": "तुमच्या गतीने शिका.",
+    "Master every sign with a focused recall check, then revisit lessons whenever your score can improve.": "लक्ष केंद्रित स्मरण चाचणीने प्रत्येक संकेत शिका आणि गुण सुधारण्यासाठी धडे पुन्हा पाहा.",
+    "Search lessons": "धडे शोधा",
+    "Filter lessons by level": "पातळीनुसार धडे फिल्टर करा",
+    "All": "सर्व",
+    "Beginner": "नवशिक्या",
+    "Elementary": "प्राथमिक",
+    "Intermediate": "मध्यम",
+    "Advanced": "प्रगत",
+    "Expert": "तज्ज्ञ",
+    "No lessons match that search. Try another keyword or level.": "या शोधाशी कोणताही धडा जुळत नाही. दुसरा शब्द किंवा पातळी वापरा.",
+    "The curriculum is unavailable.": "अभ्यासक्रम उपलब्ध नाही.",
+    "Content note: this MVP organises vocabulary and links to official ISLRTC resources. Sign demonstrations and descriptions should be validated by qualified ISL educators before a public launch.": "सामग्री नोंद: हा MVP शब्दसंग्रह मांडतो आणि अधिकृत ISLRTC स्रोतांना जोडतो. सार्वजनिक वापरापूर्वी संकेत प्रात्यक्षिके पात्र ISL शिक्षकांनी तपासावीत.",
+    "All sessions": "सर्व सत्रे",
+    "Current challenge": "सध्याचे आव्हान",
+    "Reward": "बक्षीस",
+    "Level difficulty": "पातळीची कठीणता",
+    "Easy · Levels 1–50": "सोपे · पातळ्या 1–50",
+    "Individual signs": "स्वतंत्र संकेत",
+    "Hard · Levels 51–100": "कठीण · पातळ्या 51–100",
+    "Category sentences": "श्रेणीतील वाक्ये",
+    "LEVEL MAP": "पातळी नकाशा",
+    "Complete": "पूर्ण",
+    "Current": "सध्याचे",
+    "Locked": "लॉक",
+    "Unlocked": "अनलॉक",
+    "SIGN": "संकेत",
+    "SENT": "वाक्य",
+    "This level path could not be loaded.": "हा पातळी मार्ग लोड करता आला नाही.",
+    "YOUR MOMENTUM": "तुमची गती",
+    "Small steps, visible progress.": "लहान पावले, दिसणारी प्रगती.",
+    "Each category has 100 increasingly difficult levels. Every attempt, unlock, and XP reward stays visible.": "प्रत्येक श्रेणीत वाढत्या कठीणतेच्या 100 पातळ्या आहेत. प्रत्येक प्रयत्न, अनलॉक आणि XP बक्षीस दिसते.",
+    "Current streak": "सध्याचा क्रम",
+    "Total XP": "एकूण XP",
+    "COURSE MASTERY": "अभ्यासक्रम प्रभुत्व",
+    "COURSE HISTORY": "अभ्यासक्रम इतिहास",
+    "Your six learning paths": "तुमचे सहा शिकण्याचे मार्ग",
+    "All levels mastered": "सर्व पातळ्या पूर्ण",
+    "In progress": "प्रगतीपथावर",
+    "Not started": "सुरू केले नाही",
+    "Level 1 is ready": "पातळी 1 तयार आहे",
+    "NEXT MILESTONE": "पुढचा टप्पा",
+    "of 600 levels": "600 पातळ्यांपैकी",
+    "Your progress could not be loaded.": "तुमची प्रगती लोड करता आली नाही.",
+    "ACCOUNT & PRIVACY": "खाते आणि गोपनीयता",
+    "Your learning data, under your control.": "तुमचा शिक्षण डेटा, तुमच्या नियंत्रणात.",
+    "Signed in as": "यांच्या नावाने साइन इन",
+    "EMAIL VERIFIED": "ईमेल सत्यापित",
+    "VERIFICATION PENDING": "सत्यापन बाकी",
+    "Send verification link": "सत्यापन लिंक पाठवा",
+    "Use local link": "स्थानिक लिंक वापरा",
+    "Portability": "डेटा पोर्टेबिलिटी",
+    "Export account data": "खाते डेटा निर्यात करा",
+    "Preparing…": "तयार होत आहे…",
+    "Download my data": "माझा डेटा डाउनलोड करा",
+    "On this device only": "फक्त या उपकरणावर",
+    "Camera references": "कॅमेरा संदर्भ",
+    "Clear local references": "स्थानिक संदर्भ हटवा",
+    "Permanent action": "कायमची कृती",
+    "Delete account": "खाते हटवा",
+    "Confirm your password": "तुमचा पासवर्ड निश्चित करा",
+    "Deleting…": "हटवत आहे…",
+    "Delete my account": "माझे खाते हटवा",
+    "Privacy boundary": "गोपनीयता सीमा",
+    "Review what is stored, download a portable copy, clear local camera references, or permanently delete your account.": "साठवलेला डेटा पाहा, प्रत डाउनलोड करा, स्थानिक कॅमेरा संदर्भ हटवा किंवा खाते कायमचे हटवा.",
+    "Download your profile, activity dates, mastery records, weak terms, review schedule, and attempt history as JSON.": "प्रोफाइल, कृती दिनांक, प्रभुत्व नोंदी, कमकुवत शब्द, पुनरावलोकन वेळापत्रक आणि प्रयत्न इतिहास JSON मध्ये डाउनलोड करा.",
+    "Teacher landmark sequences never leave this browser. Clearing them does not affect lessons or quiz progress.": "शिक्षक लँडमार्क क्रम ब्राउझरच्या बाहेर जात नाहीत. ते हटवल्याने धडे किंवा प्रश्नमंजुषा प्रगती बदलत नाही.",
+    "I understand that my profile, sessions, progress, and attempt history will be permanently deleted.": "माझे प्रोफाइल, सत्रे, प्रगती आणि प्रयत्न इतिहास कायमचे हटवले जातील हे मला समजते.",
+    "Quiz progress is stored with your account. Camera frames and teacher references are processed locally and are never uploaded by Ishare.": "प्रश्नमंजुषा प्रगती खात्यात साठवली जाते. कॅमेरा फ्रेम आणि शिक्षक संदर्भ स्थानिकरीत्या प्रक्रिया होतात व Ishare वर अपलोड होत नाहीत.",
+    "Your browser uses a short-lived, HTTP-only access session. Refresh sessions rotate automatically and are not readable by page scripts.": "ब्राउझर अल्पकालीन HTTP-only सत्र वापरतो. रीफ्रेश सत्र आपोआप बदलतात आणि पृष्ठ स्क्रिप्ट त्यांना वाचू शकत नाहीत.",
+    "Loading your learning space…": "तुमची शिकण्याची जागा लोड होत आहे…",
+    "We could not load this page.": "हे पृष्ठ लोड करता आले नाही.",
+    "Check your connection and try again.": "तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.",
+    "Try again": "पुन्हा प्रयत्न करा",
+    "Loading Ishare…": "Ishare लोड होत आहे…",
+    "ACCOUNT RECOVERY": "खाते पुनर्प्राप्ती",
+    "CHOOSE A NEW PASSWORD": "नवीन पासवर्ड निवडा",
+    "Reset your password.": "तुमचा पासवर्ड रीसेट करा.",
+    "Find your account.": "तुमचे खाते शोधा.",
+    "New password": "नवीन पासवर्ड",
+    "Confirm password": "पासवर्डची पुष्टी करा",
+    "Update password": "पासवर्ड अपडेट करा",
+    "Send reset link": "रीसेट लिंक पाठवा",
+    "Use local development reset link": "स्थानिक विकास रीसेट लिंक वापरा",
+    "Return to sign in": "साइन इनकडे परत जा",
+    "EMAIL VERIFICATION": "ईमेल सत्यापन",
+    "Email verified.": "ईमेल सत्यापित झाला.",
+    "Confirming your email.": "तुमचा ईमेल निश्चित करत आहे.",
+    "Continue": "पुढे सुरू ठेवा",
+    "Verifying your email…": "तुमचा ईमेल सत्यापित होत आहे…",
+    "Passwords do not match.": "पासवर्ड जुळत नाहीत.",
+    "If that account exists, a password reset link has been sent.": "ते खाते अस्तित्वात असल्यास पासवर्ड रीसेट लिंक पाठवली आहे.",
+    "Password updated. You can now sign in.": "पासवर्ड अपडेट झाला. आता साइन इन करू शकता.",
+    "Verification email sent.": "सत्यापन ईमेल पाठवला.",
+    "Email verified successfully.": "ईमेल यशस्वीरित्या सत्यापित झाला.",
+    "Password is incorrect.": "पासवर्ड चुकीचा आहे.",
+    "Something went wrong. Please try again.": "काहीतरी चूक झाली. पुन्हा प्रयत्न करा.",
+    "Loading the curriculum…": "अभ्यासक्रम लोड होत आहे…",
+    "Building your 100-level path…": "तुमचा 100-पातळी मार्ग तयार होत आहे…",
+    "Calculating your progress…": "तुमची प्रगती मोजली जात आहे…",
+    "Preparing your lesson…": "तुमचा धडा तयार होत आहे…",
+    "Back to level map": "पातळी नकाशावर परत",
+    "DONE": "पूर्ण",
+    "USE IT FOR": "यासाठी वापरा",
+    "Start mastery check": "प्रभुत्व चाचणी सुरू करा",
+    "Next sentence": "पुढचे वाक्य",
+    "Next sign": "पुढचा संकेत",
+    "Meaning challenge": "अर्थ आव्हान",
+    "The sign cue is hidden.": "संकेत सूचना लपवली आहे.",
+    "Recall it from memory before time runs out.": "वेळ संपण्यापूर्वी आठवणीतून सांगा.",
+    "Avatar-based": "अवतार-आधारित",
+    "Understanding": "समज",
+    "Playing above": "वर चालू आहे",
+    "Preview this avatar sign": "या अवतार संकेताचे पूर्वावलोकन करा",
+    "Check answer": "उत्तर तपासा",
+    "See my result": "माझा निकाल पहा",
+    "ANSWER REVIEW": "उत्तर पुनरावलोकन",
+    "CORRECT ISL REVIEW": "योग्य ISL पुनरावलोकन",
+    "Score": "गुण",
+    "Correct": "बरोबर",
+    "Incorrect": "चुकीचे",
+    "LEVEL COMPLETE": "पातळी पूर्ण",
+    "REVIEW AND RETRY": "पुनरावलोकन करून पुन्हा प्रयत्न करा",
+    "COMPLETE": "पूर्ण",
+    "NOT YET COMPLETE": "अद्याप पूर्ण नाही",
+    "Correct answer:": "योग्य उत्तर:",
+    "Question": "प्रश्न",
+    "Excellent!": "उत्कृष्ट!",
+    "Great job!": "छान काम!",
+    "Keep practicing!": "सराव सुरू ठेवा!",
+    "Review the signs and try again.": "संकेतांचे पुनरावलोकन करून पुन्हा प्रयत्न करा.",
+    "Completed course": "अभ्यासक्रम पूर्ण",
+    "View completed course": "पूर्ण अभ्यासक्रम पहा",
+    "MASTERY UNLOCKED": "प्रभुत्व अनलॉक",
+    "ONE MORE ROUND": "आणखी एक फेरी",
+    "Practical ISL situation": "व्यावहारिक ISL परिस्थिती",
+    "ISL knowledge check": "ISL ज्ञान चाचणी",
+    "1 · ISL to meaning": "1 · ISL ते अर्थ",
+    "2 · Meaning to ISL": "2 · अर्थ ते ISL",
+    "3 · ISL knowledge": "3 · ISL ज्ञान",
+    "4 · Practical application": "4 · व्यावहारिक वापर",
+    "ISL assessment": "ISL मूल्यमापन",
+    "Retry level": "पातळी पुन्हा वापरा",
+    "Replay sign": "संकेत पुन्हा चालवा",
+    "Slow motion": "संथ गती",
+    "This lesson could not be opened.": "हा धडा उघडता आला नाही.",
+    "Choose from memory—this question intentionally has no animation hint.": "आठवणीतून निवडा—या प्रश्नात जाणीवपूर्वक अॅनिमेशन सूचना नाही.",
+    "Check every question and replay its correct sign": "प्रत्येक प्रश्न तपासा आणि योग्य संकेत पुन्हा चालवा",
+    "Recall the ISL movement before time runs out.": "वेळ संपण्यापूर्वी ISL हालचाल आठवा.",
+    "Apply what you learned about hand use, position, movement, and context.": "हातांचा वापर, स्थान, हालचाल आणि संदर्भाबद्दल शिकलेले वापरा.",
+    "Official references for each sign": "प्रत्येक संकेतासाठी अधिकृत संदर्भ",
+    "Open ISLRTC reference": "ISLRTC संदर्भ उघडा",
+    "Sentence grammar and transitions are pending educator review.": "वाक्य व्याकरण आणि बदल शिक्षक पुनरावलोकनासाठी प्रलंबित आहेत.",
+    "Saving this attempt…": "हा प्रयत्न जतन होत आहे…",
+    "Retry saving": "पुन्हा जतन करा",
+    "Review lesson": "धड्याचे पुनरावलोकन करा",
+    "Review signs": "संकेतांचे पुनरावलोकन करा",
+    "Try quiz again": "प्रश्नमंजुषा पुन्हा वापरा",
+    "Review:": "पुनरावलोकन:",
+    "PRACTICE LOCKED": "सराव लॉक आहे",
+    "Complete any 5 levels first.": "आधी कोणत्याही 5 पातळ्या पूर्ण करा.",
+    "Finish any five lesson levels": "कोणत्याही पाच धडा पातळ्या पूर्ण करा",
+    "Pass any five level quizzes across any mix of lesson sessions. Easy and Hard levels both count toward unlocking Practice.": "कोणत्याही धडा सत्रांतील पाच पातळी प्रश्नमंजुषा उत्तीर्ण करा. सोप्या व कठीण दोन्ही पातळ्या सराव उघडण्यासाठी मोजल्या जातात.",
+    "Continue learning": "शिकणे सुरू ठेवा",
+    "Combine completed levels from different courses or finish five Hard levels. Each passed quiz adds one to this total.": "वेगवेगळ्या अभ्यासक्रमांतील पूर्ण पातळ्या जोडा किंवा पाच कठीण पातळ्या पूर्ण करा. प्रत्येक उत्तीर्ण प्रश्नमंजुषा या एकूणात एक जोडते.",
+    "Practice access could not be checked.": "सराव प्रवेश तपासता आला नाही.",
+    "Checking your Practice unlock…": "सराव अनलॉक तपासत आहे…",
+    "Ishare asks a meaning question without showing the answer. Perform the matching Indian Sign Language sign and the coach will tell you whether it recognized the right word.": "Ishare उत्तर न दाखवता अर्थ विचारते. जुळणारा भारतीय सांकेतिक भाषा संकेत करा; प्रशिक्षक योग्य शब्द ओळखला का ते सांगेल.",
+    "Add more light": "अधिक प्रकाश द्या",
+    "Too many hands. Recording is disabled until only one signer is in frame.": "खूप हात दिसत आहेत. फ्रेममध्ये एकच संकेतकर्ता असेपर्यंत रेकॉर्डिंग बंद आहे.",
+    "Answer using ISL. The word remains hidden until your sign has been checked.": "ISL मध्ये उत्तर द्या. संकेत तपासेपर्यंत शब्द लपलेला राहील.",
+    "This setup area reveals answers. Learners do not need to choose a sign during practice.": "हा सेटअप भाग उत्तरे दाखवतो. सरावात शिकणाऱ्यांना संकेत निवडण्याची गरज नाही.",
+    "Recording starts only when exactly one or two hands are visible. A third hand pauses the attempt.": "एक किंवा दोन हात दिसल्यावरच रेकॉर्डिंग सुरू होते. तिसरा हात प्रयत्न थांबवतो.",
+    "Personalized matching, not universal translation.": "वैयक्तिक जुळणी; सार्वत्रिक भाषांतर नाही.",
+    "Face and pose context improve comparison when available; accuracy still depends on correct references and framing.": "चेहरा आणि पोझ संदर्भ उपलब्ध असल्यास तुलना सुधारते; अचूकता योग्य संदर्भ व फ्रेमवर अवलंबून असते.",
+    "References and camera frames stay on this device.": "संदर्भ आणि कॅमेरा फ्रेम या उपकरणावरच राहतात.",
+    "Closest signs": "सर्वात जवळचे संकेत",
+    "Camera is off": "कॅमेरा बंद आहे",
+    "Loading private on-device tracking…": "उपकरणावरील खाजगी ट्रॅकिंग लोड होत आहे…",
+    "Move your hands, face, and shoulders inside the guide": "हात, चेहरा आणि खांदे मार्गदर्शकाच्या आत ठेवा",
+    "Camera permission was denied. Allow access in browser settings and retry.": "कॅमेरा परवानगी नाकारली. ब्राउझर सेटिंगमध्ये परवानगी देऊन पुन्हा प्रयत्न करा.",
+    "Camera or landmark model could not start. Check your connection and retry.": "कॅमेरा किंवा लँडमार्क मॉडेल सुरू झाले नाही. कनेक्शन तपासून पुन्हा प्रयत्न करा.",
+    "Record a teacher reference first.": "आधी शिक्षक संदर्भ रेकॉर्ड करा.",
+    "No hands detected — show one or two hands before recording.": "हात सापडले नाहीत — रेकॉर्डिंगपूर्वी एक किंवा दोन हात दाखवा.",
+    "Not enough frames were captured. Record the full sign.": "पुरेशा फ्रेम नोंदल्या नाहीत. पूर्ण संकेत रेकॉर्ड करा.",
+    "Keep your hand visible for the full recording.": "पूर्ण रेकॉर्डिंगमध्ये हात दिसू द्या.",
+    "Good match": "चांगली जुळणी",
+    "Teach the recognizer at least one sign before using automatic identification.": "स्वयंचलित ओळखीपूर्वी ओळखकर्त्याला किमान एक संकेत शिकवा.",
+    "I do not recognize this sign yet. Try again or add a clearer reference.": "हा संकेत अजून ओळखला नाही. पुन्हा प्रयत्न करा किंवा स्पष्ट संदर्भ जोडा.",
+    "ISL RECOGNITION COACH": "ISL ओळख प्रशिक्षक",
+    "Read the meaning. Sign the answer.": "अर्थ वाचा. संकेताने उत्तर द्या.",
+    "Private · runs in browser": "खाजगी · ब्राउझरमध्ये चालते",
+    "GET READY": "तयार व्हा",
+    "Start camera": "कॅमेरा सुरू करा",
+    "Stop camera": "कॅमेरा थांबवा",
+    "SIGN THE MEANING": "अर्थाचा संकेत करा",
+    "SETUP NEEDED": "सेटअप आवश्यक",
+    "Skip question": "प्रश्न वगळा",
+    "Automatic sign identification": "स्वयंचलित संकेत ओळख",
+    "Ready for your answer": "तुमच्या उत्तरासाठी तयार",
+    "Teacher setup required": "शिक्षक सेटअप आवश्यक",
+    "Sign my answer": "माझे उत्तर संकेत करा",
+    "Teacher reference setup": "शिक्षक संदर्भ सेटअप",
+    "Reference answer": "संदर्भ उत्तर",
+    "Record correct reference": "योग्य संदर्भ रेकॉर्ड करा",
+    "Tracking quality": "ट्रॅकिंग गुणवत्ता",
+    "Camera setup": "कॅमेरा सेटअप",
+    "Camera device": "कॅमेरा उपकरण",
+    "Mirror preview": "आरसा पूर्वावलोकन",
+    "Reference saved": "संदर्भ जतन केला",
+    "Recording incomplete": "रेकॉर्डिंग अपूर्ण",
+    "Next question": "पुढचा प्रश्न",
+    "Open ISL assistant": "ISL सहाय्यक उघडा",
+    "Close ISL assistant": "ISL सहाय्यक बंद करा",
+    "Ask an ISL doubt…": "ISL विषयी प्रश्न विचारा…",
+    "Send ISL question": "ISL प्रश्न पाठवा",
+    "Ask ISL Guide": "ISL मार्गदर्शकाला विचारा",
+    "Ask an Indian Sign Language question": "भारतीय सांकेतिक भाषेचा प्रश्न विचारा",
+    "Indian Sign Language only": "फक्त भारतीय सांकेतिक भाषा",
+    "Course-grounded guidance · no camera or chat upload": "अभ्यासक्रम-आधारित मार्गदर्शन · कॅमेरा किंवा चॅट अपलोड नाही",
+    "ISL assistant conversation": "ISL सहाय्यक संवाद",
+    "Speed": "गती",
+    "Pause sign": "संकेत थांबवा",
+    "Play sign": "संकेत चालवा",
+    "Animation speed": "अॅनिमेशन गती",
+    "Zoom in on hands": "हातांवर झूम इन करा",
+    "Zoom out from signer": "संकेतकर्त्यापासून झूम आउट करा",
+    "Reset camera": "कॅमेरा रीसेट करा",
+    "Reset view": "दृश्य रीसेट करा",
+    "Enable quarter-speed slow motion": "चतुर्थांश-गती संथ हालचाल सुरू करा",
+    "Enable slow motion": "संथ गती सक्षम करा",
+    "Disable slow motion": "संथ गती अक्षम करा",
+    "3D signer controls": "3D संकेतकर्ता नियंत्रणे",
+    "Loading 3D signer…": "3D संकेतकर्ता लोड होत आहे…",
+    "Rigged 3D signer simulation": "रिग केलेले 3D संकेतकर्ता अनुकरण",
+    "Imported GLB": "आयात केलेले GLB",
+    "finger bones": "बोटांची हाडे",
+    "wave": "हात हलवा",
+    "lift": "वर उचला",
+    "move out": "बाहेरच्या दिशेने न्या",
+    "question": "प्रश्न",
+    "point outward": "समोर निर्देश करा",
+    "positive lift": "सकारात्मक उचल",
+    "night": "रात्र",
+    "repeat": "पुन्हा करा",
+    "to mouth": "तोंडाकडे",
+    "lift together": "एकत्र उचला",
+    "bring together": "दोन्ही जवळ आणा",
+    "near temple": "कानशिलाजवळ",
+    "near face": "चेहऱ्याजवळ",
+    "link": "जोडा",
+    "move both": "दोन्ही हात हलवा",
+    "hold": "स्थिर धरा",
+    "at chest": "छातीजवळ",
+    "indicate area": "जागा दाखवा",
+    "turn": "फिरवा",
+    "turn palm": "तळहात फिरवा",
+    "alternate": "आलटून-पालटून हलवा",
+    "near chin": "हनुवटीजवळ",
+    "Open palm beside the face · wave side to side": "उघडा तळहात चेहऱ्याजवळ ठेवा · बाजूला-बाजूला हलवा",
+    "Rounded handshape held up · lift as shown": "गोलाकार हात वर धरा · दाखवल्याप्रमाणे उचला",
+    "Open hand begins near the chin · move outward": "उघडा हात हनुवटीजवळून सुरू करा · बाहेरच्या दिशेने न्या",
+    "Question handshape at center · use the official reference for exact orientation": "प्रश्नाचा हात मध्यभागी ठेवा · अचूक दिशेसाठी अधिकृत संदर्भ पहा",
+    "Index toward the conversation partner · keep the movement controlled": "तर्जनी समोरच्या व्यक्तीकडे करा · हालचाल नियंत्रित ठेवा",
+    "Positive handshape at center · confirm the exact ISL movement in the official reference": "सकारात्मक हाताचा आकार मध्यभागी ठेवा · अचूक ISL हालचाल अधिकृत संदर्भात तपासा",
+    "Two-hand nighttime concept · confirm handshape and orientation in the official reference": "दोन्ही हातांनी रात्रीची संकल्पना दाखवा · हाताचा आकार व दिशा अधिकृत संदर्भात तपासा",
+    "Curved hand near the mouth · repeat the shown motion": "वाकलेला हात तोंडाजवळ ठेवा · दाखवलेली हालचाल पुन्हा करा",
+    "Gathered fingertips point upward · lift to the lips and briefly hold": "एकत्र बोटांची टोके वर ठेवा · ओठांपर्यंत उचलून थोडा वेळ धरा",
+    "Dominant hand over an open support hand · lift together": "प्रमुख हात उघड्या आधार हातावर ठेवा · दोन्ही एकत्र उचला",
+    "Bring both palms together · follow the video movement": "दोन्ही तळहात एकत्र आणा · व्हिडिओतील हालचाल अनुसरा",
+    "Handshape beside the head · repeat as demonstrated": "हाताचा आकार डोक्याजवळ ठेवा · दाखवल्याप्रमाणे पुन्हा करा",
+    "Kinship handshape beside the face · copy the official lesson": "नात्याचा हाताचा आकार चेहऱ्याजवळ ठेवा · अधिकृत धडा अनुसरा",
+    "Link both hands · repeat with the demonstrated orientation": "दोन्ही हात जोडा · दाखवलेल्या दिशेत पुन्हा करा",
+    "Use both hands together · move outward as demonstrated": "दोन्ही हात एकत्र वापरा · दाखवल्याप्रमाणे बाहेर न्या",
+    "One-hand number shape · hold steady": "एका हाताची संख्या आकृती · स्थिर धरा",
+    "Two-finger number shape · hold steady": "दोन बोटांची संख्या आकृती · स्थिर धरा",
+    "Open five-finger handshape · hold steady": "पाचही बोटांचा उघडा हात · स्थिर धरा",
+    "One-hand number shape · match the exact fingers in the video": "एका हाताची संख्या आकृती · व्हिडिओतील बोटांशी अचूक जुळवा",
+    "Hand at the upper chest · repeat the demonstrated movement": "हात छातीच्या वरच्या भागावर ठेवा · दाखवलेली हालचाल पुन्हा करा",
+    "Direct the hand toward the affected area · show discomfort": "हात बाधित भागाकडे करा · अस्वस्थतेचा भाव दाखवा",
+    "Small gathered handshape · turn as demonstrated": "लहान एकत्रित हाताचा आकार करा · दाखवल्याप्रमाणे फिरवा",
+    "Dominant hand above an open support hand · repeat urgently": "प्रमुख हात उघड्या आधार हाताच्या वर ठेवा · तातडीने पुन्हा करा",
+    "Open palm facing up · turn as demonstrated": "उघडा तळहात वरच्या दिशेने ठेवा · दाखवल्याप्रमाणे फिरवा",
+    "Open hands apart · alternate the demonstrated movement": "उघडे हात वेगळे ठेवा · दाखवलेली हालचाल आलटून-पालटून करा",
+    "Finger near the chin · repeat the demonstrated movement": "बोट हनुवटीजवळ ठेवा · दाखवलेली हालचाल पुन्हा करा",
+    "Question expression with an open hand · follow the video": "उघड्या हातासह प्रश्नाचा भाव दाखवा · व्हिडिओ अनुसरा",
+    "Enter fullscreen": "पूर्ण स्क्रीन उघडा",
+    "Exit fullscreen": "पूर्ण स्क्रीनमधून बाहेर पडा",
+    "Slow": "संथ",
+    "HAND FOCUS": "हात केंद्रित",
+    "This GLB has no facial morph targets; head and neck movement provide non-manual cues.": "या GLB मध्ये चेहऱ्याचे मॉर्फ लक्ष्य नाहीत; डोके व मानेची हालचाल गैर-हस्त संकेत देते.",
+    "Open official demonstration": "अधिकृत प्रात्यक्षिक उघडा",
+    "Open on YouTube": "YouTube वर उघडा",
+    "Privacy-enhanced YouTube player": "गोपनीयता-वर्धित YouTube प्लेयर",
+    "Choose optional diagnostics": "पर्यायी निदान निवडा",
+    "Privacy choices": "गोपनीयता पर्याय",
+    "Consent controls": "संमती नियंत्रणे",
+    "Optional diagnostics": "पर्यायी निदान",
+    "Product analytics": "उत्पादन विश्लेषण",
+    "Client error reports": "क्लायंट त्रुटी अहवाल",
+    "Essential only": "फक्त आवश्यक",
+    "Allow diagnostics": "निदानाला परवानगी द्या",
+    "Essential sessions and progress always work. Anonymous product events and client error reports stay off unless you allow them.": "आवश्यक सत्रे व प्रगती नेहमी चालतात. परवानगीशिवाय निनावी उत्पादन घटना आणि क्लायंट त्रुटी अहवाल बंद राहतात.",
+    "Stores page and learning-flow events for 90 days with your account. No camera frames or sign references.": "पृष्ठ व शिक्षण घटना खात्यासह 90 दिवस ठेवते. कॅमेरा फ्रेम किंवा संकेत संदर्भ नाहीत.",
+    "Sends technical errors without default personal information when a monitoring DSN is configured.": "मॉनिटरिंग DSN असल्यास डीफॉल्ट वैयक्तिक माहितीशिवाय तांत्रिक त्रुटी पाठवते.",
+    "Ishare hit an unexpected error.": "Ishare मध्ये अनपेक्षित त्रुटी आली.",
+    "Reload the app to continue. Your saved progress is safe.": "पुढे जाण्यासाठी अॅप पुन्हा लोड करा. जतन केलेली प्रगती सुरक्षित आहे.",
+    "Reload Ishare": "Ishare पुन्हा लोड करा",
+    "You’re offline. Downloaded pages and the on-device coach remain available.": "तुम्ही ऑफलाइन आहात. डाउनलोड केलेली पाने आणि उपकरणावरील प्रशिक्षक उपलब्ध आहेत.",
+    "2-Handed ISL Standard": "2-हात ISL मानक",
+    "Adaptive Review": "अनुकूली पुनरावलोकन",
+    "Assigned Modules": "नियुक्त मॉड्यूल्स",
+    "Assigned Tracks": "नियुक्त ट्रॅक",
+    "Back to Dashboard": "डॅशबोर्डवर परत",
+    "Cancel": "रद्द करा",
+    "Certified ISL Educator": "प्रमाणित ISL शिक्षक",
+    "Classroom name (e.g. Grade 4 - Sign Language Club)": "वर्गाचे नाव (उदा. इयत्ता 4 - सांकेतिक भाषा क्लब)",
+    "Close modal": "पॉपअप बंद करा",
+    "Community Signer / Learner": "समुदाय संकेतकर्ता / शिकणारा",
+    "Contribute an ISL Sign": "एका ISL संकेताचे योगदान द्या",
+    "Contribute sign to review queue": "पुनरावलोकन रांगेत संकेत योगदान द्या",
+    "Contribution Submitted": "योगदान सबमिट केले",
+    "Core ISL Curriculum": "मुख्य ISL अभ्यासक्रम",
+    "Create a classroom, assign lesson tracks, and monitor student signing milestones. Designed for schools for the Deaf and inclusive educators.": "वर्ग तयार करा, पाठ ट्रॅक द्या आणि विद्यार्थ्यांच्या सांकेतिक टप्प्यांवर लक्ष ठेवा. कर्णबधिरांच्या शाळांसाठी आणि सर्वसमावेशक शिक्षकांसाठी डिझाइन केलेले.",
+    "Create Classroom": "वर्ग तयार करा",
+    "Daily Mistake Buster": "दैनिक चूक सुधारक",
+    "Deaf Native Signer": "कर्णबधिर मूळ संकेतकर्ता",
+    "Describe any regional variations (e.g. Northern vs Southern ISL) or specific handshape nuances...": "प्रादेशिक फरक (उदा. उत्तर वि. दक्षिण ISL) किंवा हाताच्या विशिष्ट छटांचे वर्णन करा...",
+    "Done": "झाले",
+    "Drill these signs": "या संकेतांचा सराव करा",
+    "e.g. Hello, Teacher, Water": "उदा. नमस्कार, शिक्षक, पाणी",
+    "Enrolled Students": "नोंदणीकृत विद्यार्थी",
+    "Enter a name above to begin practice.": "सराव सुरू करण्यासाठी वर नाव प्रविष्ट करा.",
+    "ENTER CLASS CODE (E.G. ISL-XXXX)": "वर्ग कोड प्रविष्ट करा (उदा. ISL-XXXX)",
+    "Facial grammar:": "चेहऱ्याचे व्याकरण:",
+    "Focus on the signs you previously struggled with during quizzes and practice:": "क्विझ आणि सरावादरम्यान तुम्हाला अवघड गेलेल्या संकेतांवर लक्ष केंद्रित करा:",
+    "How to Sign": "संकेत कसे करावे",
+    "I agree and provide informed consent": "मी सहमत आहे आणि संमती देतो",
+    "I confirm that I am submitting landmark motion coordinates (not raw video). I consent to having this recording reviewed by Deaf educators and included in Ishare's community validation library.": "मी पुष्टी करतो की मी लँडमार्क मोशन कोऑर्डिनेट्स सबमिट करत आहे (मूळ व्हिडिओ नाही). कर्णबधिर शिक्षकांद्वारे या रेकॉर्डिंगचे पुनरावलोकन करण्यास आणि Ishare च्या समुदाय पडताळणी लायब्ररीमध्ये समाविष्ट करण्यास मी संमती देतो.",
+    "Inclusive ISL learning for schools": "शाळांसाठी सर्वसमावेशक ISL शिक्षण",
+    "Indian Sign Language uses a standardized two-handed manual alphabet. Master fingerspelling to communicate names, places, and unfamiliar vocabulary.": "भारतीय सांकेतिक भाषा प्रमाणित दोन हातांची वर्णमाला वापरते. नावे, ठिकाणे आणि अपरिचित शब्दावली संवाद साधण्यासाठी फिंगरस्पेलिंगवर प्रभुत्व मिळवा.",
+    "Informed Consent & Privacy": "माहितीपूर्ण संमती आणि गोपनीयता",
+    "Interactive Name & Word Speller": "परस्परसंवादी नाव आणि शब्द स्पेलिंग",
+    "ISL FINGERSPELLING & NUMBERS": "ISL फिंगरस्पेलिंग आणि संख्या",
+    "Join Class": "वर्गात सामील व्हा",
+    "Linguistic Notes / Dialect Context": "भाषिक टिपा / बोली संदर्भ",
+    "Load 3D model": "3D मॉडेल लोड करा",
+    "Loading classrooms...": "वर्ग लोड होत आहेत...",
+    "New Classroom": "नवीन वर्ग",
+    "Next letter": "पुढील अक्षर",
+    "No classrooms yet. Create one or join with a code above.": "अद्याप कोणतेही वर्ग नाहीत. एक तयार करा किंवा वरील कोडसह सामील व्हा.",
+    "Peer-reviewed by Deaf educators": "कर्णबधिर शिक्षकांद्वारे पुनरावलोकन केलेले",
+    "Previous letter": "मागील अक्षर",
+    "Quick Cue": "द्रुत संकेत",
+    "Save Classroom": "वर्ग जतन करा",
+    "Share invite code": "आमंत्रण कोड शेअर करा",
+    "Sign Term / Word": "संकेत शब्द",
+    "Spell words and names in sign": "संकेतामध्ये शब्द आणि नावे स्पेल करा",
+    "Assignment deadline (optional)": "असाइनमेंटची अंतिम तारीख (ऐच्छिक)",
+    "Camera practice. Press C to start or stop the camera, and M to mirror the preview.": "कॅमेरा सराव. कॅमेरा सुरू किंवा बंद करण्यासाठी C दाबा, आणि पूर्वावलोकन मिरर करण्यासाठी M दाबा.",
+    "Export CSV": "CSV निर्यात करा",
+    "Most-missed signs": "सर्वाधिक चुकलेली चिन्हे",
+    "No missed-sign data yet.": "अद्याप चुकलेल्या चिन्हांचा डेटा नाही.",
+    "Submitted for independent Deaf/ISL educator review": "स्वतंत्र कर्णबधिर/ISL शिक्षक पुनरावलोकनासाठी सादर केले",
+    "Transcript note:": "ट्रान्स्क्रिप्ट टीप:",
+    "Student Roster": "विद्यार्थी यादी",
+    "TEACHER & CLASSROOM MODE": "शिक्षक आणि वर्ग मोड",
+    "Thank you for sharing your knowledge. Your sign recording is now queued for validation by certified ISL educators.": "आपले ज्ञान सामायिक केल्याबद्दल धन्यवाद. आपले संकेत रेकॉर्डिंग आता प्रमाणित ISL शिक्षकांद्वारे पडताळणीसाठी रांगेत आहे.",
+    "TYPE A NAME (E.G. HARSHIKA)": "नाव टाइप करा (उदा. HARSHIKA)",
+    "Type your name, hometown, or any word to see the step-by-step ISL fingerspelling sequence:": "टप्प्याटप्प्याने ISL फिंगरस्पेलिंग क्रम पाहण्यासाठी आपले नाव, गाव किंवा कोणताही शब्द टाइप करा:",
+    "with students to enroll them.": "नोंदणी करण्यासाठी विद्यार्थ्यांसोबत.",
+    "Your Classrooms": "तुमचे वर्ग",
+    "Your Contributor Role": "तुमची योगदानकर्ता भूमिका",
+    "Side-by-side ON": "शेजारी-शेजारी चालू",
+    "Side-by-side view": "शेजारी-शेजारी दृश्य",
+    "Side-by-side avatar guide": "शेजारी-शेजारी अवतार मार्गदर्शक",
+    "Mirror": "आरसा",
+    "Loop": "लूप",
+    "Loop segment": "खंड लूप",
+    "Mirror view (so learners can copy from their own perspective)": "आरसा दृश्य (जेणेकरून शिकणारे त्यांच्या दृष्टीकोनातून कॉपी करू शकतील)",
+    "Loop the core sign motion without return to rest": "विश्रांतीवर परत न येता मुख्य संकेत गती लूप करा",
+    "Loop core gesture segment": "मुख्य हावभाव खंड लूप करा",
+    "Disable mirror view": "आरसा दृश्य अक्षम करा",
+    "Enable mirror view": "आरसा दृश्य सक्षम करा",
+    "Disable segment loop": "खंड लूप अक्षम करा",
+    "Sign model: {target}": "संकेत मॉडेल: {target}",
+    "Toggle side-by-side view with 3D avatar": "3D अवतारासह शेजारी-शेजारी दृश्य टॉगल करा",
+    "✓ Excellent execution! No common learner mistakes detected in this recording.": "✓ उत्कृष्ट अंमलबजावणी! या रेकॉर्डिंगमध्ये कोणत्याही सामान्य शिकणाऱ्यांच्या चुका आढळल्या नाहीत.",
+    "Accuracy Metric": "अचूकता मेट्रिक",
+    "AI Practice Peer": "एआय सराव साथीदार",
+    "Assign Directly to Classroom (Optional)": "थेट वर्गाला नियुक्त करा (पर्यायी)",
+    "Click to add or remove signs": "संकेत जोडण्यासाठी किंवा काढण्यासाठी क्लिक करा",
+    "Close curriculum builder": "अभ्यासक्रम निर्माता बंद करा",
+    "Common learner pitfalls detected in your signing execution.": "तुमच्या संकेत अंमलबजावणीमध्ये सामान्य शिकणाऱ्यांच्या चुका आढळल्या.",
+    "Curriculum Builder": "अभ्यासक्रम निर्माता",
+    "Curriculum Title": "अभ्यासक्रम शीर्षक",
+    "Description / Learning Goal": "वर्णन / शिकण्याचे ध्येय",
+    "Design custom ISL lesson packs tailored to your classroom.": "आपल्या वर्गासाठी सानुकूल आयएसएल धडा पॅक डिझाइन करा.",
+    "Do not assign yet": "अजून नियुक्त करू नका",
+    "Download lesson signs to practice offline without internet connectivity.": "इंटरनेट कनेक्टिव्हिटीशिवाय ऑफलाइन सराव करण्यासाठी धड्याचे संकेत डाउनलोड करा.",
+    "e.g. Grade 4 - Everyday Conversations Pack": "उदा. इयत्ता 4 - दैनंदिन संभाषण पॅक",
+    "Educator Corrective Guidance": "शिक्षक सुधारात्मक मार्गदर्शन",
+    "Educator-Approved Reference": "शिक्षक-मंजूर संदर्भ",
+    "Exit Room": "खोलीतून बाहेर पडा",
+    "Finger articulation & orientation": "बोटांची हालचाल आणि दिशा",
+    "Focus on fluid two-handed greetings and question facial grammar.": "सहज दोन हातांच्या अभिवादनांवर आणि चेहऱ्यावरील व्याकरणावर लक्ष केंद्रित करा.",
+    "Gesture timeline frame scrubber": "संकेत टाइमलाइन फ्रेम स्क्रबर",
+    "Gold Standard Reference": "सुवर्ण मानक संदर्भ",
+    "Identified Common Mistakes": "ओळखल्या गेलेल्या सामान्य चुका",
+    "Inspect granular performance across all 5 formational dimensions of Indian Sign Language.": "भारतीय सांकेतिक भाषेच्या सर्व 5 रचनात्मक परिमाणे तपशीलवार कामगिरीचे परीक्षण करा.",
+    "Inspect Performance Breakdown": "कामगिरीचे तपशील तपासा",
+    "Invite Peer": "मित्राला आमंत्रित करा",
+    "ISLRTC Certified": "आयएसएलआरटीसी प्रमाणित",
+    "Linguistic Differential Analysis": "भाषिक विभेदक विश्लेषण",
+    "Linguistic Parameter Breakdown": "भाषिक मापदंड तपशील",
+    "Loading available vocabulary packs...": "उपलब्ध शब्दसंग्रह पॅक लोड होत आहेत...",
+    "Local Camera": "स्थानिक कॅमेरा",
+    "Motion trajectory and height": "हालचालीचा मार्ग आणि उंची",
+    "Next frame": "पुढील फ्रेम",
+    "Offline Ready": "ऑफलाइन तयार",
+    "Offline Vocabulary Packs": "ऑफलाइन शब्दसंग्रह पॅक",
+    "Overall Match": "एकूण जुळणी",
+    "Peer Accuracy": "साथीदाराची अचूकता",
+    "Peer Signer (Signer 2)": "सहकारी संकेतकर्ता (संकेतकर्ता 2)",
+    "Practice Indian Sign Language live with a peer or conversational practice partner in real time.": "रिअल टाइममध्ये एखाद्या मित्रासोबत किंवा संभाषण सराव भागीदारासह भारतीय सांकेतिक भाषेचा थेट सराव करा.",
+    "Previous frame": "मागील फ्रेम",
+    "Re-record": "पुन्हा रेकॉर्ड करा",
+    "Remedy:": "उपाय:",
+    "Remove Pack": "पॅक काढा",
+    "Side-by-side comparison between your recorded gesture and the educator-verified gold standard.": "आपल्या रेकॉर्ड केलेल्या हावभाव आणि शिक्षक-सत्यापित सुवर्ण मानक यांच्यात शेजारी-शेजारी तुलना.",
+    "Sign Performance Comparator": "संकेत कामगिरी तुलना",
+    "Sign Performance Comparison": "संकेत कामगिरी तुलना",
+    "Solo Camera Practice": "वैयक्तिक कॅमेरा सराव",
+    "Status:": "स्थिती:",
+    "Synchronous Peer Practice": "समकालिक सहकारी सराव",
+    "Tandem Coordination Status": "टँडम समन्वय स्थिती",
+    "Tandem Synchrony": "टँडम सिंक्रोनी",
+    "Target Sign:": "लक्ष्य संकेत:",
+    "Temporal alignment & pause rhythm": "अस्थायी संरेखन आणि विराम लय",
+    "Two-Person Live Signing Room": "दोन व्यक्ती थेट सांकेतिक खोली",
+    "Two-Person Practice Room": "दोन व्यक्ती सराव खोली",
+    "What was observed": "काय निरीक्षण केले गेले",
+    "You (Signer 1)": "तुम्ही (संकेतकर्ता 1)",
+    "Your Accuracy": "तुमची अचूकता",
+    "Your Recorded Motion": "तुमची रेकॉर्ड केलेली हालचाल",
+    "Got it": "समजले",
+    "Replay the 3D signer and camera coaching tips.": "3D साइनर आणि कॅमेरा कोचिंग टिपा पुन्हा पहा.",
+    "Reset onboarding guides": "ऑनबोर्डिंग मार्गदर्शक रीसेट करा"
+  },
+  "templates": [
+    [
+      "Namaste, {name}.",
+      "नमस्कार, {name}."
+    ],
+    [
+      "{count} day streak",
+      "{count} दिवसांचा क्रम"
+    ],
+    [
+      "{count} more to reach this week’s goal",
+      "या आठवड्याचे ध्येय गाठण्यासाठी आणखी {count}"
+    ],
+    [
+      "Level {level} of 100",
+      "100 पैकी पातळी {level}"
+    ],
+    [
+      "{count}/100 complete",
+      "{count}/100 पूर्ण"
+    ],
+    [
+      "Levels {start} to {end}",
+      "पातळ्या {start} ते {end}"
+    ],
+    [
+      "Level {level}",
+      "पातळी {level}"
+    ],
+    [
+      "Play level {level}",
+      "पातळी {level} खेळा"
+    ],
+    [
+      "Reach {count} mastered levels",
+      "{count} पूर्ण पातळ्या गाठा"
+    ],
+    [
+      "{count} days",
+      "{count} दिवस"
+    ],
+    [
+      "{count} seconds",
+      "{count} सेकंद"
+    ],
+    [
+      "Sign option {letter}",
+      "संकेत पर्याय {letter}"
+    ],
+    [
+      "Correct — the answer is {answer}.",
+      "बरोबर — उत्तर {answer} आहे."
+    ],
+    [
+      "Not quite. The correct answer is {answer}.",
+      "पूर्ण बरोबर नाही. योग्य उत्तर {answer} आहे."
+    ],
+    [
+      "{count}-sign four-part assessment",
+      "{count}-संकेत चार-भाग मूल्यमापन"
+    ],
+    [
+      "{lesson} — level {level}, question {question}: {prompt}",
+      "{lesson} — पातळी {level}, प्रश्न {question}: {prompt}"
+    ],
+    [
+      "Which avatar option correctly communicates this meaning: {meaning}?",
+      "या अर्थाचा योग्य संकेत करणारा अवतार पर्याय कोणता: {meaning}?"
+    ],
+    [
+      "In this situation, which ISL sign or sequence should you use: {scenario}?",
+      "या परिस्थितीत कोणता ISL संकेत किंवा क्रम वापराल: {scenario}?"
+    ],
+    [
+      "How many individual signs are in the taught sequence “{sentence}”?",
+      "शिकवलेल्या “{sentence}” मालिकेत किती स्वतंत्र संकेत आहेत?"
+    ],
+    [
+      "In “{sentence}”, which sequence position contains the “{sign}” sign?",
+      "“{sentence}” मध्ये “{sign}” संकेत कोणत्या स्थानावर आहे?"
+    ],
+    [
+      "According to the taught ISL entry, how many hands are active in “{sign}”?",
+      "शिकवलेल्या ISL नोंदीनुसार “{sign}” मध्ये किती हात सक्रिय आहेत?"
+    ],
+    [
+      "Where is the main signing location for the taught “{sign}” entry?",
+      "शिकवलेल्या “{sign}” संकेताचे मुख्य स्थान कुठे आहे?"
+    ],
+    [
+      "Which movement pattern distinguishes the taught “{sign}” sign?",
+      "कोणती हालचाल शिकवलेल्या “{sign}” संकेताला वेगळे करते?"
+    ],
+    [
+      "Which palm or finger orientation is stored for the taught “{sign}” sign?",
+      "शिकवलेल्या “{sign}” संकेतासाठी कोणती तळहात किंवा बोटांची दिशा नोंदली आहे?"
+    ],
+    [
+      "Continue at level {level} of 100 in this session.",
+      "या सत्रात 100 पैकी पातळी {level} पासून पुढे जा."
+    ],
+    [
+      "{completed}/100 complete - Next level {level}",
+      "{completed}/100 पूर्ण - पुढची पातळी {level}"
+    ],
+    [
+      "Level {level} is complete. The next level unlocks after this result is saved.",
+      "पातळी {level} पूर्ण आहे. निकाल जतन झाल्यावर पुढची पातळी उघडेल."
+    ],
+    [
+      "You need {count} correct answers to complete this level.",
+      "ही पातळी पूर्ण करण्यासाठी {count} योग्य उत्तरे हवीत."
+    ],
+    [
+      "Attempt {attempt} saved · Best {score}%",
+      "प्रयत्न {attempt} जतन केला · सर्वोत्तम {score}%"
+    ],
+    [
+      "Start level {level}",
+      "पातळी {level} सुरू करा"
+    ],
+    [
+      "You scored {score}%",
+      "तुम्हाला {score}% गुण मिळाले"
+    ],
+    [
+      "Previewing sign option {letter}",
+      "संकेत पर्याय {letter} चे पूर्वावलोकन"
+    ],
+    [
+      "{count} hands detected — only one signer should be in the frame.",
+      "{count} हात आढळले — फ्रेममध्ये एकच संकेतकर्ता असावा."
+    ],
+    [
+      "{count} hand tracked — ready to record.",
+      "{count} हात ट्रॅक झाला — रेकॉर्डिंगसाठी तयार."
+    ],
+    [
+      "{count} hands tracked — ready to record.",
+      "{count} हात ट्रॅक झाले — रेकॉर्डिंगसाठी तयार."
+    ],
+    [
+      "I think you are signing {sign}.",
+      "तुम्ही {sign} संकेत करत आहात असे वाटते."
+    ],
+    [
+      "This looks equally close to {first} and {second}.",
+      "हे {first} आणि {second} दोन्हीच्या जवळ दिसते."
+    ],
+    [
+      "Imported 3D ISL signer guide for {term}. {cue}",
+      "{term} साठी आयात केलेला 3D ISL संकेतकर्ता मार्गदर्शक. {cue}"
+    ],
+    [
+      "All community sign submissions in this category have been processed.",
+      "या श्रेणीतील सर्व समुदाय संकेत सबमिशन प्रक्रिया केले गेले आहेत."
+    ],
+    [
+      "Approve Sign",
+      "संकेत मंजूर करा"
+    ],
+    [
+      "COMMUNITY GOVERNANCE",
+      "समुदाय प्रशासन"
+    ],
+    [
+      "Contributor Notes:",
+      "योगदानकर्त्याच्या नोंदी:"
+    ],
+    [
+      "Daily notifications",
+      "दैनंदिन सूचना"
+    ],
+    [
+      "Daily Streak Reminders",
+      "दैनंदिन स्ट्रीक स्मरणपत्रे"
+    ],
+    [
+      "e.g. Accurate wrist movement and finger shape verified...",
+      "उदा. अचूक मनगटाची हालचाल आणि बोटांचा आकार सत्यापित..."
+    ],
+    [
+      "Filter by sign category",
+      "संकेत श्रेणीनुसार फिल्टर करा"
+    ],
+    [
+      "Filter:",
+      "फिल्टर:"
+    ],
+    [
+      "Habit & Practice",
+      "सवय आणि सराव"
+    ],
+    [
+      "Indian Sign Language Visual Dictionary",
+      "भारतीय सांकेतिक भाषा व्हिज्युअल शब्दकोश"
+    ],
+    [
+      "ISLRTC OFFICIAL DICTIONARY",
+      "ISLRTC अधिकृत शब्दकोश"
+    ],
+    [
+      "Loading contributions...",
+      "योगदान लोड होत आहे..."
+    ],
+    [
+      "No matching signs found",
+      "कोणतेही जुळणारे संकेत आढळले नाहीत"
+    ],
+    [
+      "Observe handshape, movement trajectory, and facial grammar above.",
+      "वरील हाताचा आकार, हालचालीचा मार्ग आणि चेहऱ्याचे व्याकरण पहा."
+    ],
+    [
+      "Official ISLRTC Portal",
+      "अधिकृत ISLRTC पोर्टल"
+    ],
+    [
+      "Official reference",
+      "अधिकृत संदर्भ"
+    ],
+    [
+      "Official video demonstration available",
+      "अधिकृत व्हिडिओ प्रात्यक्षिक उपलब्ध"
+    ],
+    [
+      "Practice sign →",
+      "संकेताचा सराव करा →"
+    ],
+    [
+      "Preferred reminder time",
+      "पसंतीची स्मरणपत्र वेळ"
+    ],
+    [
+      "Refresh Queue",
+      "रांग रीफ्रेश करा"
+    ],
+    [
+      "Reject",
+      "नाकारा"
+    ],
+    [
+      "Replay avatar sign",
+      "अवतार संकेत पुन्हा प्ले करा"
+    ],
+    [
+      "Review Feedback:",
+      "पुनरावलोकन अभिप्राय:"
+    ],
+    [
+      "Review landmark sequences recorded by community members and educators before they are approved for platform training.",
+      "प्लॅटफॉर्म प्रशिक्षणासाठी मंजूर होण्यापूर्वी समुदाय सदस्य आणि शिक्षकांनी रेकॉर्ड केलेल्या लँडमार्क अनुक्रमांचे पुनरावलोकन करा."
+    ],
+    [
+      "Reviewer Feedback",
+      "पुनरावलोकनकर्ता अभिप्राय"
+    ],
+    [
+      "Search ISL dictionary",
+      "ISL शब्दकोश शोधा"
+    ],
+    [
+      "Search signs, words, or meanings...",
+      "संकेत, शब्द किंवा अर्थ शोधा..."
+    ],
+    [
+      "Search standard ISL signs with click-to-load video demonstrations from the Indian Sign Language Research and Training Centre (ISLRTC).",
+      "भारतीय सांकेतिक भाषा संशोधन आणि प्रशिक्षण केंद्र (ISLRTC) कडून क्लिक-टू-लोड व्हिडिओ प्रात्यक्षिकांसह मानक ISL संकेत शोधा."
+    ],
+    [
+      "Select reminder time",
+      "स्मरणपत्र वेळ निवडा"
+    ],
+    [
+      "Sign Contribution Moderation",
+      "संकेत योगदान मॉडरेशन"
+    ],
+    [
+      "Sign contribution moderation is reserved for certified educators and verified Deaf native signers.",
+      "संकेत योगदान मॉडरेशन प्रमाणित शिक्षक आणि सत्यापित कर्णबधिर मूळ संकेतकांसाठी राखीव आहे."
+    ],
+    [
+      "Sign-Back Avatar Coach",
+      "साइन-बॅक अवतार प्रशिक्षक"
+    ],
+    [
+      "Sign-Back avatar mode",
+      "साइन-बॅक अवतार मोड"
+    ],
+    [
+      "Try adjusting your search query or selecting \"All\" categories.",
+      "तुमची शोध क्वेरी समायोजित करण्याचा प्रयत्न करा किंवा \"सर्व\" श्रेणी निवडा."
+    ],
+    [
+      "Verified Reviewer",
+      "सत्यापित पुनरावलोकनकर्ता"
+    ],
+    [
+      "Verified Reviewers Only",
+      "केवळ सत्यापित पुनरावलोकनकर्ते"
+    ],
+    [
+      "Watch the avatar demonstrate, then sign it back to your camera",
+      "अवतार प्रात्यक्षिक पहा, नंतर आपल्या कॅमेऱ्यावर परत संकेत करा"
+    ],
+    [
+      "Weak signs:",
+      "कमकुवत संकेत:"
+    ],
+    [
+      "ACCESS CONTROL & GOVERNANCE",
+      "अॅक्सेस नियंत्रण आणि प्रशासन"
+    ],
+    [
+      "Actor",
+      "कर्ता"
+    ],
+    [
+      "Admin Secret (Required)",
+      "अॅडमिन सीक्रेट (आवश्यक)"
+    ],
+    [
+      "Administrative Access Restricted",
+      "प्रशासकीय प्रवेश मर्यादित"
+    ],
+    [
+      "Administrative Audit Log",
+      "प्रशासकीय ऑडिट नोंद"
+    ],
+    [
+      "Approved for AI Training",
+      "AI प्रशिक्षणासाठी मंजूर"
+    ],
+    [
+      "Audit Reason",
+      "ऑडिटचे कारण"
+    ],
+    [
+      "COMMUNITY EMPOWERMENT",
+      "समुदाय सक्षमीकरण"
+    ],
+    [
+      "Contribute New Sign",
+      "नवीन संकेत योगदान द्या"
+    ],
+    [
+      "Contributor Dashboard",
+      "योगदानकर्ता डॅशबोर्ड"
+    ],
+    [
+      "e.g. Verified ISL educator certification",
+      "उदा. सत्यापित आयएसएल शिक्षक प्रमाणपत्र"
+    ],
+    [
+      "Each sign requires approval from two independent verified reviewers.",
+      "प्रत्येक संकेतासाठी दोन स्वतंत्र सत्यापित पुनरावलोकनकर्त्यांच्या मंजुरीची आवश्यकता असते."
+    ],
+    [
+      "Edit Role",
+      "भूमिका संपादित करा"
+    ],
+    [
+      "Editing:",
+      "संपादन:"
+    ],
+    [
+      "Enter ADMIN_SECRET",
+      "ADMIN_SECRET प्रविष्ट करा"
+    ],
+    [
+      "Help build the open Indian Sign Language dataset by recording signs with your camera.",
+      "आपल्या कॅमेऱ्याने संकेत रेकॉर्ड करून ओपन इंडियन साइन लँग्वेज डेटासेट तयार करण्यात मदत करा."
+    ],
+    [
+      "Learner (Standard)",
+      "शिकणारा (प्रमाणित)"
+    ],
+    [
+      "Loading administrative records...",
+      "प्रशासकीय नोंदी लोड होत आहेत..."
+    ],
+    [
+      "Loading your submissions...",
+      "तुमची सबमिशन लोड होत आहेत..."
+    ],
+    [
+      "Manage platform permissions with strict administrative verification and inspect the immutable audit trail.",
+      "कठोर प्रशासकीय पडताळणीसह प्लॅटफॉर्म परवानग्या व्यवस्थापित करा आणि अपरिवर्तनीय ऑडिट ट्रेलची तपासणी करा."
+    ],
+    [
+      "Modify Permissions",
+      "परवानग्या बदला"
+    ],
+    [
+      "New Role",
+      "नवीन भूमिका"
+    ],
+    [
+      "No role changes recorded in the audit log yet.",
+      "ऑडिट नोंदवहीत अजून कोणताही भूमिका बदल नोंदवला गेलेला नाही."
+    ],
+    [
+      "No signs contributed yet",
+      "अद्याप कोणतेही संकेत योगदान दिलेले नाही"
+    ],
+    [
+      "Pending Review",
+      "पुनरावलोकन प्रलंबित"
+    ],
+    [
+      "Platform Users",
+      "प्लॅटफॉर्म वापरकर्ते"
+    ],
+    [
+      "Reason",
+      "कारण"
+    ],
+    [
+      "Record First Sign",
+      "पहिला संकेत रेकॉर्ड करा"
+    ],
+    [
+      "Authorized via authenticated administrator session.",
+      "प्रमाणित प्रशासक सत्राद्वारे अधिकृत."
+    ],
+    [
+      "Reviewer Feedback:",
+      "पुनरावलोकनकर्ता अभिप्राय:"
+    ],
+    [
+      "Role Management & Audit Log",
+      "भूमिका व्यवस्थापन आणि ऑडिट नोंद"
+    ],
+    [
+      "Role management and audit logging are restricted to authorized personnel and verified educators.",
+      "भूमिका व्यवस्थापन आणि ऑडिट लॉगिंग केवळ अधिकृत व्यक्ती आणि सत्यापित शिक्षकांसाठी मर्यादित आहे."
+    ],
+    [
+      "Select a user from the list to modify their role.",
+      "त्यांची भूमिका बदलण्यासाठी यादीतून वापरकर्ता निवडा."
+    ],
+    [
+      "Select any account to update permissions with admin verification.",
+      "अॅडमिन पडताळणीसह परवानग्या अपडेट करण्यासाठी कोणतेही खाते निवडा."
+    ],
+    [
+      "Tamper-evident record of role transitions and permission grants.",
+      "भूमिका बदल आणि परवानगी मंजुरीची छेडछाड-प्रतिरोधक नोंद."
+    ],
+    [
+      "Target User",
+      "लक्षित वापरकर्ता"
+    ],
+    [
+      "Teacher (Classroom Creator)",
+      "शिक्षक (वर्ग निर्माता)"
+    ],
+    [
+      "Timestamp",
+      "वेळ नोंद"
+    ],
+    [
+      "Total Submissions",
+      "एकूण सबमिशन"
+    ],
+    [
+      "Track your recorded ISL signs, monitor independent educator reviews, and see your contributions enrich the dataset.",
+      "आपल्या रेकॉर्ड केलेल्या आयएसएल संकेतांचा मागोवा घ्या, स्वतंत्र शिक्षक पुनरावलोकनांचे निरीक्षण करा आणि तुमचे योगदान डेटासेट कसे समृद्ध करते ते पहा."
+    ],
+    [
+      "Transition",
+      "बदल"
+    ],
+    [
+      "User Roles",
+      "वापरकर्ता भूमिका"
+    ],
+    [
+      "Verified Reviewer (Sign Moderator)",
+      "सत्यापित पुनरावलोकनकर्ता (संकेत समन्वयक)"
+    ],
+    [
+      "Your Submitted Signs",
+      "तुमचे सबमिट केलेले संकेत"
+    ],
+    [
+      "All community sign submissions in this category have been processed.",
+      "या श्रेणीतील सर्व समुदाय संकेत सबमिशन प्रक्रिया केले गेले आहेत."
+    ],
+    [
+      "Approve Sign",
+      "संकेत मंजूर करा"
+    ],
+    [
+      "COMMUNITY GOVERNANCE",
+      "समुदाय प्रशासन"
+    ],
+    [
+      "Contributor Notes:",
+      "योगदानकर्त्याच्या नोंदी:"
+    ],
+    [
+      "Daily notifications",
+      "दैनंदिन सूचना"
+    ],
+    [
+      "Daily Streak Reminders",
+      "दैनंदिन स्ट्रीक स्मरणपत्रे"
+    ],
+    [
+      "e.g. Accurate wrist movement and finger shape verified...",
+      "उदा. अचूक मनगटाची हालचाल आणि बोटांचा आकार सत्यापित..."
+    ],
+    [
+      "Filter by sign category",
+      "संकेत श्रेणीनुसार फिल्टर करा"
+    ],
+    [
+      "Filter:",
+      "फिल्टर:"
+    ],
+    [
+      "Habit & Practice",
+      "सवय आणि सराव"
+    ],
+    [
+      "Indian Sign Language Visual Dictionary",
+      "भारतीय सांकेतिक भाषा व्हिज्युअल शब्दकोश"
+    ],
+    [
+      "ISLRTC OFFICIAL DICTIONARY",
+      "ISLRTC अधिकृत शब्दकोश"
+    ],
+    [
+      "Loading contributions...",
+      "योगदान लोड होत आहे..."
+    ],
+    [
+      "No matching signs found",
+      "कोणतेही जुळणारे संकेत आढळले नाहीत"
+    ],
+    [
+      "Observe handshape, movement trajectory, and facial grammar above.",
+      "वरील हाताचा आकार, हालचालीचा मार्ग आणि चेहऱ्याचे व्याकरण पहा."
+    ],
+    [
+      "Official ISLRTC Portal",
+      "अधिकृत ISLRTC पोर्टल"
+    ],
+    [
+      "Official reference",
+      "अधिकृत संदर्भ"
+    ],
+    [
+      "Official video demonstration available",
+      "अधिकृत व्हिडिओ प्रात्यक्षिक उपलब्ध"
+    ],
+    [
+      "Practice sign →",
+      "संकेताचा सराव करा →"
+    ],
+    [
+      "Preferred reminder time",
+      "पसंतीची स्मरणपत्र वेळ"
+    ],
+    [
+      "Refresh Queue",
+      "रांग रीफ्रेश करा"
+    ],
+    [
+      "Reject",
+      "नाकारा"
+    ],
+    [
+      "Replay avatar sign",
+      "अवतार संकेत पुन्हा प्ले करा"
+    ],
+    [
+      "Review Feedback:",
+      "पुनरावलोकन अभिप्राय:"
+    ],
+    [
+      "Review landmark sequences recorded by community members and educators before they are approved for platform training.",
+      "प्लॅटफॉर्म प्रशिक्षणासाठी मंजूर होण्यापूर्वी समुदाय सदस्य आणि शिक्षकांनी रेकॉर्ड केलेल्या लँडमार्क अनुक्रमांचे पुनरावलोकन करा."
+    ],
+    [
+      "Reviewer Feedback",
+      "पुनरावलोकनकर्ता अभिप्राय"
+    ],
+    [
+      "Search ISL dictionary",
+      "ISL शब्दकोश शोधा"
+    ],
+    [
+      "Search signs, words, or meanings...",
+      "संकेत, शब्द किंवा अर्थ शोधा..."
+    ],
+    [
+      "Search standard ISL signs with click-to-load video demonstrations from the Indian Sign Language Research and Training Centre (ISLRTC).",
+      "भारतीय सांकेतिक भाषा संशोधन आणि प्रशिक्षण केंद्र (ISLRTC) कडून क्लिक-टू-लोड व्हिडिओ प्रात्यक्षिकांसह मानक ISL संकेत शोधा."
+    ],
+    [
+      "Select reminder time",
+      "स्मरणपत्र वेळ निवडा"
+    ],
+    [
+      "Sign Contribution Moderation",
+      "संकेत योगदान मॉडरेशन"
+    ],
+    [
+      "Sign contribution moderation is reserved for certified educators and verified Deaf native signers.",
+      "संकेत योगदान मॉडरेशन प्रमाणित शिक्षक आणि सत्यापित कर्णबधिर मूळ संकेतकांसाठी राखीव आहे."
+    ],
+    [
+      "Sign-Back Avatar Coach",
+      "साइन-बॅक अवतार प्रशिक्षक"
+    ],
+    [
+      "Sign-Back avatar mode",
+      "साइन-बॅक अवतार मोड"
+    ],
+    [
+      "Try adjusting your search query or selecting \"All\" categories.",
+      "तुमची शोध क्वेरी समायोजित करण्याचा प्रयत्न करा किंवा \"सर्व\" श्रेणी निवडा."
+    ],
+    [
+      "Verified Reviewer",
+      "सत्यापित पुनरावलोकनकर्ता"
+    ],
+    [
+      "Verified Reviewers Only",
+      "केवळ सत्यापित पुनरावलोकनकर्ते"
+    ],
+    [
+      "Watch the avatar demonstrate, then sign it back to your camera",
+      "अवतार प्रात्यक्षिक पहा, नंतर आपल्या कॅमेऱ्यावर परत संकेत करा"
+    ],
+    [
+      "Weak signs:",
+      "कमकुवत संकेत:"
+    ],
+    [
+      "ACCESS CONTROL & GOVERNANCE",
+      "अॅक्सेस नियंत्रण आणि प्रशासन"
+    ],
+    [
+      "Actor",
+      "कर्ता"
+    ],
+    [
+      "Admin Secret (Required)",
+      "अॅडमिन सीक्रेट (आवश्यक)"
+    ],
+    [
+      "Administrative Access Restricted",
+      "प्रशासकीय प्रवेश मर्यादित"
+    ],
+    [
+      "Administrative Audit Log",
+      "प्रशासकीय ऑडिट नोंद"
+    ],
+    [
+      "Approved for AI Training",
+      "AI प्रशिक्षणासाठी मंजूर"
+    ],
+    [
+      "Audit Reason",
+      "ऑडिटचे कारण"
+    ],
+    [
+      "COMMUNITY EMPOWERMENT",
+      "समुदाय सक्षमीकरण"
+    ],
+    [
+      "Contribute New Sign",
+      "नवीन संकेत योगदान द्या"
+    ],
+    [
+      "Contributor Dashboard",
+      "योगदानकर्ता डॅशबोर्ड"
+    ],
+    [
+      "e.g. Verified ISL educator certification",
+      "उदा. सत्यापित आयएसएल शिक्षक प्रमाणपत्र"
+    ],
+    [
+      "Each sign requires approval from two independent verified reviewers.",
+      "प्रत्येक संकेतासाठी दोन स्वतंत्र सत्यापित पुनरावलोकनकर्त्यांच्या मंजुरीची आवश्यकता असते."
+    ],
+    [
+      "Edit Role",
+      "भूमिका संपादित करा"
+    ],
+    [
+      "Editing:",
+      "संपादन:"
+    ],
+    [
+      "Enter ADMIN_SECRET",
+      "ADMIN_SECRET प्रविष्ट करा"
+    ],
+    [
+      "Help build the open Indian Sign Language dataset by recording signs with your camera.",
+      "आपल्या कॅमेऱ्याने संकेत रेकॉर्ड करून ओपन इंडियन साइन लँग्वेज डेटासेट तयार करण्यात मदत करा."
+    ],
+    [
+      "Learner (Standard)",
+      "शिकणारा (प्रमाणित)"
+    ],
+    [
+      "Loading administrative records...",
+      "प्रशासकीय नोंदी लोड होत आहेत..."
+    ],
+    [
+      "Loading your submissions...",
+      "तुमची सबमिशन लोड होत आहेत..."
+    ],
+    [
+      "Manage platform permissions with strict administrative verification and inspect the immutable audit trail.",
+      "कठोर प्रशासकीय पडताळणीसह प्लॅटफॉर्म परवानग्या व्यवस्थापित करा आणि अपरिवर्तनीय ऑडिट ट्रेलची तपासणी करा."
+    ],
+    [
+      "Modify Permissions",
+      "परवानग्या बदला"
+    ],
+    [
+      "New Role",
+      "नवीन भूमिका"
+    ],
+    [
+      "No role changes recorded in the audit log yet.",
+      "ऑडिट नोंदवहीत अजून कोणताही भूमिका बदल नोंदवला गेलेला नाही."
+    ],
+    [
+      "No signs contributed yet",
+      "अद्याप कोणतेही संकेत योगदान दिलेले नाही"
+    ],
+    [
+      "Pending Review",
+      "पुनरावलोकन प्रलंबित"
+    ],
+    [
+      "Platform Users",
+      "प्लॅटफॉर्म वापरकर्ते"
+    ],
+    [
+      "Reason",
+      "कारण"
+    ],
+    [
+      "Record First Sign",
+      "पहिला संकेत रेकॉर्ड करा"
+    ],
+    [
+      "Authorized via authenticated administrator session.",
+      "प्रमाणित प्रशासक सत्राद्वारे अधिकृत."
+    ],
+    [
+      "Reviewer Feedback:",
+      "पुनरावलोकनकर्ता अभिप्राय:"
+    ],
+    [
+      "Role Management & Audit Log",
+      "भूमिका व्यवस्थापन आणि ऑडिट नोंद"
+    ],
+    [
+      "Role management and audit logging are restricted to authorized personnel and verified educators.",
+      "भूमिका व्यवस्थापन आणि ऑडिट लॉगिंग केवळ अधिकृत व्यक्ती आणि सत्यापित शिक्षकांसाठी मर्यादित आहे."
+    ],
+    [
+      "Select a user from the list to modify their role.",
+      "त्यांची भूमिका बदलण्यासाठी यादीतून वापरकर्ता निवडा."
+    ],
+    [
+      "Select any account to update permissions with admin verification.",
+      "अॅडमिन पडताळणीसह परवानग्या अपडेट करण्यासाठी कोणतेही खाते निवडा."
+    ],
+    [
+      "Tamper-evident record of role transitions and permission grants.",
+      "भूमिका बदल आणि परवानगी मंजुरीची छेडछाड-प्रतिरोधक नोंद."
+    ],
+    [
+      "Target User",
+      "लक्षित वापरकर्ता"
+    ],
+    [
+      "Teacher (Classroom Creator)",
+      "शिक्षक (वर्ग निर्माता)"
+    ],
+    [
+      "Timestamp",
+      "वेळ नोंद"
+    ],
+    [
+      "Total Submissions",
+      "एकूण सबमिशन"
+    ],
+    [
+      "Track your recorded ISL signs, monitor independent educator reviews, and see your contributions enrich the dataset.",
+      "आपल्या रेकॉर्ड केलेल्या आयएसएल संकेतांचा मागोवा घ्या, स्वतंत्र शिक्षक पुनरावलोकनांचे निरीक्षण करा आणि तुमचे योगदान डेटासेट कसे समृद्ध करते ते पहा."
+    ],
+    [
+      "Transition",
+      "बदल"
+    ],
+    [
+      "User Roles",
+      "वापरकर्ता भूमिका"
+    ],
+    [
+      "Verified Reviewer (Sign Moderator)",
+      "सत्यापित पुनरावलोकनकर्ता (संकेत समन्वयक)"
+    ],
+    [
+      "Your Submitted Signs",
+      "तुमचे सबमिट केलेले संकेत"
+    ],
+    [
+      "Classroom Progress Report",
+      "वर्ग प्रगती अहवाल"
+    ],
+    [
+      "Per-classroom completion, assessment scores, and weak-sign diagnostics",
+      "प्रति-वर्ग पूर्णता, मूल्यांकन गुण आणि कमकुवत संकेत निदान"
+    ],
+    [
+      "Class Average",
+      "वर्ग सरासरी"
+    ],
+    [
+      "Active Students",
+      "सक्रिय विद्यार्थी"
+    ],
+    [
+      "Track Completion",
+      "ट्रॅक पूर्णता"
+    ],
+    [
+      "Total Class XP",
+      "एकूण वर्ग XP"
+    ],
+    [
+      "Module Breakdown",
+      "मॉड्यूल तपशील"
+    ],
+    [
+      "Spaced-repetition review reminders",
+      "स्पेस्ड-रिपीटिशन पुनरावलोकन स्मरणपत्रे"
+    ],
+    [
+      "Toggle spaced-repetition review reminders",
+      "स्पेस्ड-रिपीटिशन पुनरावलोकन स्मरणपत्रे टॉगल करा"
+    ],
+    [
+      "Delivery channel",
+      "वितरण माध्यम"
+    ],
+    [
+      "Spaced-repetition reminder channel",
+      "स्पेस्ड-रिपीटिशन स्मरणपत्र माध्यम"
+    ],
+    [
+      "Email",
+      "ईमेल"
+    ],
+    [
+      "Browser Push",
+      "ब्राउझर पुश"
+    ],
+    [
+      "Email & Browser Push",
+      "ईमेल आणि ब्राउझर पुश"
+    ],
+    [
+      "Admin secret",
+      "प्रशासक की"
+    ],
+    [
+      "Requires an authenticated administrator session and ADMIN_SECRET.",
+      "प्रमाणीकृत प्रशासक सत्र आणि ADMIN_SECRET आवश्यक आहे."
+    ]
+  ]
+}
